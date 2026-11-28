@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-012",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 12",
+  "titulo": "GTA 6: <i>420 M de horas</i>",
+  "subtitulo": "(y llega a Xbox One)",
+  "portada": "el robot mira 420 millones de horas",
+  "intro": {
+    "texto": "GTA seis ya no solo se juega: se mira. Cinco datos de hoy. Ojo con el cuatro si todavía tienes una Xbox One.",
+    "tts": "Yitiéi seis ya no solo se juega: se mira. Cinco datos de hoy. Ojo con el cuatro si todavía tienes una Equisbox Uan."
+  },
+  "items": [
+    {
+      "etiqueta": "en streaming",
+      "estilo": "synth",
+      "texto": "Uno: según Streams Charts, la gente vio cuatrocientos veinte millones de horas de GTA seis en Twitch, YouTube y Kick en su primera semana.",
+      "tts": "Uno: según Strims Charts, la gente vio cuatrocientos veinte millones de horas de yitiéi seis en Twitch, YouTube y Kick en su primera semana.",
+      "card": {
+        "grande": "420 M",
+        "linea": "HORAS VISTAS EN 7 DÍAS",
+        "nota": "Twitch, YouTube y Kick · Streams Charts"
+      }
+    },
+    {
+      "etiqueta": "la crítica",
+      "estilo": "neon",
+      "texto": "Dos: la revista británica Edge le puso diez de diez en su número cuatrocientos treinta y uno.",
+      "tts": "Dos: la revista británica Edch le puso diez de diez en su número cuatrocientos treinta y uno.",
+      "card": {
+        "filas": [
+          {
+            "texto": "EDGE",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "10 / 10",
+            "color": "#5BE75B"
+          },
+          {
+            "texto": "Nº 431",
+            "color": "#FF4FD8"
+          }
+        ],
+        "nota": "revista Edge · número 431"
+      }
+    },
+    {
+      "etiqueta": "bordes oscuros",
+      "estilo": "synth",
+      "texto": "Tres: ¿ves los bordes de la pantalla oscuros? No es un error. Rockstar dice que ese efecto, la viñeta, es intencional, y en consola no se puede apagar.",
+      "tts": "Tres: ¿ves los bordes de la pantalla oscuros? No es un error. Rokstar dice que ese efecto, la viñeta, es intencional, y en consola no se puede apagar.",
+      "card": {
+        "grande": "VIÑETA",
+        "linea": "NO ES UN BUG",
+        "nota": "efecto intencional · no se apaga en consola"
+      }
+    },
+    {
+      "etiqueta": "xbox one",
+      "estilo": "neon",
+      "texto": "Cuatro: Digital Foundry lo probó en Xbox One por Xbox Cloud Gaming, y es jugable. Se juega en la nube, así que necesitas buen internet.",
+      "tts": "Cuatro: Diyital Faundri lo probó en Equisbox Uan por Equisbox Claud Gueiming, y es jugable. Se juega en la nube, así que necesitas buen internet.",
+      "card": {
+        "filas": [
+          {
+            "texto": "XBOX ONE",
+            "color": "#5BE75B"
+          },
+          {
+            "texto": "EN LA NUBE",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "SÍ CORRE",
+            "color": "#FF4FD8"
+          }
+        ],
+        "nota": "prueba de Digital Foundry"
+      }
+    },
+    {
+      "etiqueta": "parches",
+      "estilo": "synth",
+      "texto": "Y cinco: el último parche sigue siendo el del veintitrés de noviembre, con siete arreglos. Rockstar aún no da fecha para el siguiente.",
+      "tts": "Y cinco: el último parche sigue siendo el del veintitrés de noviembre, con siete arreglos. Rokstar aún no da fecha para el siguiente.",
+      "card": {
+        "grande": "7",
+        "linea": "ARREGLOS · PARCHE DEL 23 NOV",
+        "nota": "01.002.002 · próximo parche sin fecha"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Lo juegas o lo miras en stream? Comenta GTA y sígueme.",
+    "tts": "¿Lo juegas o lo miras en strim? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "420 millones de horas vistas en Twitch, YouTube y Kick en la primera semana, 'according to Streams Charts': VGTimes (26 nov 2026); Eurogamer vía gta6.ai (26 nov 2026): superó a Elden Ring, Diablo 4, Valorant y Lost Ark",
+    "Edge Magazine, número 431: 10/10: VGTimes (26 nov 2026)",
+    "Viñeta (bordes oscuros) intencional y sin opción para apagarla en consolas; 'Rockstar says it's intentional, though it did fix one problem with the effect': VGTimes, 'GTA 6's Dark Screen Edges Aren't a Bug' (27 nov 2026)",
+    "GTA 6 'now playable on Xbox One via Xbox Cloud Gaming', prueba de Digital Foundry: VGTimes (27 nov 2026); prueba en Xbox One X a 1080p y 1440p: Windows Central, Richard Devine (19 nov 2026)",
+    "Último parche 01.002.002 del 23 nov 2026 con siete arreglos (crasheos, autoguardado, clima atascado, llamadas, nivel de búsqueda, etc.); sin fecha confirmada para el segundo parche a 28 nov: Joking Joystick (28 nov 2026), Bozok Media (28 nov 2026), Beebom (23 nov 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "GTA 6: 420 millones de horas vistas y ya corre en Xbox One (ojo con el 4) 📺 #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 hoy. 1) Según Streams Charts, se vieron 420 millones de horas de GTA 6 en Twitch, YouTube y Kick en su primera semana. 2) La revista Edge le dio 10/10 en su número 431. 3) ¿Bordes de la pantalla oscuros? No es un error: Rockstar dice que la viñeta es intencional y en consola no se puede apagar. 4) Digital Foundry lo probó en Xbox One a través de Xbox Cloud Gaming y es jugable (necesitas buena conexión). 5) El último parche sigue siendo el 01.002.002 del 23 de noviembre, con 7 arreglos; Rockstar aún no da fecha para el siguiente.\n\n¿Lo juegas o lo miras en stream? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "¿Juegas o miras streams? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮☀️",
+    "tiktok": "GTA 6: 420 millones de horas vistas en streams en una semana 📺 y ya corre en Xbox One por la nube. 5 datos de hoy (ojo con el 4 👀) ¿Lo juegas o lo miras?",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#Xbox",
+      "#gaming",
+      "#videojuegos",
+      "#fabricadechelios"
+    ]
+  }
+}
