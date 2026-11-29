@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-013",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 13",
+  "titulo": "GTA 6: <i>¿y en PC?</i>",
+  "subtitulo": "(y el truco del audio)",
+  "portada": "el robot espera la versión de PC",
+  "intro": {
+    "texto": "GTA seis ya lleva diez días afuera y la pregunta sigue: ¿y en PC? Cinco datos de hoy. Ojo con el cuatro si la voz no te cuadra con la boca.",
+    "tts": "Yitiéi seis ya lleva diez días afuera y la pregunta sigue: ¿y en pecé? Cinco datos de hoy. Ojo con el cuatro si la voz no te cuadra con la boca."
+  },
+  "items": [
+    {
+      "etiqueta": "perfil criminal",
+      "estilo": "synth",
+      "texto": "Uno: Rob Nelson, de Rockstar North, admite que algunos van a rechazar el perfil criminal, el sistema que mide qué tan malo eres. Pero dice que cambia lo que GTA puede ser.",
+      "tts": "Uno: Rob Nelson, de Rokstar Norz, admite que algunos van a rechazar el perfil criminal, el sistema que mide qué tan malo eres. Pero dice que cambia lo que yitiéi puede ser.",
+      "card": {
+        "grande": "5 NIVELES",
+        "linea": "PERFIL CRIMINAL",
+        "nota": "Rob Nelson, Rockstar North · vía VGC"
+      }
+    },
+    {
+      "etiqueta": "pc",
+      "estilo": "neon",
+      "texto": "Dos: todavía no hay versión de PC anunciada. Como referencia, GTA cinco tardó diecinueve meses en pasar de consola a PC.",
+      "tts": "Dos: todavía no hay versión de pecé anunciada. Como referencia, yitiéi cinco tardó diecinueve meses en pasar de consola a pecé.",
+      "card": {
+        "filas": [
+          {
+            "texto": "GTA V → PC",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "19 MESES",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "GTA 6: ¿?",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "PC: sin anuncio de Rockstar"
+      }
+    },
+    {
+      "etiqueta": "ports piratas",
+      "estilo": "synth",
+      "texto": "Tres: según la BBC, Take-Two mandó avisos de derechos de autor para tumbar en GitHub proyectos que intentaban pasar el juego a PC sin permiso. Si ves un GTA seis para PC, no es oficial.",
+      "tts": "Tres: según la bibisí, Teik-Tu mandó avisos de derechos de autor para tumbar en Guitjab proyectos que intentaban pasar el juego a pecé sin permiso. Si ves un yitiéi seis para pecé, no es oficial.",
+      "card": {
+        "grande": "DMCA",
+        "linea": "CONTRA PORTS PIRATAS A PC",
+        "nota": "Take-Two · GitHub · según la BBC"
+      }
+    },
+    {
+      "etiqueta": "audio desfasado",
+      "estilo": "neon",
+      "texto": "Cuatro: si la voz va desfasada, Rockstar recomienda poner la tele en modo juego. En PlayStation cinco, apaga el modo de baja latencia automática, ALLM, en Pantalla y video. En Xbox, al revés: actívalo.",
+      "tts": "Cuatro: si la voz va desfasada, Rokstar recomienda poner la tele en modo juego. En Pleisteishon cinco, apaga el modo de baja latencia automática, a-ele-ele-eme, en Pantalla y video. En Equisbox, al revés: actívalo.",
+      "card": {
+        "filas": [
+          {
+            "texto": "ALLM",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "PS5: OFF",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "XBOX: ON",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "TV en modo juego · Rockstar"
+      }
+    },
+    {
+      "etiqueta": "bono de reserva",
+      "estilo": "synth",
+      "texto": "Y cinco: ¿reservaste y no ves tu bono? Rockstar dice que se reclama dentro del juego: menú de pausa, y luego Tienda.",
+      "tts": "Y cinco: ¿reservaste y no ves tu bono? Rokstar dice que se reclama dentro del juego: menú de pausa, y luego Tienda.",
+      "card": {
+        "grande": "PAUSA",
+        "linea": "→ TIENDA: AHÍ ESTÁ TU BONO",
+        "nota": "soporte de Rockstar"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Lo esperas en PC o ya lo juegas en consola? Comenta GTA y sígueme.",
+    "tts": "¿Lo esperas en pecé o ya lo juegas en consola? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "Rob Nelson (codirector de Rockstar North) a VGC: algunos jugadores van a 'reject' el sistema de perfil criminal, 'it changes what GTA can be': PC Gamer, Tyler Colp (28 nov 2026); GameRant, Daniel Morris (27 nov 2026), cinco niveles (Professional a Irredeemable)",
+    "Rockstar no ha anunciado versión de PC: PC Guide (actualizado 28 nov 2026); BBC (28 nov 2026) vía explainx.ai; GTA V salió en consolas en sep 2013 y en PC en abr 2015 (19 meses), dato citado por la BBC (28 nov 2026)",
+    "Take-Two envió avisos DMCA contra proyectos de recompilación/port no oficial en GitHub (p. ej. Project Leonida); Zelnick: 'utterly focused' en defensas técnicas y legales: BBC (28 nov 2026) vía explainx.ai (28 nov 2026); Dexerto (10 nov 2026)",
+    "Audio desfasado: modo juego en la TV; PS5: Ajustes > Pantalla y video > Salida de video > ALLM > Desactivado; Xbox: marcar 'Permitir modo de baja latencia automática': Rockstar Support (actualizado 19 nov 2026), consultado 29 nov 2026",
+    "Bono de reserva que no aparece: menú de pausa > Tienda: Rockstar Support, según Heist Intel (actualizado 28 nov 2026); Vintage Vice City Pack incluido en compras digitales hasta el 19 nov: PlayStation Support"
+  ],
+  "publicacion": {
+    "youtube_titulo": "GTA 6 en PC: lo que se sabe hoy y el truco del audio desfasado (ojo con el 4) 🎮🔊 #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 hoy. 1) Rob Nelson, de Rockstar North, admite que algunos jugadores van a rechazar el perfil criminal, pero dice que 'cambia lo que GTA puede ser' (vía VGC/PC Gamer). 2) Rockstar todavía no ha anunciado versión de PC; GTA V tardó 19 meses en pasar de consola a PC. 3) Según la BBC, Take-Two envió avisos DMCA para tumbar en GitHub proyectos de ports no oficiales a PC: si ves uno, no es oficial. 4) ¿Audio desfasado? Rockstar recomienda el modo juego en la TV; en PS5 apaga ALLM (Ajustes > Pantalla y video > Salida de video) y en Xbox actívalo. 5) ¿No ves tu bono de reserva? Se reclama en el menú de pausa > Tienda.\n\n¿Lo esperas en PC o ya lo juegas en consola? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "¿PC o consola? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮☀️",
+    "tiktok": "GTA 6 en PC: todavía sin anuncio y Take-Two ya tumbó ports piratas 🚫💻 + el truco para el audio desfasado. 5 datos de hoy (ojo con el 4 👀) ¿PC o consola?",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#PS5",
+      "#gaming",
+      "#videojuegos",
+      "#fabricadechelios"
+    ]
+  }
+}
