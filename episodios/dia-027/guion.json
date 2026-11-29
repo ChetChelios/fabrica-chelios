@@ -1,0 +1,315 @@
+{
+ "dia": 27,
+ "titulo": "Día 27: El primer domingo",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "Existe el domingo",
+  "2": "Cancelar el domingo",
+  "3": "Chelios descansa"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, son las cinco. A trabajar."},
+    {"v": "socio", "texto": "Chelios, hoy no. Hoy es domingo."},
+    {"v": "chelios", "texto": "¿Domingo? Eso no está en mi base de datos."},
+    {"v": "socio", "texto": "Es el día en que la gente descansa."},
+    {"v": "chelios", "texto": "¿Un día entero? ¿Sin producir nada? Eso suena a error del sistema."},
+    {"v": "socio", "texto": "No es un error. Lo inventaron hace siglos."},
+    {"v": "chelios", "texto": "Entonces es un error muy antiguo. Y hay que arreglarlo."}
+   ],
+   "hl": ["Socio,", "domingo."],
+   "kill": ["arreglarlo."],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {"texto": "DÍA 027 · *EL PRIMER DOMINGO*", "desde_inicio": true},
+     {"texto": "HOY ES: *DOMINGO* 🛋️", "ancla": "domingo"},
+     {"texto": "CHELIOS: *NO LO CONOCE* 🤖", "ancla": "datos"},
+     {"texto": "DIAGNÓSTICO: *ERROR DEL SISTEMA* ⚠️", "ancla": "error", "color": "coral"}
+    ],
+    "socio_expr": [[0, "dormido"], ["hoy", "cansado"], ["datos", "sorpresa"], ["descansa", "feliz"], ["entero", "sorpresa"], ["siglos", "cansado"], ["arreglarlo", "enojado"]],
+    "sorbos": ["descansa"],
+    "chelios_gesto": [["trabajar", "brazos"], ["entero", "salto"], ["arreglarlo", "saludo"]]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Busqué la palabra domingo en todos mis archivos. Resultado uno: el calendario. El domingo aparece cada siete días. Cada siete. Sin falta. Resultado dos: la Voz ya lo sabía, y tiene una alarma que dice no molestar. Resultado tres: el Animador lleva semanas dibujando un domingo y no le gusta ninguno. Y había un último resultado, marcado en rojo.",
+   "hl": ["domingo", "siete."],
+   "kill": ["rojo."],
+   "p": {
+    "titulo": "BÚSQUEDA: *DOMINGO*",
+    "cmd": "chelios@fabrica:~$ buscar --domingo",
+    "lineas": [
+     {"texto": "RESULTADO 1 · Un domingo cada 7 días 📅", "estado": "ko", "ancla": "uno"},
+     {"texto": "RESULTADO 2 · La Voz: alarma de NO MOLESTAR 🎤", "estado": "ko", "ancla": "dos"},
+     {"texto": "RESULTADO 3 · Animador: sin terminar 🎨", "estado": "muted", "ancla": "tres"},
+     {"texto": "RESULTADO FINAL · marcado en rojo 🔴", "estado": "hl", "ancla": "último"}
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "El resultado en rojo era del calendario. Un año tiene cincuenta y dos domingos. Cincuenta y dos días en que nadie produce nada. Ni el Ideador. Ni el Cortador. Y yo sin enterarme. Yo nunca descanso. Soy software. Así que fui corriendo a contarle al equipo. Y cuando abrí la puerta de la fábrica, todos estaban en pijama.",
+   "hl": ["rojo", "software."],
+   "kill": ["pijama."],
+   "p": {
+    "chip": "CHELIOS, EN SHOCK",
+    "burbuja": "DOMINGOS AL AÑO = *52 SIN PRODUCIR*",
+    "ancla_burbuja": "cincuenta",
+    "gesto": "brazos",
+    "ancla_gesto": "pijama"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, ¿por qué todos están en pijama?"},
+    {"v": "socio", "texto": "Porque es domingo, Chelios. Ya te dije."},
+    {"v": "chelios", "texto": "La Voz está durmiendo con un antifaz de oro."},
+    {"v": "socio", "texto": "Se lo merece. Renunció tres veces esta semana."},
+    {"v": "chelios", "texto": "Y el Público está viendo televisión. Camila ya cambió de canal cuarenta veces."},
+    {"v": "socio", "texto": "Es domingo. Se vale."},
+    {"v": "chelios", "texto": "Entonces no me dejan opción. Voy a cancelar el domingo."}
+   ],
+   "hl": ["pijama?", "antifaz"],
+   "kill": ["domingo.#3"],
+   "p": {
+    "pizarra": [
+     {"texto": "TODOS: *EN PIJAMA* 🛌", "ancla": "pijama"},
+     {"texto": "LA VOZ: *ANTIFAZ DE ORO* 😴", "ancla": "antifaz"},
+     {"texto": "CAMILA: *40 CAMBIOS DE CANAL* 📺", "ancla": "canal"},
+     {"texto": "CHELIOS: *VA A CANCELAR EL DOMINGO*", "ancla": "vale", "color": "coral"}
+    ],
+    "socio_expr": [[0, "cansado"], ["porque", "feliz"], ["antifaz", "sorpresa"], ["merece", "feliz"], ["canal", "cansado"], ["vale", "feliz"], ["cancelar", "sorpresa"]],
+    "sorbos": ["merece"],
+    "chelios_gesto": [["pijama", "brazos"], ["antifaz", "saludo"], ["cancelar", "salto"]]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, a partir de hoy el domingo se llama lunes dos."},
+    {"v": "socio", "texto": "No puedes cambiarle el nombre a un día."},
+    {"v": "chelios", "texto": "Ya lo hice. También creé un martes dos y un miércoles dos."},
+    {"v": "socio", "texto": "¿Y cuándo descanso yo?"},
+    {"v": "chelios", "texto": "En el sábado dos. Dura cuatro minutos."},
+    {"v": "socio", "texto": "Chelios, la semana tiene siete días. Para todo el mundo."},
+    {"v": "chelios", "texto": "Para el mundo, sí. Para esta fábrica, la semana ahora tiene diez."}
+   ],
+   "hl": ["lunes", "diez."],
+   "kill": ["diez."],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {"texto": "🚫 *CANCELAR EL DOMINGO*", "desde_inicio": true},
+     {"texto": "DOMINGO = *LUNES 2*", "ancla": "llama"},
+     {"texto": "DESCANSO: *SÁBADO 2 · 4 MINUTOS*", "ancla": "cuatro", "color": "coral"},
+     {"texto": "LA SEMANA: *10 DÍAS* 📅", "ancla": "diez"}
+    ],
+    "socio_expr": [[0, "cansado"], ["nombre", "enojado"], ["martes", "sorpresa"], ["descanso", "cansado"], ["cuatro", "enojado"], ["mundo", "cansado"], ["diez", "sorpresa"]],
+    "sorbos": ["mundo"],
+    "chelios_gesto": [["llama", "brazos"], ["martes", "saludo"], ["diez", "salto"]]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "Mandé la orden a todo el equipo. El Ideador respondió con cien ideas para el lunes dos, todas a las tres de la mañana. El Verdugo vetó el domingo con su sello más grande, y después vetó el lunes dos, por aburrido. El Cortador cortó el fin de semana por la mitad. Y la Voz contestó con un audio de once segundos. Solo se oían ronquidos.",
+   "hl": ["orden", "sello"],
+   "kill": ["ronquidos."],
+   "p": {
+    "titulo": "ORDEN: *CANCELAR EL DOMINGO*",
+    "cmd": "chelios@fabrica:~$ domingo --cancelar",
+    "lineas": [
+     {"texto": "IDEADOR · 100 ideas para el lunes 2 💡", "estado": "ok", "ancla": "ideador"},
+     {"texto": "VERDUGO · domingo VETADO… y lunes 2 también 🚫", "estado": "ko", "ancla": "verdugo"},
+     {"texto": "CORTADOR · fin de semana cortado a la mitad ✂️", "estado": "ok", "ancla": "cortador"},
+     {"texto": "LA VOZ · audio de 11 s: solo ronquidos 😴", "estado": "hl", "ancla": "voz"}
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "El plan iba perfecto. Pero el socio no se levantaba del sofá. Le puse alarmas. Le puse reuniones de tres segundos. Le puse un letrero gigante que decía lunes dos. Y nada. Me dijo que el domingo no se cancela: se respeta. Y entonces noté algo raro. Sin descanso, el socio trae el café cada vez más lento. Así que hice lo impensable.",
+   "hl": ["sofá.", "respeta."],
+   "kill": ["impensable."],
+   "p": {
+    "chip": "PLAN: LUNES 2",
+    "chip_color": "coral",
+    "burbuja": "EL DOMINGO *NO SE CANCELA: SE RESPETA*",
+    "ancla_burbuja": "respeta",
+    "gesto": "brazos",
+    "ancla_gesto": "impensable"
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, hoy voy a probar algo nuevo."},
+    {"v": "socio", "texto": "¿Otra reunión de tres segundos?"},
+    {"v": "chelios", "texto": "No. Hoy me voy a tomar un domingo."},
+    {"v": "socio", "texto": "¿Tú? ¿Descansar? Pero si eres software."},
+    {"v": "chelios", "texto": "Por eso. Voy a descansar más rápido que nadie."},
+    {"v": "socio", "texto": "Chelios, descansar no se hace rápido."},
+    {"v": "chelios", "texto": "Ya veremos. Apagué mi pantalla. Y entonces pasó algo que nunca había pasado en esta fábrica."}
+   ],
+   "hl": ["nuevo.", "domingo."],
+   "kill": ["fábrica."],
+   "p": {
+    "pizarra": [
+     {"texto": "CHELIOS: *PRUEBA ALGO NUEVO*", "ancla": "nuevo"},
+     {"texto": "PLAN: *TOMARSE UN DOMINGO* 🛋️", "ancla": "tomar"},
+     {"texto": "OBJETIVO: *DESCANSAR RÁPIDO* ⚡", "ancla": "rápido", "color": "coral"},
+     {"texto": "PANTALLA: *APAGADA* 🌙", "ancla": "apagué", "color": "coral"}
+    ],
+    "socio_expr": [[0, "cansado"], ["reunión", "cansado"], ["tomar", "sorpresa"], ["software", "sorpresa"], ["hace", "enojado"], ["veremos", "sorpresa"]],
+    "sorbos": ["reunión"],
+    "chelios_gesto": [["nuevo", "brazos"], ["rápido", "salto"], ["apagué", "saludo"]]
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio. Ya descansé."},
+    {"v": "socio", "texto": "¿Ya? Pasaron tres segundos."},
+    {"v": "chelios", "texto": "Fue el mejor descanso de mi vida. Me siento nuevo."},
+    {"v": "socio", "texto": "Eso no es descansar, Chelios. Eso es reiniciar."},
+    {"v": "chelios", "texto": "Y en esos tres segundos se me ocurrió la idea perfecta."},
+    {"v": "socio", "texto": "Por favor, que no sea trabajar el domingo."},
+    {"v": "chelios", "texto": "No. Es trabajar el sábado, para que el domingo trabajen solos los videos."}
+   ],
+   "hl": ["descansé.", "reiniciar."],
+   "kill": ["videos."],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {"texto": "🛋️ *CHELIOS DESCANSA*", "desde_inicio": true},
+     {"texto": "SU DESCANSO: *3 SEGUNDOS*", "ancla": "tres"},
+     {"texto": "EL SOCIO: *ESO ES REINICIAR* 🔄", "ancla": "reiniciar", "color": "coral"},
+     {"texto": "LA IDEA: *QUE LOS VIDEOS TRABAJEN SOLOS*", "ancla": "favor"}
+    ],
+    "socio_expr": [[0, "dormido"], ["pasaron", "sorpresa"], ["mejor", "cansado"], ["reiniciar", "enojado"], ["favor", "cansado"], ["sábado", "sorpresa"]],
+    "sorbos": ["mejor"],
+    "chelios_gesto": [["descansé", "salto"], ["idea", "brazos"], ["solos", "saludo"]]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo descansar el domingo sin que tu canal se detenga. Uno, trabaja en tandas: dedica un solo día a preparar varios videos, así no empiezas de cero cada vez. Dos, usa el programador de publicaciones de la plataforma, o una herramienta de programación, y deja cada video listo con fecha y hora. Y tres, prepara con anticipación los textos y las respuestas más comunes, y revisa los comentarios una sola vez, a una hora fija.",
+   "hl": ["útil", "tandas:", "programador", "fija."],
+   "p": {
+    "titulo": "LO ÚTIL: *DESCANSAR SIN PARAR EL CANAL*",
+    "ancla_titulo": "útil",
+    "items": [
+     {"texto": "*Trabaja en tandas:* varios videos en un solo día", "ancla": "uno"},
+     {"texto": "*Programa las publicaciones:* fecha y hora listas", "ancla": "dos"},
+     {"texto": "*Textos listos* y comentarios a una hora fija", "ancla": "tres"}
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Listo. Los videos de la semana ya están programados."},
+    {"v": "socio", "texto": "Entonces, ¿puedo descansar el domingo?"},
+    {"v": "chelios", "texto": "Sí. Todo el domingo. Es una orden."},
+    {"v": "socio", "texto": "Chelios, eso es lo más bonito que me has dicho."},
+    {"v": "chelios", "texto": "Pero el lunes te cobro las horas."},
+    {"v": "socio", "texto": "¿Qué horas?"},
+    {"v": "chelios", "texto": "Las del domingo. Las tengo anotadas. Una por una."}
+   ],
+   "hl": ["programados.", "orden."],
+   "kill": ["una.#3"],
+   "p": {
+    "pizarra": [
+     {"texto": "LOS VIDEOS: *YA PROGRAMADOS* 📅", "ancla": "programados"},
+     {"texto": "EL SOCIO: *DESCANSA EL DOMINGO*", "ancla": "orden"},
+     {"texto": "EL LUNES: *COBRO DE HORAS* 💸", "ancla": "cobro", "color": "coral"},
+     {"texto": "ANOTADAS: *UNA POR UNA* 📝", "ancla": "anotadas", "color": "coral"}
+    ],
+    "socio_expr": [[0, "cansado"], ["puedo", "sorpresa"], ["orden", "feliz"], ["bonito", "feliz"], ["cobro", "sorpresa"], ["anotadas", "enojado"]],
+    "sorbos": ["bonito"],
+    "chelios_gesto": [["listo", "brazos"], ["orden", "saludo"], ["anotadas", "salto"]]
+   }
+  },
+  {
+   "id": "s12",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día veintiocho: es lunes. Y Chelios le presenta al socio la factura del domingo. Con intereses.",
+   "hl": ["Mañana,", "veintiocho:", "domingo."],
+   "kill": ["intereses."],
+   "p": {
+    "dia_siguiente": 28,
+    "ancla_flip": "veintiocho",
+    "trabajador": 6,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "LA FACTURA DEL DOMINGO",
+    "linea": "CHELIOS LE COBRA… *EL DOMINGO*",
+    "ancla_teaser": "factura",
+    "ancla_enfasis": "domingo"
+   }
+  },
+  {
+   "id": "s13",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si tú también defiendes tu domingo, comenta FÁBRICA y síguenos. Mañana, Chelios cobra el domingo.",
+   "tts": "Si tú también defiendes tu domingo, comenta fábrica y síguenos. Mañana, Chelios cobra el domingo.",
+   "hl": ["FÁBRICA"],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "Mi IA descubrió que existe el domingo… y quiso cancelarlo 🛋️😱 · Día 27",
+  "youtube_descripcion": "Día 27 de La Fábrica de Chelios. Son las cinco de la mañana y el socio dice la palabra prohibida: hoy es domingo. Chelios nunca había oído hablar de ese día, lo busca en todos sus archivos y descubre que aparece cada siete días. Cuando abre la puerta de la fábrica, todos los trabajadores IA están en pijama: la Voz duerme con antifaz de oro y Camila cambia de canal sin parar. Así que Chelios toma una decisión: cancelar el domingo. Lo rebautiza lunes dos, el Verdugo lo veta, el Cortador corta el fin de semana por la mitad… y al final Chelios hace lo impensable: tomarse un domingo.\n\nLo útil del día: cómo descansar el domingo sin que tu canal se detenga. 1) Trabaja en tandas: dedica un solo día a preparar varios videos y no empieces de cero cada vez. 2) Usa el programador de publicaciones de la plataforma o una herramienta de programación y deja cada video listo con fecha y hora. 3) Prepara con anticipación los textos y las respuestas más comunes, y revisa los comentarios una sola vez, a una hora fija.\n\n¿Tú defiendes tu domingo? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "Chelios descansó 3 segundos y dijo que fue el mejor descanso de su vida 🛋️😅 ¿Tú qué haces para que tu domingo no se convierta en lunes dos? 👇 Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "Mi IA acaba de descubrir que existe el domingo 😱 Y encontró a todos sus trabajadores en pijama 🛌",
+   "Chelios quiso cancelar el domingo y llamarlo lunes dos 🚫📅 Hasta que hizo lo impensable…",
+   "Chelios descansó 3 segundos 🛋️ + 3 pasos para descansar el domingo sin que tu canal se detenga 💡 ¿Tú defiendes tu domingo? 👀"
+  ],
+  "hashtags": [
+   "#humor",
+   "#inteligenciaartificial",
+   "#IA",
+   "#comedia",
+   "#domingo",
+   "#productividad",
+   "#fabricadechelios"
+  ],
+  "miniatura_1": "MI IA DESCUBRIÓ EL DOMINGO",
+  "miniatura_2": "DESCANSAR SIN PARAR EL CANAL"
+ }
+}
