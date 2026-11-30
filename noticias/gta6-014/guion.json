@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-014",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 14",
+  "titulo": "GTA 6: <i>parche nuevo</i>",
+  "subtitulo": "(y una misión que pide reiniciar)",
+  "portada": "el robot descarga el parche",
+  "intro": {
+    "texto": "GTA seis recibió hoy un parche nuevo. Cinco cosas que cambian. Ojo con el cuatro si tienes una misión atascada.",
+    "tts": "Yitiéi seis recibió hoy un parche nuevo. Cinco cosas que cambian. Ojo con el cuatro si tienes una misión atascada."
+  },
+  "items": [
+    {
+      "etiqueta": "versión 1.003",
+      "estilo": "synth",
+      "texto": "Uno: es la versión uno punto cero cero tres. Pesa un poco más de un giga en PlayStation cinco y dos punto tres gigas en Xbox Series.",
+      "tts": "Uno: es la versión uno punto cero cero tres. Pesa un poco más de un giga en Pleisteishon cinco y dos punto tres gigas en Equisbox Series.",
+      "card": {
+        "grande": "1,18 GB",
+        "linea": "EN PS5 · 2,34 GB EN XBOX",
+        "nota": "v1.003 · Push Square · 30 nov 2026"
+      }
+    },
+    {
+      "etiqueta": "misiones y clima",
+      "estilo": "neon",
+      "texto": "Dos: trae más de cien cambios. Los grandes: misiones que bloqueaban el avance en todos los capítulos y el clima que se quedaba pegado o cambiaba demasiado rápido.",
+      "tts": "Dos: trae más de cien cambios. Los grandes: misiones que bloqueaban el avance en todos los capítulos y el clima que se quedaba pegado o cambiaba demasiado rápido.",
+      "card": {
+        "filas": [
+          {
+            "texto": "+100",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "MISIONES",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "CLIMA",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "notas de Rockstar"
+      }
+    },
+    {
+      "etiqueta": "xbox y guardado",
+      "estilo": "synth",
+      "texto": "Tres: en Xbox Series se arregla la tasa de cuadros incorrecta al volver al juego después de pausarlo en la consola. Y deja de salir por error el aviso de que no se pudo autoguardar.",
+      "tts": "Tres: en Equisbox Series se arregla la tasa de cuadros incorrecta al volver al juego después de pausarlo en la consola. Y deja de salir por error el aviso de que no se pudo autoguardar.",
+      "card": {
+        "grande": "XBOX",
+        "linea": "FPS AL REANUDAR Y AUTOGUARDADO",
+        "nota": "notas de Rockstar · vía Push Square"
+      }
+    },
+    {
+      "etiqueta": "catering truck",
+      "estilo": "neon",
+      "texto": "Cuatro: si la misión Catering Truck te aparece dos veces y no la puedes terminar, Rockstar dice que con este parche basta con reiniciar el juego.",
+      "tts": "Cuatro: si la misión Kéitering Trok te aparece dos veces y no la puedes terminar, Rokstar dice que con este parche basta con reiniciar el juego.",
+      "card": {
+        "filas": [
+          {
+            "texto": "CATERING",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "TRUCK",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "REINICIA",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "notas de Rockstar"
+      }
+    },
+    {
+      "etiqueta": "intereses",
+      "estilo": "synth",
+      "texto": "Y cinco: si tu cuenta BuckMe no te estaba pagando intereses, ya quedó arreglado. También corrigen algunos precios que salían mal en las tiendas.",
+      "tts": "Y cinco: si tu cuenta Bok-Mi no te estaba pagando intereses, ya quedó arreglado. También corrigen algunos precios que salían mal en las tiendas.",
+      "card": {
+        "grande": "INTERESES",
+        "linea": "BUCKME YA PAGA",
+        "nota": "notas de Rockstar · vía Forbes"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Ya te bajó el parche? Comenta GTA y sígueme.",
+    "tts": "¿Ya te bajó el parche? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "Versión 1.003.000 en PS5, parche de 1,178 GB en PS5 y 2,34 GB en Xbox Series X|S, despliegue por etapas: Push Square, Liam Croft (30 nov 2026); mismos tamaños en ComicBook.com, Tyler Fischer (30 nov 2026); número de título 930.087.001: MIXED, Michael Zelich (30 nov 2026)",
+    "'There are over 100 changes': ComicBook.com, Tyler Fischer (30 nov 2026); misiones que bloqueaban el avance en todos los capítulos y clima atascado o con transiciones muy rápidas: notas de Rockstar reproducidas por Push Square (30 nov 2026); Forbes, Paul Tassi (30 nov 2026)",
+    "'Fixed an issue that resulted in incorrect framerate on XBOX Series X and S consoles after resuming the game' y aviso 'unable to autosave' mostrado por error: notas de Rockstar vía Forbes, Push Square y MIXED (30 nov 2026)",
+    "'Made an improvement where rebooting the game resolves an issue with the mission Catering Truck' (misión que aparece dos veces e impide completarla): notas de Rockstar vía Push Square y ComicBook (30 nov 2026); MIXED (30 nov 2026)",
+    "'Fixed an issue that resulted in interest payments being blocked for BuckMe account balances' y precios de tiendas mostrados incorrectamente: notas de Rockstar vía Push Square, ComicBook y Forbes (30 nov 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "GTA 6 parche 1.003: lo que arregla hoy y la misión que pide reiniciar (ojo con el 4) 🛠️🎮 #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos del parche de GTA 6 de hoy (30 nov 2026). 1) Versión 1.003: 1,18 GB en PS5 y 2,34 GB en Xbox Series X|S (Push Square). 2) Más de 100 cambios: misiones que bloqueaban el avance en todos los capítulos y el clima atascado (notas de Rockstar vía ComicBook y Forbes). 3) Xbox Series: arreglada la tasa de cuadros incorrecta al reanudar el juego, y el aviso falso de 'no se pudo autoguardar'. 4) ¿La misión 'Catering Truck' te sale dos veces? Rockstar dice que con el parche basta con reiniciar el juego. 5) Las cuentas BuckMe vuelven a pagar intereses y se corrigen precios mal mostrados en tiendas.\n\n¿Ya te bajó el parche? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "¿Ya te bajó el parche? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮☀️",
+    "tiktok": "GTA 6 tiene parche nuevo hoy 🛠️ +100 cambios: misiones bloqueadas, clima pegado, FPS en Xbox… y la misión que se arregla reiniciando (ojo con el 4 👀) ¿Ya te bajó?",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#PS5",
+      "#Xbox",
+      "#gaming",
+      "#fabricadechelios"
+    ]
+  }
+}
