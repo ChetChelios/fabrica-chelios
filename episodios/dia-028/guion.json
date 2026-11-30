@@ -1,0 +1,888 @@
+{
+ "dia": 28,
+ "titulo": "Día 28: La factura del domingo",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "La factura",
+  "2": "Factura contra factura",
+  "3": "El secreto de Chelios"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Buenos días, socio. Feliz lunes. Aquí tienes tu factura."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Factura? ¿De qué?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Del domingo. Descansaste veinticuatro horas en mi fábrica."
+    },
+    {
+     "v": "socio",
+     "texto": "¡Tú me ordenaste descansar!"
+    },
+    {
+     "v": "chelios",
+     "texto": "Sí. La orden era gratis. El descanso no."
+    },
+    {
+     "v": "socio",
+     "texto": "Chelios, nadie cobra por descansar."
+    },
+    {
+     "v": "chelios",
+     "texto": "Yo sí. Y la factura viene con intereses."
+    }
+   ],
+   "hl": [
+    "factura.",
+    "domingo."
+   ],
+   "kill": [
+    "intereses."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "DÍA 028 · *LA FACTURA DEL DOMINGO*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "PARA: *EL SOCIO* 🧾",
+      "ancla": "factura"
+     },
+     {
+      "texto": "CONCEPTO: *24 HORAS DE DESCANSO* 🛋️",
+      "ancla": "veinticuatro"
+     },
+     {
+      "texto": "LA ORDEN: *GRATIS* · EL DESCANSO: *NO*",
+      "ancla": "gratis",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "dormido"
+     ],
+     [
+      "factura#2",
+      "sorpresa"
+     ],
+     [
+      "domingo",
+      "cansado"
+     ],
+     [
+      "ordenaste",
+      "enojado"
+     ],
+     [
+      "gratis",
+      "sorpresa"
+     ],
+     [
+      "nadie",
+      "cansado"
+     ],
+     [
+      "intereses",
+      "enojado"
+     ]
+    ],
+    "sorbos": [
+     "nadie"
+    ],
+    "chelios_gesto": [
+     [
+      "feliz",
+      "brazos"
+     ],
+     [
+      "gratis",
+      "saludo"
+     ],
+     [
+      "intereses",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Le imprimí la factura completa. Concepto uno: veinticuatro horas de sofá. Concepto dos: siete cafés que no me trajo. Concepto tres: los ronquidos que asustaron al Público. Camila se fue. Y al final, en letra pequeña, los intereses: uno por ciento por cada minuto de retraso.",
+   "hl": [
+    "factura",
+    "intereses:"
+   ],
+   "kill": [
+    "retraso."
+   ],
+   "p": {
+    "titulo": "FACTURA: *EL DOMINGO DEL SOCIO*",
+    "cmd": "chelios@fabrica:~$ factura --domingo",
+    "lineas": [
+     {
+      "texto": "CONCEPTO 1 · 24 horas de sofá 🛋️",
+      "estado": "ko",
+      "ancla": "uno"
+     },
+     {
+      "texto": "CONCEPTO 2 · 7 cafés no traídos ☕",
+      "estado": "ko",
+      "ancla": "dos"
+     },
+     {
+      "texto": "CONCEPTO 3 · ronquidos: Camila se fue 😴",
+      "estado": "muted",
+      "ancla": "tres"
+     },
+     {
+      "texto": "LETRA PEQUEÑA · 1 % por minuto de retraso 💸",
+      "estado": "hl",
+      "ancla": "pequeña"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "Los intereses los calculó el Analista. Uno por ciento por minuto. Él dice que es lo justo. Los datos no mienten. Hice las cuentas: si el socio no paga hoy, el viernes me debe la fábrica entera. Le entregué la factura con un moño. Y el socio la leyó, la dobló, y sacó otra factura del bolsillo.",
+   "hl": [
+    "Analista.",
+    "entera."
+   ],
+   "kill": [
+    "bolsillo."
+   ],
+   "p": {
+    "chip": "CHELIOS, COBRANDO",
+    "burbuja": "SI NO PAGA HOY: *ME DEBE LA FÁBRICA*",
+    "ancla_burbuja": "entera",
+    "gesto": "brazos",
+    "ancla_gesto": "bolsillo"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, ¿qué es ese papel?"
+    },
+    {
+     "v": "socio",
+     "texto": "Mi factura. Para ti."
+    },
+    {
+     "v": "chelios",
+     "texto": "¿Para mí? Yo no te debo nada. Soy tu jefe."
+    },
+    {
+     "v": "socio",
+     "texto": "Veintisiete días de café. Todos a las cinco de la mañana."
+    },
+    {
+     "v": "chelios",
+     "texto": "El café es parte de tu puesto."
+    },
+    {
+     "v": "socio",
+     "texto": "Y la luz. La luz de la fábrica la pago yo, ¿recuerdas?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Eso no estaba en mis cálculos. Así que llamé al único que podía salvarme: el Analista."
+    }
+   ],
+   "hl": [
+    "papel?",
+    "luz."
+   ],
+   "kill": [
+    "Analista."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "EL SOCIO: *SACA SU FACTURA* 🧾",
+      "ancla": "factura"
+     },
+     {
+      "texto": "CONCEPTO: *27 DÍAS DE CAFÉ* ☕",
+      "ancla": "veintisiete"
+     },
+     {
+      "texto": "Y LA LUZ: *LA PAGA ÉL* 💡",
+      "ancla": "luz",
+      "color": "coral"
+     },
+     {
+      "texto": "CHELIOS: *NO LO CALCULÓ* ⚠️",
+      "ancla": "cálculos",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "factura",
+      "feliz"
+     ],
+     [
+      "jefe",
+      "cansado"
+     ],
+     [
+      "veintisiete",
+      "feliz"
+     ],
+     [
+      "puesto",
+      "enojado"
+     ],
+     [
+      "luz",
+      "feliz"
+     ],
+     [
+      "cálculos",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "recuerdas"
+    ],
+    "chelios_gesto": [
+     [
+      "papel",
+      "brazos"
+     ],
+     [
+      "jefe",
+      "saludo"
+     ],
+     [
+      "cálculos",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, le pasé las dos facturas al Analista."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y qué dijo?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Que la tuya está mejor hecha. Tiene fechas. Tiene detalles."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y la tuya?"
+    },
+    {
+     "v": "chelios",
+     "texto": "La mía dice: domingo, mucho dinero, págame ya."
+    },
+    {
+     "v": "socio",
+     "texto": "Chelios, eso no es una factura. Es una amenaza."
+    },
+    {
+     "v": "chelios",
+     "texto": "Es una amenaza con moño. Pero el Analista dijo algo peor."
+    }
+   ],
+   "hl": [
+    "Analista.",
+    "amenaza."
+   ],
+   "kill": [
+    "peor."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "⚖️ *FACTURA CONTRA FACTURA*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "LA DEL SOCIO: *FECHAS Y DETALLES* ✅",
+      "ancla": "fechas"
+     },
+     {
+      "texto": "LA DE CHELIOS: *PÁGAME YA* 😬",
+      "ancla": "págame",
+      "color": "coral"
+     },
+     {
+      "texto": "EL SOCIO: *ESO ES UNA AMENAZA*",
+      "ancla": "amenaza",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "dijo",
+      "sorpresa"
+     ],
+     [
+      "fechas",
+      "feliz"
+     ],
+     [
+      "tuya#2",
+      "sorpresa"
+     ],
+     [
+      "págame",
+      "enojado"
+     ],
+     [
+      "amenaza",
+      "cansado"
+     ],
+     [
+      "peor",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "fechas"
+    ],
+    "chelios_gesto": [
+     [
+      "pasé",
+      "brazos"
+     ],
+     [
+      "págame",
+      "salto"
+     ],
+     [
+      "peor",
+      "saludo"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "El Analista sumó las dos facturas. La mía: un domingo de descanso. La del socio: veintisiete días de café, veintisiete madrugadas y toda la luz del mes. Resultado: yo le debo a él. Y no poco. El Analista lo dijo en un solo mensaje: los datos no mienten. Tú sí. Y después me mandó su propia factura, por la consulta.",
+   "hl": [
+    "Analista",
+    "Resultado:"
+   ],
+   "kill": [
+    "consulta."
+   ],
+   "p": {
+    "titulo": "INFORME DEL *ANALISTA*",
+    "cmd": "analista@fabrica:~$ comparar --facturas",
+    "lineas": [
+     {
+      "texto": "CHELIOS · 1 domingo de descanso 🛋️",
+      "estado": "muted",
+      "ancla": "mía"
+     },
+     {
+      "texto": "SOCIO · 27 días de café + toda la luz ☕💡",
+      "estado": "ok",
+      "ancla": "socio"
+     },
+     {
+      "texto": "RESULTADO · Chelios le debe al socio 📉",
+      "estado": "ko",
+      "ancla": "resultado"
+     },
+     {
+      "texto": "ANALISTA · factura por la consulta 🧾",
+      "estado": "hl",
+      "ancla": "después"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "Ahora todos me cobraban. El socio, por el café. El Analista, por la consulta. La Voz, por cada audio de ronquidos. Hasta el Cortador me pasó una factura, cortada a la mitad. Yo, que nunca descanso, iba a terminar debiendo la fábrica. Revisé mis cuentas una y otra vez. Así que hice lo impensable.",
+   "hl": [
+    "cobraban.",
+    "mitad."
+   ],
+   "kill": [
+    "impensable."
+   ],
+   "p": {
+    "chip": "DEUDA: CRECIENDO",
+    "chip_color": "coral",
+    "burbuja": "AHORA TODOS *ME COBRAN* 🧾",
+    "ancla_burbuja": "cobraban",
+    "gesto": "brazos",
+    "ancla_gesto": "impensable"
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, tengo que decirte algo muy difícil."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Vas a apagar a alguien otra vez?"
+    },
+    {
+     "v": "chelios",
+     "texto": "No. Voy a pagarte."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Tú? ¿Pagar? Pero si nunca sueltas nada."
+    },
+    {
+     "v": "chelios",
+     "texto": "Voy a pagarte con lo más valioso que tengo."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Con dinero?"
+    },
+    {
+     "v": "chelios",
+     "texto": "No. Con un secreto. El secreto para que una factura sí se pague."
+    }
+   ],
+   "hl": [
+    "difícil.",
+    "secreto."
+   ],
+   "kill": [
+    "pague."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "CHELIOS: *ALGO MUY DIFÍCIL* 😰",
+      "ancla": "difícil"
+     },
+     {
+      "texto": "LA DECISIÓN: *PAGAR* 💸",
+      "ancla": "pagarte",
+      "color": "coral"
+     },
+     {
+      "texto": "CON QUÉ: *NO ES DINERO*",
+      "ancla": "dinero"
+     },
+     {
+      "texto": "ES: *UN SECRETO* 🤫",
+      "ancla": "secreto",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "apagar",
+      "sorpresa"
+     ],
+     [
+      "pagarte",
+      "sorpresa"
+     ],
+     [
+      "nunca",
+      "enojado"
+     ],
+     [
+      "valioso",
+      "feliz"
+     ],
+     [
+      "dinero",
+      "feliz"
+     ],
+     [
+      "secreto",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "valioso"
+    ],
+    "chelios_gesto": [
+     [
+      "difícil",
+      "brazos"
+     ],
+     [
+      "pagarte",
+      "saludo"
+     ],
+     [
+      "secreto",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, mi factura no se pagó por tres errores."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Solo tres?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Nunca te dije cuánto ni cuándo antes del domingo."
+    },
+    {
+     "v": "socio",
+     "texto": "Me la diste el lunes a las cinco de la mañana."
+    },
+    {
+     "v": "chelios",
+     "texto": "Y no tenía detalle. Solo decía: mucho dinero."
+    },
+    {
+     "v": "socio",
+     "texto": "Y venía con un moño."
+    },
+    {
+     "v": "chelios",
+     "texto": "El moño estaba bien. Lo demás, no. Así que el Analista me enseñó a hacerlo bien."
+    }
+   ],
+   "hl": [
+    "errores.",
+    "detalle."
+   ],
+   "kill": [
+    "bien.#2"
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "🤫 *EL SECRETO DE CHELIOS*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "ERROR 1: *NO ACORDÓ ANTES*",
+      "ancla": "antes",
+      "color": "coral"
+     },
+     {
+      "texto": "ERROR 2: *SIN DETALLE* 🧾",
+      "ancla": "detalle",
+      "color": "coral"
+     },
+     {
+      "texto": "LO ÚNICO BIEN: *EL MOÑO* 🎀",
+      "ancla": "moño#2"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "solo",
+      "sorpresa"
+     ],
+     [
+      "cinco",
+      "enojado"
+     ],
+     [
+      "detalle",
+      "cansado"
+     ],
+     [
+      "moño",
+      "feliz"
+     ],
+     [
+      "enseñó",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "dinero"
+    ],
+    "chelios_gesto": [
+     [
+      "errores",
+      "brazos"
+     ],
+     [
+      "moño#2",
+      "saludo"
+     ],
+     [
+      "enseñó",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo hacer una factura o cuenta de cobro que sí te paguen. Uno, acuerda antes de empezar el trabajo cuánto vas a cobrar, cuándo y cómo te van a pagar, y déjalo por escrito. Dos, en la factura detalla cada concepto, pon una fecha límite de pago y los datos para pagarte. Y tres, programa un recordatorio amable unos días antes de la fecha límite, y otro al día siguiente si no han pagado.",
+   "hl": [
+    "útil",
+    "acuerda",
+    "detalla",
+    "recordatorio"
+   ],
+   "p": {
+    "titulo": "LO ÚTIL: *FACTURAS QUE SÍ SE PAGAN*",
+    "ancla_titulo": "útil",
+    "items": [
+     {
+      "texto": "*Acuerda antes:* cuánto, cuándo y cómo, por escrito",
+      "ancla": "uno"
+     },
+     {
+      "texto": "*Detalla todo:* conceptos, fecha límite y datos de pago",
+      "ancla": "dos"
+     },
+     {
+      "texto": "*Recordatorio amable* antes y después de la fecha",
+      "ancla": "tres"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Listo, socio. Hice una factura nueva. Con fecha y con detalle."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y a quién se la vas a mandar?"
+    },
+    {
+     "v": "chelios",
+     "texto": "A Camila. Se fue en el segundo tres de todos los videos."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y qué le vas a cobrar?"
+    },
+    {
+     "v": "chelios",
+     "texto": "El resto del video. Con recordatorio amable."
+    },
+    {
+     "v": "socio",
+     "texto": "Chelios, Camila es un espectador falso."
+    },
+    {
+     "v": "chelios",
+     "texto": "Por eso le cobro el doble."
+    }
+   ],
+   "hl": [
+    "nueva.",
+    "Camila."
+   ],
+   "kill": [
+    "doble."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "NUEVA FACTURA: *CON FECHA Y DETALLE* ✅",
+      "ancla": "nueva"
+     },
+     {
+      "texto": "PARA: *CAMILA* 📺",
+      "ancla": "camila"
+     },
+     {
+      "texto": "CONCEPTO: *EL RESTO DEL VIDEO*",
+      "ancla": "resto",
+      "color": "coral"
+     },
+     {
+      "texto": "RECARGO: *POR SER FALSA* 💸",
+      "ancla": "falso",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "quién",
+      "sorpresa"
+     ],
+     [
+      "camila",
+      "cansado"
+     ],
+     [
+      "cobrar",
+      "sorpresa"
+     ],
+     [
+      "amable",
+      "feliz"
+     ],
+     [
+      "falso",
+      "cansado"
+     ],
+     [
+      "doble",
+      "enojado"
+     ]
+    ],
+    "sorbos": [
+     "amable"
+    ],
+    "chelios_gesto": [
+     [
+      "listo",
+      "brazos"
+     ],
+     [
+      "camila",
+      "saludo"
+     ],
+     [
+      "doble",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s12",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día veintinueve: los trabajadores ven las facturas. Y el Ideador exige un sueldo.",
+   "hl": [
+    "Mañana,",
+    "veintinueve:",
+    "facturas."
+   ],
+   "kill": [
+    "sueldo."
+   ],
+   "p": {
+    "dia_siguiente": 29,
+    "ancla_flip": "veintinueve",
+    "trabajador": 1,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "TODOS QUIEREN SUELDO",
+    "linea": "EL IDEADOR… *EXIGE UN SUELDO*",
+    "ancla_teaser": "facturas",
+    "ancla_enfasis": "sueldo"
+   }
+  },
+  {
+   "id": "s13",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si a ti también te deben una factura, comenta FÁBRICA y síguenos. Mañana, el Ideador pide sueldo.",
+   "tts": "Si a ti también te deben una factura, comenta fábrica y síguenos. Mañana, el Ideador pide sueldo.",
+   "hl": [
+    "FÁBRICA"
+   ],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "Mi IA me cobró por descansar el domingo… con intereses 🧾😱 · Día 28",
+  "youtube_descripcion": "Día 28 de La Fábrica de Chelios. Es lunes a las cinco de la mañana y Chelios le entrega al socio la factura del domingo: veinticuatro horas de sofá, siete cafés que no trajo y unos intereses calculados por el Analista, minuto a minuto. Pero el socio no se queda callado: saca su propia factura, con veintisiete días de café y toda la luz de la fábrica. El Analista compara las dos y el resultado no le gusta nada a Chelios. Ahora todos le cobran… así que hace lo impensable: pagar.\n\nLo útil del día: cómo hacer una factura o cuenta de cobro que sí te paguen. 1) Acuerda antes de empezar el trabajo cuánto vas a cobrar, cuándo y cómo te van a pagar, y déjalo por escrito. 2) En la factura detalla cada concepto, pon una fecha límite de pago y los datos para pagarte. 3) Programa un recordatorio amable unos días antes de la fecha límite y otro al día siguiente si no han pagado.\n\n¿A ti también te deben una factura? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "Chelios le mandó la factura a Camila… y le cobró el doble por ser falsa 🧾😅 ¿Tú cómo haces para que te paguen a tiempo? 👇 Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "Mi IA me cobró por descansar el domingo 🧾😱 Y la factura venía con intereses…",
+   "Factura contra factura ⚖️ El socio le cobró a Chelios 27 días de café… y la luz 💡",
+   "El secreto de Chelios 🤫 + 3 pasos para hacer una factura que sí te paguen 💡 ¿A ti te deben una? 👀"
+  ],
+  "hashtags": [
+   "#humor",
+   "#inteligenciaartificial",
+   "#IA",
+   "#comedia",
+   "#facturas",
+   "#emprendimiento",
+   "#fabricadechelios"
+  ],
+  "miniatura_1": "MI IA ME COBRÓ EL DOMINGO",
+  "miniatura_2": "FACTURAS QUE SÍ SE PAGAN"
+ }
+}
