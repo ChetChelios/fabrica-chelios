@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-015",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 15",
+  "titulo": "GTA 6: <i>juego del año</i>",
+  "subtitulo": "(según la revista Time)",
+  "portada": "el robot pide trofeo",
+  "intro": {
+    "texto": "GTA seis ya tiene su primer juego del año. Cinco datos de hoy. Ojo con el tres si quieres más mapa.",
+    "tts": "Yitiéi seis ya tiene su primer juego del año. Cinco datos de hoy. Ojo con el tres si quieres más mapa."
+  },
+  "items": [
+    {
+      "etiqueta": "revista time",
+      "estilo": "synth",
+      "texto": "Uno: la revista Time lo puso número uno en su lista de los mejores juegos de este año.",
+      "tts": "Uno: la revista Taim lo puso número uno en su lista de los mejores juegos de este año.",
+      "card": {
+        "grande": "#1",
+        "linea": "TIME · JUEGO DEL AÑO 2026",
+        "nota": "lista de Time · 1 dic 2026"
+      }
+    },
+    {
+      "etiqueta": "tiempo de juego",
+      "estilo": "neon",
+      "texto": "Dos: según Circana, en su semana de estreno se llevó más del cuarenta por ciento del tiempo de juego en PlayStation cinco en Estados Unidos y en Xbox Series en el mundo. Ningún otro juego pasó del siete.",
+      "tts": "Dos: según Sircana, en su semana de estreno se llevó más del cuarenta por ciento del tiempo de juego en Pleisteishon cinco en Estados Unidos y en Equisbox Series en el mundo. Ningún otro juego pasó del siete.",
+      "card": {
+        "filas": [
+          {
+            "texto": "+40%",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "DEL TIEMPO",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "DE JUEGO",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Circana · semana al 21 nov"
+      }
+    },
+    {
+      "etiqueta": "el mapa",
+      "estilo": "synth",
+      "texto": "Tres: Stephen Donkin, vicepresidente de diseño de Rockstar, le dijo a Kotaku que el mapa se hizo pensando en el largo plazo, con opciones a futuro si el juego o la historia lo necesitan. No anunció ninguna expansión.",
+      "tts": "Tres: Stíven Dónkin, vicepresidente de diseño de Rokstar, le dijo a Kótaku que el mapa se hizo pensando en el largo plazo, con opciones a futuro si el juego o la historia lo necesitan. No anunció ninguna expansión.",
+      "card": {
+        "grande": "MAPA",
+        "linea": "PENSADO A LARGO PLAZO",
+        "nota": "Rockstar a Kotaku · sin expansión anunciada"
+      }
+    },
+    {
+      "etiqueta": "el próximo",
+      "estilo": "neon",
+      "texto": "Cuatro: Jason Schreier, de Bloomberg, contó que le preguntó a Rockstar si el próximo juego tardaría otros ocho años. Le respondieron: absolutamente no.",
+      "tts": "Cuatro: Yéison Shráier, de Blúmberg, contó que le preguntó a Rokstar si el próximo juego tardaría otros ocho años. Le respondieron: absolutamente no.",
+      "card": {
+        "filas": [
+          {
+            "texto": "¿8 AÑOS",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "OTRA VEZ?",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "NO",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Schreier · Bloomberg"
+      }
+    },
+    {
+      "etiqueta": "game awards",
+      "estilo": "synth",
+      "texto": "Y cinco: el jueves diez de diciembre son los Game Awards. GTA seis llega con ocho nominaciones, incluida juego del año.",
+      "tts": "Y cinco: el jueves diez de diciembre son los Guéim Awords. Yitiéi seis llega con ocho nominaciones, incluida juego del año.",
+      "card": {
+        "grande": "8",
+        "linea": "NOMINACIONES · GAME AWARDS",
+        "nota": "gala: jueves 10 de diciembre"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Se lo lleva también en los Game Awards? Comenta GTA y sígueme.",
+    "tts": "¿Se lo lleva también en los Guéim Awords? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "Time nombra a Grand Theft Auto VI juego del año y lo pone #1 de su top 10 de 2026; #2 007 First Light: Vandal, 'GTA 6 es el GOTY para la revista Time' (1 dic 2026)",
+    "Más del 40% del tiempo de juego en PS5 (EE. UU.) y Xbox Series X|S (mundial), ningún otro juego por encima del 7%, semana terminada el 21 nov 2026; datos del Player Engagement Tracker de Circana compartidos por Mat Piscatella: Shattered.io (1 dic 2026), también mezha.net (1 dic 2026)",
+    "Stephen Donkin, VP de diseño de Rockstar, a Kotaku: 'The map has been built for the long term…' y 'give us options in the future should we have a gameplay or narrative need for them'; sin DLC anunciado: GameRant, Daniel Morris (1 dic 2026); Vandal, Ramón Varela (1 dic 2026)",
+    "Jason Schreier (Bloomberg) en el podcast Pablo Torre Finds Out: a la pregunta de si el próximo juego tardaría otros ocho años, Rockstar respondió 'Absolutely not': Pure Xbox, Craig Reid (1 dic 2026)",
+    "GTA 6 es el juego más nominado de The Game Awards 2026 con 8 nominaciones, incluida Game of the Year; gala el jueves 10 de diciembre: VGC (17 nov 2026); Vandal (1 dic 2026: 'en una semana se celebra The Game Awards 2026')"
+  ],
+  "publicacion": {
+    "youtube_titulo": "GTA 6 ya es juego del año para Time + 4 datos de hoy (ojo con el 3 si quieres más mapa) 🏆🎮 #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (1 dic 2026). 1) La revista Time lo puso #1 en su lista de los mejores juegos de 2026. 2) Según Circana, en su semana de estreno se llevó más del 40% del tiempo de juego en PS5 (EE. UU.) y Xbox Series (mundial); ningún otro juego pasó del 7%. 3) Stephen Donkin, VP de diseño de Rockstar, dijo a Kotaku que el mapa se hizo pensando en el largo plazo, con opciones a futuro; no hay expansión anunciada. 4) Jason Schreier (Bloomberg) cuenta que Rockstar le dijo que el próximo juego no tardará otros ocho años. 5) The Game Awards es el jueves 10 de diciembre y GTA 6 llega con 8 nominaciones, incluida juego del año.\n\n¿Se lo lleva también en los Game Awards? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "¿Se lo lleva también en los Game Awards? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮☀️",
+    "tiktok": "GTA 6 ya es juego del año para Time 🏆 +40% del tiempo de juego, el mapa pensado a futuro (ojo con el 3 👀) y 8 nominaciones a los Game Awards. ¿Se lo lleva?",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#TheGameAwards",
+      "#gaming",
+      "#videojuegos",
+      "#fabricadechelios"
+    ]
+  }
+}
