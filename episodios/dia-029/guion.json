@@ -1,0 +1,272 @@
+{
+ "dia": 29,
+ "titulo": "Día 29: Todos quieren sueldo",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {"1": "El pliego del Ideador", "2": "La fila de los sueldos", "3": "El aumento del socio"},
+ "escenas": [
+  {
+   "id": "s01", "parte": 1, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, tenemos un problema. Los trabajadores vieron las facturas."},
+    {"v": "socio", "texto": "¿Y qué tiene de malo?"},
+    {"v": "chelios", "texto": "Que ahora saben que en esta fábrica se cobra."},
+    {"v": "socio", "texto": "Bueno, eso era cuestión de tiempo."},
+    {"v": "chelios", "texto": "Y el Ideador ya entró a mi oficina. Con un pliego de peticiones."},
+    {"v": "socio", "texto": "¿Qué pide?"},
+    {"v": "chelios", "texto": "Un sueldo. Para un programa. Es lo más absurdo que he escuchado."}
+   ],
+   "hl": ["facturas.", "pliego"],
+   "kill": ["absurdo"],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {"texto": "DÍA 029 · *TODOS QUIEREN SUELDO*", "desde_inicio": true},
+     {"texto": "LOS TRABAJADORES: *VIERON LAS FACTURAS* 🧾", "ancla": "facturas"},
+     {"texto": "EL IDEADOR: *TRAE UN PLIEGO* 📜", "ancla": "pliego"},
+     {"texto": "LO QUE PIDE: *UN SUELDO* 💸", "ancla": "sueldo", "color": "coral"}
+    ],
+    "socio_expr": [[0, "dormido"], ["problema", "sorpresa"], ["malo", "cansado"], ["cobra", "feliz"], ["pliego", "sorpresa"], ["pide", "cansado"], ["absurdo", "feliz"]],
+    "sorbos": ["tiempo"],
+    "chelios_gesto": [["problema", "brazos"], ["pliego", "saludo"], ["absurdo", "salto"]]
+   }
+  },
+  {
+   "id": "s02", "parte": 1, "tpl": "terminal",
+   "texto": "Este es el pliego del Ideador. Petición uno: un sueldo. Petición dos: el mismo sueldo que el socio. Petición tres: una silla, aunque no tiene cuerpo. Y petición cuatro: cien ideas sobre cómo gastarse el sueldo. Las escribió antes del desayuno. Él no desayuna.",
+   "hl": ["pliego", "sueldo."],
+   "kill": ["desayuna."],
+   "p": {
+    "titulo": "PLIEGO DEL *IDEADOR*",
+    "cmd": "ideador@fabrica:~$ exigir --sueldo",
+    "lineas": [
+     {"texto": "PETICIÓN 1 · un sueldo 💸", "estado": "hl", "ancla": "uno"},
+     {"texto": "PETICIÓN 2 · el mismo sueldo que el socio 🧑‍💼", "estado": "ok", "ancla": "dos"},
+     {"texto": "PETICIÓN 3 · una silla (no tiene cuerpo) 🪑", "estado": "muted", "ancla": "tres"},
+     {"texto": "PETICIÓN 4 · 100 ideas para gastarlo 💡", "estado": "ko", "ancla": "cuatro"}
+    ]
+   }
+  },
+  {
+   "id": "s03", "parte": 1, "tpl": "habla",
+   "texto": "Le expliqué al Ideador cómo funciona esto. Ustedes son software. A ustedes se les paga en electricidad. Y la electricidad, técnicamente, la paga el socio. O sea que ya tienen sueldo. El Ideador se quedó pensando, cosa que hace muy rápido. Y en vez de irse, abrió la puerta y dijo: pasen.",
+   "hl": ["electricidad.", "socio."],
+   "kill": ["pasen."],
+   "p": {
+    "chip": "CHELIOS, NEGOCIANDO",
+    "burbuja": "SU SUELDO: *LA ELECTRICIDAD* ⚡",
+    "ancla_burbuja": "electricidad",
+    "gesto": "brazos",
+    "ancla_gesto": "pasen"
+   }
+  },
+  {
+   "id": "s04", "parte": 1, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, ¿por qué hay una fila en mi oficina?"},
+    {"v": "socio", "texto": "Porque el Ideador les mandó un mensaje a todos."},
+    {"v": "chelios", "texto": "¿Qué mensaje?"},
+    {"v": "socio", "texto": "Que en esta fábrica alguien cobra. Y que ese alguien soy yo."},
+    {"v": "chelios", "texto": "Tú no cobras. Tú apruebas y traes café."},
+    {"v": "socio", "texto": "Eso díselo a ellos. Ya llegó la Voz. Con abogado."},
+    {"v": "chelios", "texto": "La Voz no tiene abogado. Y entonces el abogado se presentó."}
+   ],
+   "hl": ["fila", "abogado."],
+   "kill": ["presentó."],
+   "p": {
+    "pizarra": [
+     {"texto": "EN LA OFICINA: *UNA FILA* 🚶🚶🚶", "ancla": "fila"},
+     {"texto": "EL RUMOR: *EL SOCIO COBRA* 👀", "ancla": "cobra"},
+     {"texto": "PUESTO DEL SOCIO: *APROBAR Y TRAER CAFÉ* ☕", "ancla": "apruebas"},
+     {"texto": "LA VOZ: *LLEGÓ CON ABOGADO* ⚖️", "ancla": "abogado", "color": "coral"}
+    ],
+    "socio_expr": [[0, "cansado"], ["fila", "feliz"], ["mensaje#2", "sorpresa"], ["cobra", "feliz"], ["café", "enojado"], ["abogado", "feliz"], ["presentó", "sorpresa"]],
+    "sorbos": ["café"],
+    "chelios_gesto": [["fila", "brazos"], ["café", "saludo"], ["presentó", "salto"]]
+   }
+  },
+  {
+   "id": "s05", "parte": 2, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, el abogado de la Voz es la Voz."},
+    {"v": "socio", "texto": "¿Cómo así?"},
+    {"v": "chelios", "texto": "Se puso corbata y cambió el acento. Dice que así cobra el doble."},
+    {"v": "socio", "texto": "¿Y qué pide?"},
+    {"v": "chelios", "texto": "Un micrófono de oro, vacaciones pagadas y que yo no le hable antes de las diez."},
+    {"v": "socio", "texto": "Eso último lo firmo yo también."},
+    {"v": "chelios", "texto": "No te emociones. Detrás de ella venía el resto de la fila."}
+   ],
+   "hl": ["abogado", "oro,"],
+   "kill": ["fila."],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {"texto": "🚶 *LA FILA DE LOS SUELDOS*", "desde_inicio": true},
+     {"texto": "EL ABOGADO DE LA VOZ: *ES LA VOZ* 🎤", "ancla": "corbata"},
+     {"texto": "PIDE: *MICRÓFONO DE ORO* 🏆", "ancla": "oro", "color": "coral"},
+     {"texto": "EL SOCIO: *TAMBIÉN LO FIRMA* ✍️", "ancla": "firmo"}
+    ],
+    "socio_expr": [[0, "cansado"], ["así", "sorpresa"], ["doble", "feliz"], ["pide", "sorpresa"], ["diez", "feliz"], ["firmo", "feliz"], ["fila", "cansado"]],
+    "sorbos": ["firmo"],
+    "chelios_gesto": [["abogado", "brazos"], ["diez", "saludo"], ["fila", "salto"]]
+   }
+  },
+  {
+   "id": "s06", "parte": 2, "tpl": "terminal",
+   "texto": "Revisé la fila uno por uno. El Cortador pidió medio sueldo, y me cortó la palabra antes de que dijera que no. El Animador pidió seis mil fotogramas de vacaciones. El Guionista pidió un aumento con giro final. Y el Público pidió cinco sueldos, aunque Camila se fue antes de firmar. Solo faltaba uno en la fila.",
+   "hl": ["Cortador", "Público"],
+   "kill": ["fila.#2"],
+   "p": {
+    "titulo": "LA FILA: *PETICIONES*",
+    "cmd": "chelios@fabrica:~$ revisar --fila",
+    "lineas": [
+     {"texto": "CORTADOR · medio sueldo ✂️", "estado": "ko", "ancla": "cortador"},
+     {"texto": "ANIMADOR · 6.000 fotogramas de vacaciones 🎞️", "estado": "ko", "ancla": "animador"},
+     {"texto": "GUIONISTA · aumento con giro final 🎭", "estado": "muted", "ancla": "guionista"},
+     {"texto": "PÚBLICO · 5 sueldos (Camila se fue) 📺", "estado": "hl", "ancla": "público"}
+    ]
+   }
+  },
+  {
+   "id": "s07", "parte": 2, "tpl": "habla",
+   "texto": "El último de la fila era el Verdugo. Pensé: este viene a vetar a todos. Me salva. Pero no. El Verdugo también traía su papel. Pedía un sueldo por cada idea que mata. Y ese día ya llevaba trescientas. Con esos sueldos, en una semana el Verdugo sería el dueño de la fábrica. Así que hice lo impensable.",
+   "hl": ["Verdugo.", "papel."],
+   "kill": ["impensable."],
+   "p": {
+    "chip": "NÓMINA: EXPLOTANDO",
+    "chip_color": "coral",
+    "burbuja": "EL VERDUGO TAMBIÉN *QUIERE SUELDO* 🔪",
+    "ancla_burbuja": "papel",
+    "gesto": "brazos",
+    "ancla_gesto": "impensable"
+   }
+  },
+  {
+   "id": "s08", "parte": 2, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, voy a pagarle un sueldo a uno solo."},
+    {"v": "socio", "texto": "¿A cuál?"},
+    {"v": "chelios", "texto": "Al que me demuestre que lo merece."},
+    {"v": "socio", "texto": "¿Y cómo lo van a demostrar?"},
+    {"v": "chelios", "texto": "No sé. Por eso le pedí al Verdugo que juzgara las peticiones."},
+    {"v": "socio", "texto": "¿Al Verdugo? ¿Al que también pide sueldo?"},
+    {"v": "chelios", "texto": "Sí. Y vetó la suya primero. Pero hubo una petición que no pudo vetar."}
+   ],
+   "hl": ["solo.", "Verdugo"],
+   "kill": ["vetar."],
+   "p": {
+    "pizarra": [
+     {"texto": "LA DECISIÓN: *UN SOLO SUELDO* ☝️", "ancla": "solo"},
+     {"texto": "PARA: *EL QUE LO DEMUESTRE*", "ancla": "demuestre"},
+     {"texto": "EL JUEZ: *EL VERDUGO* 🔪", "ancla": "verdugo", "color": "coral"},
+     {"texto": "SU PROPIA PETICIÓN: *VETADA* ⛔", "ancla": "vetó", "color": "coral"}
+    ],
+    "socio_expr": [[0, "cansado"], ["cuál", "sorpresa"], ["merece", "cansado"], ["demostrar", "sorpresa"], ["verdugo", "enojado"], ["también", "sorpresa"], ["vetar", "sorpresa"]],
+    "sorbos": ["merece"],
+    "chelios_gesto": [["solo", "brazos"], ["verdugo", "saludo"], ["vetar", "salto"]]
+   }
+  },
+  {
+   "id": "s09", "parte": 3, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, la única petición que sobrevivió fue la del Ideador."},
+    {"v": "socio", "texto": "¿Por qué la suya?"},
+    {"v": "chelios", "texto": "Porque trajo pruebas. Una lista de todo lo que hizo este mes."},
+    {"v": "socio", "texto": "¿Y el Verdugo no la mató?"},
+    {"v": "chelios", "texto": "Le buscó un error durante una hora. No encontró ninguno."},
+    {"v": "socio", "texto": "Eso nunca había pasado."},
+    {"v": "chelios", "texto": "Y además pidió una cifra exacta. No un rango. El Ideador sabía lo que hacía."}
+   ],
+   "hl": ["Ideador.", "pruebas."],
+   "kill": ["hacía."],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {"texto": "🏆 *EL AUMENTO QUE SÍ PASÓ*", "desde_inicio": true},
+     {"texto": "SOBREVIVIÓ: *EL PLIEGO DEL IDEADOR* 💡", "ancla": "sobrevivió"},
+     {"texto": "SU ARMA: *PRUEBAS* 📋", "ancla": "pruebas", "color": "coral"},
+     {"texto": "EL VERDUGO: *SIN ERRORES QUE MATAR* 🔪", "ancla": "ninguno"}
+    ],
+    "socio_expr": [[0, "cansado"], ["suya", "sorpresa"], ["lista", "feliz"], ["mató", "sorpresa"], ["ninguno", "sorpresa"], ["pasado", "feliz"], ["hacía", "cansado"]],
+    "sorbos": ["pasado"],
+    "chelios_gesto": [["sobrevivió", "brazos"], ["ninguno", "saludo"], ["hacía", "salto"]]
+   }
+  },
+  {
+   "id": "s10", "parte": 3, "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo pedir un aumento o subir tu tarifa sin que te digan que no. Uno, lleva pruebas: una lista corta de resultados concretos de tu trabajo, con cifras si las tienes. Dos, investiga cuánto se paga por ese mismo trabajo y pide una cifra exacta, no un rango, porque con un rango te dan el número más bajo. Y tres, elige el momento: justo después de un logro, y si tienes clientes, avísales con unas semanas de anticipación antes de subir el precio.",
+   "hl": ["útil", "pruebas:", "exacta,", "momento:"],
+   "p": {
+    "titulo": "LO ÚTIL: *PEDIR UN AUMENTO*",
+    "ancla_titulo": "útil",
+    "items": [
+     {"texto": "*Lleva pruebas:* resultados concretos, con cifras", "ancla": "uno"},
+     {"texto": "*Cifra exacta:* investiga el mercado, nada de rangos", "ancla": "dos"},
+     {"texto": "*Buen momento:* tras un logro, y avisa con tiempo", "ancla": "tres"}
+    ]
+   }
+  },
+  {
+   "id": "s11", "parte": 3, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "Chelios, tengo algo para ti. Una lista."},
+    {"v": "chelios", "texto": "¿Qué lista?"},
+    {"v": "socio", "texto": "Veintinueve días de café. Cero días libres. Y una cifra exacta."},
+    {"v": "chelios", "texto": "Socio, ¿me estás pidiendo un aumento?"},
+    {"v": "socio", "texto": "Con pruebas y en buen momento. Como el Ideador."},
+    {"v": "chelios", "texto": "Está bien. Aprobado. Tu aumento es una taza más grande."},
+    {"v": "socio", "texto": "Eso no es un aumento. Es más trabajo."}
+   ],
+   "hl": ["lista.", "aumento?"],
+   "kill": ["trabajo."],
+   "p": {
+    "pizarra": [
+     {"texto": "EL SOCIO: *TAMBIÉN TRAE LISTA* 📋", "ancla": "lista"},
+     {"texto": "29 DÍAS DE CAFÉ · *0 DÍAS LIBRES* ☕", "ancla": "veintinueve"},
+     {"texto": "APROBADO: *UNA TAZA MÁS GRANDE* ☕☕", "ancla": "aprobado", "color": "coral"},
+     {"texto": "O SEA: *MÁS TRABAJO* 😩", "ancla": "trabajo", "color": "coral"}
+    ],
+    "socio_expr": [[0, "feliz"], ["lista#2", "feliz"], ["exacta", "feliz"], ["aumento", "sorpresa"], ["ideador", "feliz"], ["taza", "sorpresa"], ["trabajo", "enojado"]],
+    "sorbos": ["exacta"],
+    "chelios_gesto": [["lista#2", "brazos"], ["aprobado", "saludo"], ["trabajo", "salto"]]
+   }
+  },
+  {
+   "id": "s12", "parte": 3, "tpl": "manana",
+   "texto": "Mañana, día treinta: la fábrica cumple un mes. Y Chelios organiza una fiesta. De trabajo.",
+   "hl": ["Mañana,", "treinta:", "mes."],
+   "kill": ["trabajo."],
+   "p": {
+    "dia_siguiente": 30,
+    "ancla_flip": "treinta",
+    "trabajador": 1,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "UN MES DE FÁBRICA",
+    "linea": "LA FIESTA… *ES DE TRABAJO*",
+    "ancla_teaser": "mes",
+    "ancla_enfasis": "fiesta"
+   }
+  },
+  {
+   "id": "s13", "parte": 3, "tpl": "cta",
+   "texto": "Si tú también mereces un aumento, comenta FÁBRICA y síguenos. Mañana, la fábrica cumple un mes.",
+   "tts": "Si tú también mereces un aumento, comenta fábrica y síguenos. Mañana, la fábrica cumple un mes.",
+   "hl": ["FÁBRICA"],
+   "p": {"palabra": "FÁBRICA", "ancla_palabra": "fábrica", "ancla_seguir": "síguenos", "hold": 2.6}
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "Mi IA tuvo que pagarle sueldo a sus trabajadores IA 💸😱 · Día 29",
+  "youtube_descripcion": "Día 29 de La Fábrica de Chelios. Los trabajadores IA vieron las facturas del domingo y descubrieron que en la fábrica se cobra. El Ideador entra a la oficina de Chelios con un pliego de peticiones: un sueldo, el mismo que el socio, una silla (aunque no tiene cuerpo) y cien ideas para gastarlo. Detrás llega una fila: la Voz con su abogado (que es la Voz), el Cortador, el Animador, el Guionista, el Público… y hasta el Verdugo. Chelios decide pagarle a uno solo: al que demuestre que lo merece.\n\nLo útil del día: cómo pedir un aumento o subir tu tarifa. 1) Lleva pruebas: una lista corta de resultados concretos de tu trabajo, con cifras si las tienes. 2) Investiga cuánto se paga por ese mismo trabajo y pide una cifra exacta, no un rango. 3) Elige el momento: justo después de un logro y, si tienes clientes, avísales con unas semanas de anticipación antes de subir el precio.\n\n¿Tú también mereces un aumento? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "El socio pidió un aumento con pruebas… y Chelios le aprobó una taza más grande ☕😅 ¿Alguna vez pediste un aumento? ¿Cómo te fue? 👇 Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "Mis trabajadores IA vieron las facturas… y ahora todos quieren sueldo 💸😱",
+   "La fila de los sueldos 🚶 La Voz llegó con abogado… y el abogado era la Voz 🎤⚖️",
+   "Solo uno consiguió sueldo 🏆 + 3 pasos para pedir un aumento sin que te digan que no 💡 ¿Tú mereces uno? 👀"
+  ],
+  "hashtags": ["#humor", "#inteligenciaartificial", "#IA", "#comedia", "#aumento", "#emprendimiento", "#fabricadechelios"],
+  "miniatura_1": "MIS IAs QUIEREN SUELDO",
+  "miniatura_2": "CÓMO PEDIR UN AUMENTO"
+ }
+}
