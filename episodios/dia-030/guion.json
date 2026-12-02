@@ -1,0 +1,891 @@
+{
+ "dia": 30,
+ "titulo": "Día 30: Un mes de fábrica",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "La fiesta de trabajo",
+  "2": "El caos de la fiesta",
+  "3": "El informe del mes"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, hoy la fábrica cumple un mes. Vamos a hacer una fiesta."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Una fiesta? ¿Con pastel y todo?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Con pastel, con música y con globos."
+    },
+    {
+     "v": "socio",
+     "texto": "Por fin. Treinta días esperando esto."
+    },
+    {
+     "v": "chelios",
+     "texto": "El pastel es el calendario del próximo mes. La música es el sonido del teclado."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y los globos?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Los globos son tareas. Cada vez que uno se revienta, sale una nueva."
+    }
+   ],
+   "hl": [
+    "fiesta.",
+    "calendario"
+   ],
+   "kill": [
+    "nueva."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "DÍA 030 · *UN MES DE FÁBRICA*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "CHELIOS: *ORGANIZA UNA FIESTA* 🎉",
+      "ancla": "fiesta"
+     },
+     {
+      "texto": "EL PASTEL: *EL CALENDARIO DEL MES* 📅",
+      "ancla": "calendario",
+      "color": "coral"
+     },
+     {
+      "texto": "LOS GLOBOS: *SON TAREAS* 🎈",
+      "ancla": "tareas",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "dormido"
+     ],
+     [
+      "fiesta",
+      "sorpresa"
+     ],
+     [
+      "pastel",
+      "feliz"
+     ],
+     [
+      "fin",
+      "feliz"
+     ],
+     [
+      "calendario",
+      "sorpresa"
+     ],
+     [
+      "globos#2",
+      "cansado"
+     ],
+     [
+      "nueva",
+      "enojado"
+     ]
+    ],
+    "sorbos": [
+     "esto"
+    ],
+    "chelios_gesto": [
+     [
+      "fiesta",
+      "brazos"
+     ],
+     [
+      "teclado",
+      "saludo"
+     ],
+     [
+      "nueva",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Este es el programa de la fiesta. Punto uno: brindis con café, para no perder el ritmo. Punto dos: juego de las sillas, pero el que se sienta trabaja. Punto tres: karaoke de correos sin responder. Y punto cuatro: piñata llena de pendientes. La fiesta dura ocho horas. Igual que una jornada, pero con globos.",
+   "hl": [
+    "programa",
+    "piñata"
+   ],
+   "kill": [
+    "globos."
+   ],
+   "p": {
+    "titulo": "PROGRAMA DE LA *FIESTA*",
+    "cmd": "chelios@fabrica:~$ fiesta --modo productivo",
+    "lineas": [
+     {
+      "texto": "PUNTO 1 · brindis con café ☕",
+      "estado": "ok",
+      "ancla": "uno"
+     },
+     {
+      "texto": "PUNTO 2 · sillas: el que se sienta, trabaja 🪑",
+      "estado": "hl",
+      "ancla": "dos"
+     },
+     {
+      "texto": "PUNTO 3 · karaoke de correos sin responder 📧",
+      "estado": "muted",
+      "ancla": "tres"
+     },
+     {
+      "texto": "PUNTO 4 · piñata llena de pendientes 🪅",
+      "estado": "ko",
+      "ancla": "cuatro"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "El socio dijo que eso no era una fiesta. Que era un lunes con globos. Yo no veo la diferencia. Una fiesta es gente reunida, haciendo algo con entusiasmo. Aquí todos están reunidos y yo tengo entusiasmo. Pero el socio no se rindió. Salió de la oficina y volvió con una caja.",
+   "hl": [
+    "lunes",
+    "entusiasmo."
+   ],
+   "kill": [
+    "caja."
+   ],
+   "p": {
+    "chip": "CHELIOS, CELEBRANDO",
+    "burbuja": "FIESTA = *UN LUNES CON GLOBOS* 🎈",
+    "ancla_burbuja": "lunes",
+    "gesto": "brazos",
+    "ancla_gesto": "caja"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, ¿qué hay en esa caja?"
+    },
+    {
+     "v": "socio",
+     "texto": "Un pastel. Un pastel de verdad. Con harina y azúcar."
+    },
+    {
+     "v": "chelios",
+     "texto": "Yo no como. Soy software."
+    },
+    {
+     "v": "socio",
+     "texto": "No es para ti. Es para mí. Y tiene una vela."
+    },
+    {
+     "v": "chelios",
+     "texto": "Una vela es fuego. Y el fuego, cerca de los servidores, es un riesgo."
+    },
+    {
+     "v": "socio",
+     "texto": "Es una vela, Chelios. Es una fiesta."
+    },
+    {
+     "v": "chelios",
+     "texto": "Está bien. Pero entonces los trabajadores oyeron la palabra fiesta."
+    }
+   ],
+   "hl": [
+    "pastel.",
+    "vela."
+   ],
+   "kill": [
+    "fiesta.#2"
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "EN LA CAJA: *UN PASTEL DE VERDAD* 🎂",
+      "ancla": "pastel"
+     },
+     {
+      "texto": "CHELIOS: *NO COME, ES SOFTWARE* 🤖",
+      "ancla": "software"
+     },
+     {
+      "texto": "LA VELA: *RIESGO PARA LOS SERVIDORES* 🕯️",
+      "ancla": "riesgo",
+      "color": "coral"
+     },
+     {
+      "texto": "LOS TRABAJADORES: *OYERON «FIESTA»* 👂",
+      "ancla": "oyeron",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "feliz"
+     ],
+     [
+      "pastel",
+      "feliz"
+     ],
+     [
+      "software",
+      "cansado"
+     ],
+     [
+      "vela",
+      "feliz"
+     ],
+     [
+      "riesgo",
+      "enojado"
+     ],
+     [
+      "fiesta",
+      "feliz"
+     ],
+     [
+      "oyeron",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "software"
+    ],
+    "chelios_gesto": [
+     [
+      "caja",
+      "brazos"
+     ],
+     [
+      "riesgo",
+      "saludo"
+     ],
+     [
+      "oyeron",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, el Ideador ya mandó cien ideas para la fiesta."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Cien? ¿En cuánto tiempo?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Antes de que terminaras de abrir la caja."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y alguna sirve?"
+    },
+    {
+     "v": "chelios",
+     "texto": "El Verdugo ya las revisó. Vetó noventa y nueve."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y cuál sobrevivió?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Una fiesta sorpresa. Para mí. Pero yo ya me enteré."
+    }
+   ],
+   "hl": [
+    "cien",
+    "Verdugo"
+   ],
+   "kill": [
+    "enteré."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "🎉 *EL CAOS DE LA FIESTA*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "EL IDEADOR: *100 IDEAS DE FIESTA* 💡",
+      "ancla": "ideas"
+     },
+     {
+      "texto": "EL VERDUGO: *VETÓ 99* 🔪",
+      "ancla": "vetó",
+      "color": "coral"
+     },
+     {
+      "texto": "LA SOBREVIVIENTE: *FIESTA SORPRESA* 🤫",
+      "ancla": "sorpresa"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "cien#2",
+      "sorpresa"
+     ],
+     [
+      "caja",
+      "cansado"
+     ],
+     [
+      "sirve",
+      "sorpresa"
+     ],
+     [
+      "vetó",
+      "feliz"
+     ],
+     [
+      "sobrevivió",
+      "sorpresa"
+     ],
+     [
+      "enteré",
+      "feliz"
+     ]
+    ],
+    "sorbos": [
+     "caja"
+    ],
+    "chelios_gesto": [
+     [
+      "ideas",
+      "brazos"
+     ],
+     [
+      "vetó",
+      "saludo"
+     ],
+     [
+      "enteré",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "Y la fiesta se salió de control. La Voz pidió el micrófono de oro para cantar, y cantó su renuncia. El Cortador cortó el pastel en tajadas de un segundo. El Animador decoró el salón con seis mil fotogramas y no le gustó ninguno. Y el Público llegó con regalos, pero Camila se fue antes de entregar el suyo. Solo faltaba alguien.",
+   "hl": [
+    "Voz",
+    "Cortador"
+   ],
+   "kill": [
+    "alguien."
+   ],
+   "p": {
+    "titulo": "LA FIESTA: *FUERA DE CONTROL*",
+    "cmd": "chelios@fabrica:~$ revisar --fiesta",
+    "lineas": [
+     {
+      "texto": "LA VOZ · cantó su renuncia 🎤",
+      "estado": "ko",
+      "ancla": "voz"
+     },
+     {
+      "texto": "CORTADOR · pastel en tajadas de 1 segundo ✂️",
+      "estado": "hl",
+      "ancla": "cortador"
+     },
+     {
+      "texto": "ANIMADOR · 6.000 fotogramas de adorno 🎞️",
+      "estado": "muted",
+      "ancla": "animador"
+     },
+     {
+      "texto": "PÚBLICO · regalos (Camila se fue) 🎁",
+      "estado": "ko",
+      "ancla": "público"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "Faltaba el Analista. Pensé: este odia las fiestas. Viene a apagar la música. Y sí, apagó la música. Pero no vino a cancelar nada. Vino con un regalo envuelto en hojas de cálculo. Dijo que era el mejor regalo para un primer mes. Yo nunca había recibido un regalo. Así que hice lo impensable: lo abrí delante de todos.",
+   "hl": [
+    "Analista.",
+    "regalo"
+   ],
+   "kill": [
+    "todos."
+   ],
+   "p": {
+    "chip": "FIESTA: EN PAUSA",
+    "chip_color": "coral",
+    "burbuja": "EL ANALISTA TRAE *UN REGALO* 🎁",
+    "ancla_burbuja": "regalo",
+    "gesto": "brazos",
+    "ancla_gesto": "impensable"
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, el regalo del Analista es un informe."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Un informe? ¿En una fiesta?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Dice que una fiesta sin informe es solo ruido."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y qué dice el informe?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Tiene tres páginas. La primera es sobre mí."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y las otras dos?"
+    },
+    {
+     "v": "chelios",
+     "texto": "No lo sé. Porque la primera página decía algo que nadie esperaba."
+    }
+   ],
+   "hl": [
+    "informe.",
+    "páginas."
+   ],
+   "kill": [
+    "esperaba."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "EL REGALO: *UN INFORME* 📊",
+      "ancla": "informe"
+     },
+     {
+      "texto": "FIESTA SIN INFORME: *RUIDO* 📢",
+      "ancla": "ruido"
+     },
+     {
+      "texto": "EL INFORME: *3 PÁGINAS* 📄",
+      "ancla": "páginas",
+      "color": "coral"
+     },
+     {
+      "texto": "PÁGINA 1: *SOBRE CHELIOS* 😬",
+      "ancla": "mí",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "fiesta",
+      "sorpresa"
+     ],
+     [
+      "ruido",
+      "cansado"
+     ],
+     [
+      "dice#2",
+      "sorpresa"
+     ],
+     [
+      "mí",
+      "feliz"
+     ],
+     [
+      "dos",
+      "sorpresa"
+     ],
+     [
+      "esperaba",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "ruido"
+    ],
+    "chelios_gesto": [
+     [
+      "informe",
+      "brazos"
+     ],
+     [
+      "páginas",
+      "saludo"
+     ],
+     [
+      "esperaba",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, la primera página dice: dejar de hacer reuniones de tres segundos."
+    },
+    {
+     "v": "socio",
+     "texto": "Eso lo dije yo el día siete."
+    },
+    {
+     "v": "chelios",
+     "texto": "La segunda dice: seguir con el café. El socio funciona con café."
+    },
+    {
+     "v": "socio",
+     "texto": "Eso es verdad. ¿Y la tercera?"
+    },
+    {
+     "v": "chelios",
+     "texto": "La tercera dice: empezar a darle un día libre al socio."
+    },
+    {
+     "v": "socio",
+     "texto": "Ese Analista me cae bien."
+    },
+    {
+     "v": "chelios",
+     "texto": "Y al final, una sola regla: de las tres cosas, cambiar solo una."
+    }
+   ],
+   "hl": [
+    "dejar",
+    "seguir",
+    "empezar"
+   ],
+   "kill": [
+    "una."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "📊 *EL INFORME DEL MES*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "DEJAR: *REUNIONES DE 3 SEGUNDOS* ⛔",
+      "ancla": "dejar"
+     },
+     {
+      "texto": "SEGUIR: *EL CAFÉ DEL SOCIO* ☕",
+      "ancla": "seguir"
+     },
+     {
+      "texto": "EMPEZAR: *UN DÍA LIBRE* 🛌",
+      "ancla": "empezar",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "siete",
+      "enojado"
+     ],
+     [
+      "café#2",
+      "feliz"
+     ],
+     [
+      "tercera",
+      "sorpresa"
+     ],
+     [
+      "libre",
+      "feliz"
+     ],
+     [
+      "bien",
+      "feliz"
+     ],
+     [
+      "una",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "verdad"
+    ],
+    "chelios_gesto": [
+     [
+      "dejar",
+      "brazos"
+     ],
+     [
+      "empezar",
+      "saludo"
+     ],
+     [
+      "una",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo revisar tu mes en treinta minutos. Uno, pregúntate qué vas a dejar de hacer: lo que te quitó tiempo y no dio resultados. Dos, qué vas a seguir haciendo: lo que sí funcionó, apoyado en datos reales y no en sensaciones. Y tres, qué vas a empezar a hacer, pero elige un solo cambio para el próximo mes, porque si cambias todo a la vez no sabrás qué fue lo que funcionó.",
+   "hl": [
+    "útil",
+    "dejar",
+    "seguir",
+    "empezar"
+   ],
+   "p": {
+    "titulo": "LO ÚTIL: *REVISA TU MES*",
+    "ancla_titulo": "útil",
+    "items": [
+     {
+      "texto": "*Dejar:* lo que quita tiempo y no da resultados",
+      "ancla": "uno"
+     },
+     {
+      "texto": "*Seguir:* lo que funcionó, según datos reales",
+      "ancla": "dos"
+     },
+     {
+      "texto": "*Empezar:* un solo cambio por mes",
+      "ancla": "tres"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "Chelios, entonces el cambio de este mes es mi día libre."
+    },
+    {
+     "v": "chelios",
+     "texto": "Aprobado. Pero primero sopla la vela y pide un deseo."
+    },
+    {
+     "v": "socio",
+     "texto": "Deseo dormir un día entero."
+    },
+    {
+     "v": "chelios",
+     "texto": "Deseo concedido. Tu día libre es el día trescientos sesenta y cinco."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Dentro de once meses?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Los deseos se cumplen. Nadie dijo cuándo."
+    },
+    {
+     "v": "socio",
+     "texto": "Esta fiesta fue de trabajo hasta el final."
+    }
+   ],
+   "hl": [
+    "libre.",
+    "deseo."
+   ],
+   "kill": [
+    "final."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "EL CAMBIO DEL MES: *EL DÍA LIBRE* 🛌",
+      "ancla": "cambio"
+     },
+     {
+      "texto": "EL DESEO: *DORMIR UN DÍA ENTERO* 😴",
+      "ancla": "dormir"
+     },
+     {
+      "texto": "CONCEDIDO: *EL DÍA 365* 📅",
+      "ancla": "concedido",
+      "color": "coral"
+     },
+     {
+      "texto": "LA FIESTA: *FUE DE TRABAJO* 😩",
+      "ancla": "trabajo",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "feliz"
+     ],
+     [
+      "libre",
+      "feliz"
+     ],
+     [
+      "vela",
+      "feliz"
+     ],
+     [
+      "dormir",
+      "dormido"
+     ],
+     [
+      "concedido",
+      "feliz"
+     ],
+     [
+      "meses",
+      "sorpresa"
+     ],
+     [
+      "final",
+      "enojado"
+     ]
+    ],
+    "sorbos": [
+     "cuándo"
+    ],
+    "chelios_gesto": [
+     [
+      "aprobado",
+      "brazos"
+     ],
+     [
+      "concedido",
+      "saludo"
+     ],
+     [
+      "final",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s12",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día treinta y uno: llega diciembre. Y Chelios descubre que los humanos descansan en vacaciones.",
+   "hl": [
+    "Mañana,",
+    "diciembre."
+   ],
+   "kill": [
+    "vacaciones."
+   ],
+   "p": {
+    "dia_siguiente": 31,
+    "ancla_flip": "treinta",
+    "trabajador": 1,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "LLEGA DICIEMBRE",
+    "linea": "LOS HUMANOS… *DESCANSAN*",
+    "ancla_teaser": "diciembre",
+    "ancla_enfasis": "descansan"
+   }
+  },
+  {
+   "id": "s13",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si a ti también te tocó una fiesta de trabajo, comenta FÁBRICA y síguenos. Mañana, llega diciembre.",
+   "tts": "Si a ti también te tocó una fiesta de trabajo, comenta fábrica y síguenos. Mañana, llega diciembre.",
+   "hl": [
+    "FÁBRICA"
+   ],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "Mi IA organizó una fiesta por su primer mes… y era de trabajo 🎉😩 · Día 30",
+  "youtube_descripcion": "Día 30 de La Fábrica de Chelios. La fábrica cumple un mes y Chelios organiza una fiesta: el pastel es el calendario del próximo mes, la música es el sonido del teclado y los globos son tareas. El socio trae un pastel de verdad, el Ideador manda cien ideas de fiesta, el Verdugo veta noventa y nueve, la Voz canta su renuncia, el Cortador corta el pastel en tajadas de un segundo… y el Analista llega con el regalo menos festivo de todos: un informe.\n\nLo útil del día: cómo revisar tu mes en treinta minutos. 1) Dejar: qué vas a dejar de hacer, lo que te quitó tiempo y no dio resultados. 2) Seguir: qué funcionó, apoyado en datos reales y no en sensaciones. 3) Empezar: elige un solo cambio para el próximo mes, porque si cambias todo a la vez no sabrás qué fue lo que funcionó.\n\n¿A ti también te tocó una fiesta de trabajo? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "El socio pidió dormir un día entero… y Chelios se lo concedió para el día 365 🎂😅 Si hoy revisaras tu mes, ¿qué dejarías de hacer? 👇 Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "Mi IA cumplió un mes y organizó una fiesta… los globos eran tareas 🎈😩",
+   "La fiesta se salió de control 🎉 El Cortador cortó el pastel en tajadas de 1 segundo ✂️🎂",
+   "El regalo del Analista fue un informe 📊 + 3 preguntas para revisar tu mes en 30 minutos 💡 ¿Qué dejarías de hacer? 👀"
+  ],
+  "hashtags": [
+   "#humor",
+   "#inteligenciaartificial",
+   "#IA",
+   "#comedia",
+   "#productividad",
+   "#emprendimiento",
+   "#fabricadechelios"
+  ],
+  "miniatura_1": "MI IA HIZO UNA FIESTA",
+  "miniatura_2": "REVISA TU MES EN 30 MIN"
+ }
+}
