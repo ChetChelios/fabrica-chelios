@@ -1,0 +1,100 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-016",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 16",
+  "titulo": "GTA 6: <i>cero muertes</i>",
+  "subtitulo": "(y dos cambios secretos)",
+  "portada": "el robot guarda el arma",
+  "intro": {
+    "texto": "Ya alguien terminó GTA seis sin matar a nadie. Cinco datos de hoy. Ojo con el dos si robas tiendas.",
+    "tts": "Ya alguien terminó Yitiéi seis sin matar a nadie. Cinco datos de hoy. Ojo con el dos si robas tiendas."
+  },
+  "items": [
+    {
+      "etiqueta": "sin matar",
+      "estilo": "synth",
+      "texto": "Uno: el jugador Gabriel Harry le contó a Polygon que terminó la historia en cuarenta y cinco horas con cero asesinatos en sus estadísticas. Las muertes obligatorias del guion no cuentan.",
+      "tts": "Uno: el jugador Gabriel Jarri le contó a Pólígon que terminó la historia en cuarenta y cinco horas con cero asesinatos en sus estadísticas. Las muertes obligatorias del guion no cuentan.",
+      "card": {
+        "grande": "0",
+        "linea": "ASESINATOS EN 45 HORAS",
+        "nota": "Gabriel Harry a Polygon · vía Vandal · 2 dic"
+      }
+    },
+    {
+      "etiqueta": "robos",
+      "estilo": "neon",
+      "texto": "Dos: jugadores notaron que, desde el último parche, en los robos a tiendas ya no hay que esperar unos segundos para volver a amenazar. No aparece en las notas oficiales.",
+      "tts": "Dos: jugadores notaron que, desde el último parche, en los robos a tiendas ya no hay que esperar unos segundos para volver a amenazar. No aparece en las notas oficiales.",
+      "card": {
+        "filas": [
+          {"texto": "AMENAZAR", "color": "#45E3FF"},
+          {"texto": "SIN", "color": "#FF4FD8"},
+          {"texto": "ESPERA", "color": "#5BE75B"}
+        ],
+        "nota": "jugadores · Rockstar Report"
+      }
+    },
+    {
+      "etiqueta": "modo foto",
+      "estilo": "synth",
+      "texto": "Tres: el otro cambio secreto está en el modo foto, Photo Studio. Ahora la cámara se acerca más a los objetos, y si te pegas mucho, tu personaje desaparece en vez de tapar la toma.",
+      "tts": "Tres: el otro cambio secreto está en el modo foto, Fóto Estudio. Ahora la cámara se acerca más a los objetos, y si te pegas mucho, tu personaje desaparece en vez de tapar la toma.",
+      "card": {
+        "grande": "ZOOM",
+        "linea": "MÁS CERCA EN PHOTO STUDIO",
+        "nota": "visto por jugadores · RockstarINTEL · 1 dic"
+      }
+    },
+    {
+      "etiqueta": "el sudor",
+      "estilo": "neon",
+      "texto": "Cuatro: entre los arreglos del parche hay uno que dice, tal cual: se corrigió un problema que dejaba al jugador sudado para siempre.",
+      "tts": "Cuatro: entre los arreglos del parche hay uno que dice, tal cual: se corrigió un problema que dejaba al jugador sudado para siempre.",
+      "card": {
+        "filas": [
+          {"texto": "SUDADO", "color": "#45E3FF"},
+          {"texto": "PARA", "color": "#FF4FD8"},
+          {"texto": "SIEMPRE", "color": "#5BE75B"}
+        ],
+        "nota": "notas de Rockstar · 30 nov"
+      }
+    },
+    {
+      "etiqueta": "gta online",
+      "estilo": "synth",
+      "texto": "Y cinco: ¿y el modo online? A hoy, Rockstar no ha dado ninguna fecha. Lo de dos mil veintisiete sale de reportes de prensa, no de Rockstar.",
+      "tts": "Y cinco: ¿y el modo onlain? A hoy, Rokstar no ha dado ninguna fecha. Lo de dos mil veintisiete sale de reportes de prensa, no de Rokstar.",
+      "card": {
+        "grande": "ONLINE",
+        "linea": "SIN FECHA OFICIAL",
+        "nota": "2027 = reportes, no Rockstar · 2 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Tú cuántos llevas? Comenta GTA y sígueme.",
+    "tts": "¿Tú cuántos llevas? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "Gabriel Harry terminó la historia en una partida de 45 horas con 0 asesinatos en la pantalla de estadísticas, según contó por correo a Polygon; las muertes guionizadas no cuentan: Vandal, Carlos Leiva (2 dic 2026)",
+    "Desde la actualización 1.003.000 (30 nov 2026), el aviso de Amenazar (Threaten) en robos a tiendas ya no tiene la espera de varios segundos; observado por jugadores, no figura en las notas del parche: Rockstar Report (1 dic 2026); RockstarINTEL (1 dic 2026); Make Tech Easier (2 dic 2026)",
+    "Photo Studio: la cámara se acerca más a los objetos y a la distancia mínima el personaje desaparece del encuadre; observado por jugadores, no figura en las notas: RockstarINTEL (1 dic 2026); Make Tech Easier (2 dic 2026)",
+    "Notas de la actualización 1.003.000 de Rockstar (30 nov 2026): 'Fixed an issue that resulted in the player getting stuck permanently sweaty': Make Tech Easier (2 dic 2026); Forbes, Brian Mazique (1 dic 2026)",
+    "Rockstar no ha anunciado fecha ni ventana de lanzamiento para el modo online de GTA 6; la cifra de 2027 procede de reportes de prensa (Jason Schreier, entre otros), no de Rockstar: shattered.io, Laura Bennett (actualizado 2 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "Terminó GTA 6 sin matar a nadie + 2 cambios secretos del parche (ojo con el 2 si robas tiendas) 🕊️🎮 #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (2 dic 2026). 1) Gabriel Harry le contó a Polygon que terminó la historia en 45 horas con 0 asesinatos en sus estadísticas; las muertes obligatorias del guion no cuentan (vía Vandal). 2) Jugadores notaron que desde el parche 1.003 ya no hay espera para volver a amenazar en los robos a tiendas; no está en las notas oficiales (Rockstar Report). 3) Photo Studio: la cámara ahora se acerca más y tu personaje desaparece si te pegas mucho; tampoco está en las notas (RockstarINTEL). 4) Las notas del parche incluyen, tal cual, un arreglo para el jugador que se quedaba 'sudado para siempre'. 5) GTA 6 Online: Rockstar no ha dado ninguna fecha; lo de 2027 sale de reportes de prensa.\n\n¿Tú cuántos llevas? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "¿Tú cuántos llevas? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮☀️",
+    "tiktok": "Alguien terminó GTA 6 con 0 asesinatos 🕊️ + 2 cambios secretos del parche (ojo con el 2 si robas tiendas 👀), el arreglo del sudor eterno y el online sin fecha. ¿Tú cuántos llevas?",
+    "hashtags": ["#GTA6", "#GTAVI", "#PS5", "#Xbox", "#gaming", "#fabricadechelios"]
+  }
+}
