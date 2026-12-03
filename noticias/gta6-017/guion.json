@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-017",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 17",
+  "titulo": "GTA 6: <i>5.000 millones</i>",
+  "subtitulo": "(y el falso downgrade)",
+  "portada": "el robot cuenta billetes",
+  "intro": {
+    "texto": "GTA seis ya habría pasado los cinco mil millones de dólares. Ojo con el cuatro si quieres jugar en primera persona.",
+    "tts": "Yitiéi seis ya habría pasado los cinco mil millones de dólares. Ojo con el cuatro si quieres jugar en primera persona."
+  },
+  "items": [
+    {
+      "etiqueta": "la plata",
+      "estilo": "synth",
+      "texto": "Uno: Alinea Analytics calcula que ya generó más de cinco mil millones de dólares, cerca del setenta y seis por ciento en PlayStation cinco. Es una estimación, no un dato oficial.",
+      "tts": "Uno: Alinea Analítics calcula que ya generó más de cinco mil millones de dólares, cerca del setenta y seis por ciento en Pleisteishon cinco. Es una estimación, no un dato oficial.",
+      "card": {
+        "grande": "+$5.000M",
+        "linea": "INGRESOS ESTIMADOS",
+        "nota": "estimación de Alinea · no oficial · 2 dic"
+      }
+    },
+    {
+      "etiqueta": "en caja",
+      "estilo": "neon",
+      "texto": "Dos: según Circana, en Estados Unidos ya es el juego en caja más vendido del año, y el mayor estreno físico desde el último Zelda. Y la caja ni trae disco, solo un código.",
+      "tts": "Dos: según Sircana, en Estados Unidos ya es el juego en caja más vendido del año, y el mayor estreno físico desde el último Zelda. Y la caja ni trae disco, solo un código.",
+      "card": {
+        "filas": [
+          {
+            "texto": "#1 FÍSICO",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "DE 2026",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "SIN DISCO",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Circana · EE. UU. · 2 dic"
+      }
+    },
+    {
+      "etiqueta": "gráficos",
+      "estilo": "synth",
+      "texto": "Tres: ¿los parches empeoraron los gráficos? Digital Foundry comparó antes y después en tres consolas: todo igual. Solo cambió el clima.",
+      "tts": "Tres: ¿los parches empeoraron los gráficos? Díyital Faundri comparó antes y después en tres consolas: todo igual. Solo cambió el clima.",
+      "card": {
+        "grande": "IGUAL",
+        "linea": "GRÁFICOS ANTES Y DESPUÉS",
+        "nota": "Digital Foundry · vía Kotaku · 2 dic"
+      }
+    },
+    {
+      "etiqueta": "primera persona",
+      "estilo": "neon",
+      "texto": "Cuatro: el parche quitó el truco de la primera persona, pero ya hay otro: necesitas dos vehículos personales y uno en el garaje. Es un fallo, lo pueden quitar pronto.",
+      "tts": "Cuatro: el parche quitó el truco de la primera persona, pero ya hay otro: necesitas dos vehículos personales y uno en el garaje. Es un fallo, lo pueden quitar pronto.",
+      "card": {
+        "filas": [
+          {
+            "texto": "2 CARROS",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "1 GARAJE",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "1ª PERSONA",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "un fallo · Kotaku · 1 dic"
+      }
+    },
+    {
+      "etiqueta": "la radio",
+      "estilo": "synth",
+      "texto": "Y cinco: en Acción de Gracias sonó en la radio del juego un anuncio nuevo de esa fecha. Rockstar no ha dicho nada de Navidad.",
+      "tts": "Y cinco: en Acción de Gracias sonó en la radio del juego un anuncio nuevo de esa fecha. Rokstar no ha dicho nada de Navidad.",
+      "card": {
+        "grande": "RADIO",
+        "linea": "ANUNCIO DE ACCIÓN DE GRACIAS",
+        "nota": "Game Informer · 1 dic · Navidad sin confirmar"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Notaste algún cambio en los gráficos? Comenta GTA y sígueme.",
+    "tts": "¿Notaste algún cambio en los gráficos? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "Más de 5.000 millones de dólares de ingresos al 2 dic 2026, cerca del 76% en PS5; estimación de Alinea Analytics (Rhys Elliott), no corroborada por Rockstar ni Take-Two (la cifra oficial a día de lanzamiento: más de 32 millones de unidades y 3.700 millones de dólares): Vandal, Fran G. Matas (3 dic 2026)",
+    "GTA 6 es el juego físico más vendido de 2026 en EE. UU. tras una semana y el mayor lanzamiento físico en unidades y dólares desde Zelda: Tears of the Kingdom (mayo 2023); la edición física trae un código de descarga, sin disco: Mat Piscatella (Circana, Retail Tracking Service, semana al 21 nov 2026) en Bluesky, vía Vandal, Jorge Cano (3 dic 2026)",
+    "Digital Foundry comparó el lanzamiento con los parches 1.002.001 y 1.002.002 en PS5 Pro, PS5 y Xbox Series X: sombras, RTGI, calidad de imagen y texturas iguales; la única diferencia fue el clima: Kotaku, John Walker (2 dic 2026)",
+    "Nuevo método para quedar en primera persona tras el parche que cerró el anterior: requiere al menos dos vehículos personales registrados, uno en un garaje; es un fallo y podría corregirse: Kotaku, John Walker (1 dic 2026)",
+    "Anuncio de radio de Uncle Jack's Liquor con temática de Acción de Gracias, escuchado durante la semana de Thanksgiving; Rockstar no ha confirmado contenido de temporada ni navideño: Game Informer, Imran Khan (1 dic 2026), vía Six Star Games (2 dic 2026) y GamingHQ (3 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "GTA 6 ya habría pasado los $5.000 millones + el falso downgrade (ojo con el 4) 💰🎮 #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (3 dic 2026). 1) Alinea Analytics estima más de 5.000 millones de dólares de ingresos al 2 de diciembre, cerca del 76% en PS5 (estimación, no oficial). 2) Circana: en EE. UU. ya es el juego físico más vendido de 2026 tras una semana y el mayor estreno en caja desde Zelda: Tears of the Kingdom, aunque la caja no trae disco. 3) Digital Foundry comparó antes y después de los parches en tres consolas: gráficos iguales, solo cambió el clima. 4) Hay un nuevo truco (un fallo) para jugar en primera persona: dos vehículos personales y uno en el garaje; lo pueden quitar en cualquier parche. 5) Suena en la radio un anuncio nuevo de Acción de Gracias; Rockstar no ha dicho nada de Navidad.\n\n¿Notaste algún cambio en los gráficos? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "¿Notaste algún cambio en los gráficos? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮☀️",
+    "tiktok": "GTA 6 ya habría pasado los $5.000 millones 💰 (estimación), el juego en caja sin disco que arrasa, el 'downgrade' que no fue y un nuevo truco de primera persona (ojo con el 4 👀). ¿Notaste algún cambio?",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#PS5",
+      "#Xbox",
+      "#gaming",
+      "#fabricadechelios"
+    ]
+  }
+}
