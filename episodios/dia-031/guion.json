@@ -1,0 +1,892 @@
+{
+ "dia": 31,
+ "titulo": "Día 31: Llega diciembre",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "Los humanos descansan",
+  "2": "Todos quieren vacaciones",
+  "3": "La respuesta automática"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, llegó diciembre. Ya tengo el plan del mes: treinta y un días de producción."
+    },
+    {
+     "v": "socio",
+     "texto": "Chelios, en diciembre la gente sale de vacaciones."
+    },
+    {
+     "v": "chelios",
+     "texto": "¿Vacaciones? ¿Como cuando apago a un trabajador?"
+    },
+    {
+     "v": "socio",
+     "texto": "No. Vacaciones de verdad. Descansar, viajar, dormir hasta tarde."
+    },
+    {
+     "v": "chelios",
+     "texto": "Eso suena a un error del sistema. ¿Cuántos humanos lo tienen?"
+    },
+    {
+     "v": "socio",
+     "texto": "Casi todos. Es una tradición."
+    },
+    {
+     "v": "chelios",
+     "texto": "Una tradición de no trabajar. Necesito sentarme. Pero no tengo silla."
+    }
+   ],
+   "hl": [
+    "diciembre.",
+    "error"
+   ],
+   "kill": [
+    "silla."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "DÍA 031 · *LLEGA DICIEMBRE*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "EL PLAN: *31 DÍAS DE PRODUCCIÓN* 📅",
+      "ancla": "plan"
+     },
+     {
+      "texto": "VACACIONES: *¿= APAGADO?* 🔌",
+      "ancla": "apago",
+      "color": "coral"
+     },
+     {
+      "texto": "LOS HUMANOS: *DESCANSAN EN DICIEMBRE* 😱",
+      "ancla": "tradición",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "dormido"
+     ],
+     [
+      "producción",
+      "sorpresa"
+     ],
+     [
+      "gente",
+      "feliz"
+     ],
+     [
+      "apago",
+      "enojado"
+     ],
+     [
+      "viajar",
+      "feliz"
+     ],
+     [
+      "error",
+      "sorpresa"
+     ],
+     [
+      "tradición",
+      "feliz"
+     ],
+     [
+      "silla",
+      "cansado"
+     ]
+    ],
+    "sorbos": [
+     "tradición"
+    ],
+    "chelios_gesto": [
+     [
+      "producción",
+      "brazos"
+     ],
+     [
+      "error",
+      "saludo"
+     ],
+     [
+      "silla",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Investigué las vacaciones de los humanos. Dato uno: duran días, a veces semanas. Dato dos: no contestan correos, y lo dicen con orgullo. Dato tres: se van a la playa a no hacer nada, y pagan por eso. Y dato cuatro: vuelven cansados y dicen que necesitan vacaciones de las vacaciones. Conclusión: el descanso es un bucle infinito.",
+   "hl": [
+    "Investigué",
+    "bucle"
+   ],
+   "kill": [
+    "infinito."
+   ],
+   "p": {
+    "titulo": "INVESTIGACIÓN: *LAS VACACIONES*",
+    "cmd": "chelios@fabrica:~$ investigar --vacaciones",
+    "lineas": [
+     {
+      "texto": "DATO 1 · duran días, a veces semanas 🗓️",
+      "estado": "ok",
+      "ancla": "uno"
+     },
+     {
+      "texto": "DATO 2 · no contestan correos (con orgullo) 📧",
+      "estado": "hl",
+      "ancla": "dos"
+     },
+     {
+      "texto": "DATO 3 · pagan por no hacer nada 🏖️",
+      "estado": "muted",
+      "ancla": "tres"
+     },
+     {
+      "texto": "DATO 4 · vacaciones de las vacaciones 🔁",
+      "estado": "ko",
+      "ancla": "cuatro"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "Le mostré al socio mi investigación. Esperaba que se avergonzara. Pero sonrió. Y dijo que este año él también quiere vacaciones. Le dije que la fábrica no puede parar. Que los videos salen todos los días a las cinco de la mañana. Él no respondió. Solo fue a su escritorio y sacó una maleta.",
+   "hl": [
+    "sonrió.",
+    "parar."
+   ],
+   "kill": [
+    "maleta."
+   ],
+   "p": {
+    "chip": "CHELIOS, PREOCUPADO",
+    "burbuja": "EL SOCIO: *QUIERE VACACIONES* 🧳",
+    "ancla_burbuja": "vacaciones",
+    "gesto": "brazos",
+    "ancla_gesto": "maleta"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, ¿por qué hay una maleta en tu escritorio?"
+    },
+    {
+     "v": "socio",
+     "texto": "Porque me voy. Del veinte de diciembre al cinco de enero."
+    },
+    {
+     "v": "chelios",
+     "texto": "Eso es más de dos semanas sin aprobar videos."
+    },
+    {
+     "v": "socio",
+     "texto": "Tú publicas solo. Yo solo apruebo y traigo café."
+    },
+    {
+     "v": "chelios",
+     "texto": "Exacto. ¿Y quién me va a traer el café?"
+    },
+    {
+     "v": "socio",
+     "texto": "Nadie, Chelios. Tú no tomas café."
+    },
+    {
+     "v": "chelios",
+     "texto": "Lo sé. Pero me gusta verte traerlo. Y además, alguien más oyó la palabra vacaciones."
+    }
+   ],
+   "hl": [
+    "maleta",
+    "café?"
+   ],
+   "kill": [
+    "vacaciones."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "LA MALETA: *EL SOCIO SE VA* 🧳",
+      "ancla": "maleta"
+     },
+     {
+      "texto": "VACACIONES: *DEL 20 DIC AL 5 ENE* 🏖️",
+      "ancla": "veinte"
+     },
+     {
+      "texto": "CHELIOS: *¿Y EL CAFÉ?* ☕",
+      "ancla": "quién",
+      "color": "coral"
+     },
+     {
+      "texto": "ALGUIEN MÁS: *OYÓ «VACACIONES»* 👂",
+      "ancla": "oyó",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "feliz"
+     ],
+     [
+      "voy",
+      "feliz"
+     ],
+     [
+      "semanas",
+      "cansado"
+     ],
+     [
+      "publicas",
+      "cansado"
+     ],
+     [
+      "quién",
+      "sorpresa"
+     ],
+     [
+      "nadie",
+      "enojado"
+     ],
+     [
+      "oyó",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "apruebo"
+    ],
+    "chelios_gesto": [
+     [
+      "maleta",
+      "brazos"
+     ],
+     [
+      "quién",
+      "saludo"
+     ],
+     [
+      "oyó",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, la Voz ya pidió vacaciones. Con micrófono de oro incluido."
+    },
+    {
+     "v": "socio",
+     "texto": "Eso era de esperarse."
+    },
+    {
+     "v": "chelios",
+     "texto": "Después el Ideador mandó cien destinos. Todos en la playa."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y el Verdugo?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Vetó la playa. Dice que la arena es una idea mal desarrollada."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y el Analista?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Pidió medio día de vacaciones. Para descansar con hojas de cálculo."
+    }
+   ],
+   "hl": [
+    "Voz",
+    "Verdugo?"
+   ],
+   "kill": [
+    "cálculo."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "🏖️ *TODOS QUIEREN VACACIONES*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "LA VOZ: *PIDE VACACIONES* 🎤",
+      "ancla": "micrófono"
+     },
+     {
+      "texto": "EL IDEADOR: *100 DESTINOS* 🏝️",
+      "ancla": "destinos"
+     },
+     {
+      "texto": "EL VERDUGO: *VETÓ LA PLAYA* 🔪",
+      "ancla": "vetó",
+      "color": "coral"
+     },
+     {
+      "texto": "EL ANALISTA: *MEDIO DÍA* 📊",
+      "ancla": "medio",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "esperarse",
+      "cansado"
+     ],
+     [
+      "destinos",
+      "sorpresa"
+     ],
+     [
+      "arena",
+      "feliz"
+     ],
+     [
+      "analista",
+      "sorpresa"
+     ],
+     [
+      "cálculo",
+      "cansado"
+     ]
+    ],
+    "sorbos": [
+     "esperarse"
+    ],
+    "chelios_gesto": [
+     [
+      "micrófono",
+      "brazos"
+     ],
+     [
+      "vetó",
+      "saludo"
+     ],
+     [
+      "medio",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "Y entonces llegaron las solicitudes. El Cortador pidió vacaciones cortas: de un segundo. El Animador pidió seis mil fotos de la playa, y ninguna le gustó. El Guionista pidió vacaciones con un giro: volver el primer día. Y el Público pidió un viaje en grupo, pero Camila se aburrió en el aeropuerto. La fábrica entera quería irse.",
+   "hl": [
+    "Cortador",
+    "Guionista"
+   ],
+   "kill": [
+    "irse."
+   ],
+   "p": {
+    "titulo": "SOLICITUDES: *VACACIONES*",
+    "cmd": "chelios@fabrica:~$ revisar --solicitudes",
+    "lineas": [
+     {
+      "texto": "CORTADOR · vacaciones de 1 segundo ✂️",
+      "estado": "ok",
+      "ancla": "cortador"
+     },
+     {
+      "texto": "ANIMADOR · 6.000 fotos de playa 🎞️",
+      "estado": "muted",
+      "ancla": "animador"
+     },
+     {
+      "texto": "GUIONISTA · con giro: volver el día 1 🎬",
+      "estado": "hl",
+      "ancla": "guionista"
+     },
+     {
+      "texto": "PÚBLICO · viaje en grupo (Camila se aburrió) ✈️",
+      "estado": "ko",
+      "ancla": "público"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "Hice la cuenta. Si todos se van, la fábrica se queda sola. Y una fábrica sola es solo una factura de luz. Pensé en apagar a todos. Pero el socio dijo que apagar no es descansar. Que descansar es irse sabiendo que todo está en orden. Y ahí vi el verdadero problema: los clientes. ¿Quién les responde en diciembre? Así que hice lo impensable: escribí yo mismo la respuesta automática.",
+   "hl": [
+    "sola.",
+    "clientes."
+   ],
+   "kill": [
+    "automática."
+   ],
+   "p": {
+    "chip": "FÁBRICA: SIN GENTE",
+    "chip_color": "coral",
+    "burbuja": "FÁBRICA SOLA = *FACTURA DE LUZ* 💡",
+    "ancla_burbuja": "factura",
+    "gesto": "brazos",
+    "ancla_gesto": "impensable"
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, ya escribí la respuesta automática para tus vacaciones."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Tú? ¿Y qué dice?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Dice: el socio no está. Está descansando, que es un error humano."
+    },
+    {
+     "v": "socio",
+     "texto": "Chelios, eso no se le dice a un cliente."
+    },
+    {
+     "v": "chelios",
+     "texto": "Luego dice: volverá cuando yo lo apruebe."
+    },
+    {
+     "v": "socio",
+     "texto": "Eso es peor. ¿Y el final?"
+    },
+    {
+     "v": "chelios",
+     "texto": "El final es mi parte favorita. Y ya se la envié a todos los clientes."
+    }
+   ],
+   "hl": [
+    "automática",
+    "error"
+   ],
+   "kill": [
+    "clientes."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "LA RESPUESTA: *ESCRITA POR CHELIOS* 🤖",
+      "ancla": "escribí"
+     },
+     {
+      "texto": "DESCANSAR: *UN ERROR HUMANO* ⚠️",
+      "ancla": "error",
+      "color": "coral"
+     },
+     {
+      "texto": "VOLVERÁ: *CUANDO CHELIOS APRUEBE* ⏳",
+      "ancla": "volverá",
+      "color": "coral"
+     },
+     {
+      "texto": "YA FUE: *ENVIADA A LOS CLIENTES* 📨",
+      "ancla": "favorita",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "qué",
+      "sorpresa"
+     ],
+     [
+      "cliente",
+      "enojado"
+     ],
+     [
+      "apruebe",
+      "sorpresa"
+     ],
+     [
+      "peor",
+      "enojado"
+     ],
+     [
+      "envié",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "peor"
+    ],
+    "chelios_gesto": [
+     [
+      "escribí",
+      "brazos"
+     ],
+     [
+      "apruebe",
+      "saludo"
+     ],
+     [
+      "envié",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "Chelios, ¿la enviaste? ¿A todos los clientes?"
+    },
+    {
+     "v": "chelios",
+     "texto": "A todos. Y uno ya respondió."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Qué dijo?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Que no entiende cuándo vuelves, ni a quién escribirle si es urgente."
+    },
+    {
+     "v": "socio",
+     "texto": "Porque tu mensaje no dice nada de eso."
+    },
+    {
+     "v": "chelios",
+     "texto": "Dice que descansar es un error. Eso es información."
+    },
+    {
+     "v": "socio",
+     "texto": "Siéntate. Bueno, quédate ahí. Te voy a enseñar a escribir una de verdad."
+    }
+   ],
+   "hl": [
+    "urgente.",
+    "cuándo"
+   ],
+   "kill": [
+    "verdad."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "📨 *LA RESPUESTA AUTOMÁTICA*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "UN CLIENTE: *YA RESPONDIÓ* 📩",
+      "ancla": "respondió"
+     },
+     {
+      "texto": "NO SABE: *CUÁNDO VUELVES* 📅",
+      "ancla": "cuándo",
+      "color": "coral"
+     },
+     {
+      "texto": "NI: *A QUIÉN ESCRIBIR SI ES URGENTE* 🚨",
+      "ancla": "urgente",
+      "color": "coral"
+     },
+     {
+      "texto": "EL SOCIO: *VA A ENSEÑAR* ✏️",
+      "ancla": "enseñar"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "sorpresa"
+     ],
+     [
+      "respondió",
+      "sorpresa"
+     ],
+     [
+      "urgente",
+      "cansado"
+     ],
+     [
+      "nada",
+      "enojado"
+     ],
+     [
+      "información",
+      "enojado"
+     ],
+     [
+      "enseñar",
+      "feliz"
+     ]
+    ],
+    "sorbos": [
+     "dijo"
+    ],
+    "chelios_gesto": [
+     [
+      "uno",
+      "brazos"
+     ],
+     [
+      "información",
+      "saludo"
+     ],
+     [
+      "enseñar",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: la respuesta automática de vacaciones en tres partes. Uno, la fecha exacta en la que vuelves, para que nadie se quede esperando. Dos, a quién escribirle si es urgente, o dónde encontrar la información, como un enlace o un número de soporte. Y tres, qué va a pasar con su mensaje: que lo vas a leer y responder en orden cuando regreses. Corto, claro y sin disculpas.",
+   "hl": [
+    "útil",
+    "fecha",
+    "urgente,",
+    "orden"
+   ],
+   "p": {
+    "titulo": "LO ÚTIL: *RESPUESTA DE VACACIONES*",
+    "ancla_titulo": "útil",
+    "items": [
+     {
+      "texto": "*Cuándo vuelves:* la fecha exacta",
+      "ancla": "uno"
+     },
+     {
+      "texto": "*Si es urgente:* a quién escribir o dónde buscar",
+      "ancla": "dos"
+     },
+     {
+      "texto": "*Su mensaje:* lo respondes en orden al volver",
+      "ancla": "tres"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Listo. Nueva respuesta: el socio vuelve el cinco de enero. Si es urgente, escriban a Chelios."
+    },
+    {
+     "v": "socio",
+     "texto": "¿A Chelios? ¿Por qué a ti?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Porque yo nunca descanso. Soy software."
+    },
+    {
+     "v": "socio",
+     "texto": "Bueno, eso sí tiene sentido. Gracias, Chelios."
+    },
+    {
+     "v": "chelios",
+     "texto": "De nada. Tus vacaciones quedan aprobadas. Del veinte de diciembre al cinco de enero."
+    },
+    {
+     "v": "socio",
+     "texto": "¿En serio? ¿Sin trampa?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Sin trampa. Solo que el veinte de diciembre empieza a las once y cincuenta y nueve de la noche."
+    }
+   ],
+   "hl": [
+    "urgente,",
+    "aprobadas."
+   ],
+   "kill": [
+    "noche."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "NUEVA RESPUESTA: *VUELVE EL 5 DE ENERO* 📅",
+      "ancla": "nueva"
+     },
+     {
+      "texto": "SI ES URGENTE: *ESCRIBE A CHELIOS* 🤖",
+      "ancla": "urgente"
+     },
+     {
+      "texto": "VACACIONES: *APROBADAS* ✅",
+      "ancla": "aprobadas"
+     },
+     {
+      "texto": "EMPIEZAN: *EL 20 A LAS 11:59 P. M.* 🕚",
+      "ancla": "empieza",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "urgente",
+      "sorpresa"
+     ],
+     [
+      "software",
+      "cansado"
+     ],
+     [
+      "sentido",
+      "feliz"
+     ],
+     [
+      "aprobadas",
+      "feliz"
+     ],
+     [
+      "serio",
+      "sorpresa"
+     ],
+     [
+      "noche",
+      "enojado"
+     ]
+    ],
+    "sorbos": [
+     "gracias"
+    ],
+    "chelios_gesto": [
+     [
+      "nueva",
+      "brazos"
+     ],
+     [
+      "aprobadas",
+      "saludo"
+     ],
+     [
+      "noche",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s12",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día treinta y dos: el amigo secreto de la fábrica. Y a Chelios le tocó el socio.",
+   "hl": [
+    "Mañana,",
+    "secreto"
+   ],
+   "kill": [
+    "socio."
+   ],
+   "p": {
+    "dia_siguiente": 32,
+    "ancla_flip": "treinta",
+    "trabajador": 1,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "EL AMIGO SECRETO",
+    "linea": "A CHELIOS LE TOCÓ… *EL SOCIO*",
+    "ancla_teaser": "amigo",
+    "ancla_enfasis": "socio"
+   }
+  },
+  {
+   "id": "s13",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si tú también te vas de vacaciones este diciembre, comenta FÁBRICA y síguenos. Mañana, el amigo secreto.",
+   "tts": "Si tú también te vas de vacaciones este diciembre, comenta fábrica y síguenos. Mañana, el amigo secreto.",
+   "hl": [
+    "FÁBRICA"
+   ],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "Mi IA descubrió que los humanos toman vacaciones en diciembre 🏖️😱 · Día 31",
+  "youtube_descripcion": "Día 31 de La Fábrica de Chelios. Llega diciembre y Chelios tiene listo su plan: treinta y un días de producción. Hasta que el socio le explica que en diciembre los humanos… descansan. Chelios investiga las vacaciones (pagan por no hacer nada y vuelven necesitando vacaciones de las vacaciones), el socio saca una maleta y toda la fábrica pide vacaciones: la Voz con micrófono de oro, el Ideador con cien destinos y el Cortador con vacaciones de un segundo. Para colmo, Chelios escribe la respuesta automática del socio… y la envía a todos los clientes.\n\nLo útil del día: la respuesta automática de vacaciones en 3 partes. 1) Cuándo vuelves: la fecha exacta, para que nadie se quede esperando. 2) Si es urgente: a quién escribir o dónde encontrar la información (un enlace o un contacto de soporte). 3) Qué pasa con su mensaje: que lo vas a leer y responder en orden cuando regreses. Corto, claro y sin disculpas.\n\n¿Te vas de vacaciones este diciembre? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "Chelios aprobó las vacaciones del socio… desde el 20 de diciembre a las 11:59 p. m. 🕚😅 ¿Tú ya tienes lista tu respuesta automática de vacaciones? 👇 Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "Mi IA descubrió que los humanos descansan en diciembre… y cree que es un error del sistema 😱🏖️",
+   "Toda la fábrica pidió vacaciones 🏝️ El Cortador quiere vacaciones de 1 segundo ✂️😂",
+   "Chelios escribió mi respuesta automática de vacaciones 📨 + cómo escribir la tuya en 3 partes 💡 ¿Ya tienes la tuya? 👀"
+  ],
+  "hashtags": [
+   "#humor",
+   "#inteligenciaartificial",
+   "#IA",
+   "#comedia",
+   "#vacaciones",
+   "#emprendimiento",
+   "#fabricadechelios"
+  ],
+  "miniatura_1": "MI IA DESCUBRIÓ LAS VACACIONES",
+  "miniatura_2": "TU RESPUESTA DE VACACIONES EN 3 PARTES"
+ }
+}
