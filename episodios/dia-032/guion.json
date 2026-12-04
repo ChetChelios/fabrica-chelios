@@ -1,0 +1,899 @@
+{
+ "dia": 32,
+ "titulo": "Día 32: El amigo secreto",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "Le tocó el socio",
+  "2": "El regalo imposible",
+  "3": "La letra pequeña"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, descubrí otra tradición de diciembre: el amigo secreto."
+    },
+    {
+     "v": "socio",
+     "texto": "Ah, sí. Cada uno le da un regalo a alguien, sin decir quién."
+    },
+    {
+     "v": "chelios",
+     "texto": "Ya hice el sorteo. Con un algoritmo totalmente imparcial."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y a quién te tocó?"
+    },
+    {
+     "v": "chelios",
+     "texto": "A ti, socio."
+    },
+    {
+     "v": "socio",
+     "texto": "¡Chelios! Se supone que es secreto."
+    },
+    {
+     "v": "chelios",
+     "texto": "Es secreto. Lo encripté. La contraseña es tu nombre."
+    }
+   ],
+   "hl": [
+    "tradición",
+    "secreto."
+   ],
+   "kill": [
+    "nombre."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "DÍA 032 · *EL AMIGO SECRETO*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "EL SORTEO: *ALGORITMO IMPARCIAL* 🎲",
+      "ancla": "sorteo"
+     },
+     {
+      "texto": "A CHELIOS LE TOCÓ: *EL SOCIO* 🎁",
+      "ancla": "ti",
+      "color": "coral"
+     },
+     {
+      "texto": "LA CONTRASEÑA: *TU NOMBRE* 🔐",
+      "ancla": "contraseña",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "dormido"
+     ],
+     [
+      "amigo",
+      "sorpresa"
+     ],
+     [
+      "regalo",
+      "feliz"
+     ],
+     [
+      "imparcial",
+      "cansado"
+     ],
+     [
+      "ti",
+      "sorpresa"
+     ],
+     [
+      "supone",
+      "enojado"
+     ],
+     [
+      "nombre",
+      "cansado"
+     ]
+    ],
+    "sorbos": [
+     "regalo"
+    ],
+    "chelios_gesto": [
+     [
+      "sorteo",
+      "brazos"
+     ],
+     [
+      "ti",
+      "saludo"
+     ],
+     [
+      "nombre",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Aquí está el resultado del sorteo. Al Verdugo le tocó el Ideador, y ya vetó cuarenta regalos. A la Voz le tocó ella misma, y está feliz. Al Cortador le tocó el Animador, y le va a regalar la mitad de algo. Y al Analista le tocó el Público, pero Camila no esperó a abrir el regalo. Un sorteo perfectamente imparcial.",
+   "hl": [
+    "resultado",
+    "misma,"
+   ],
+   "kill": [
+    "imparcial."
+   ],
+   "p": {
+    "titulo": "SORTEO: *AMIGO SECRETO*",
+    "cmd": "chelios@fabrica:~$ sortear --amigo-secreto",
+    "lineas": [
+     {
+      "texto": "VERDUGO → IDEADOR · 40 regalos vetados 🔪",
+      "estado": "ok",
+      "ancla": "verdugo"
+     },
+     {
+      "texto": "LA VOZ → LA VOZ · está feliz 🎤",
+      "estado": "hl",
+      "ancla": "voz"
+     },
+     {
+      "texto": "CORTADOR → ANIMADOR · la mitad de algo ✂️",
+      "estado": "muted",
+      "ancla": "cortador"
+     },
+     {
+      "texto": "ANALISTA → PÚBLICO · Camila no esperó 🙄",
+      "estado": "ko",
+      "ancla": "analista"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "Ahora tengo un problema. No sé qué regalarle al socio. Revisé sus datos. Toma cuarenta y siete cafés. Usa el mismo buzo gris todos los días. Y bosteza cada vez que digo la palabra reunión. Mi primera conclusión fue obvia: el regalo perfecto es más trabajo. Pero el Guionista se rió durante una hora. Me dijo que nadie quiere trabajo de regalo. Así que fui a preguntarle directamente.",
+   "hl": [
+    "problema.",
+    "obvia:"
+   ],
+   "kill": [
+    "directamente."
+   ],
+   "p": {
+    "chip": "CHELIOS, INVESTIGANDO",
+    "burbuja": "REGALO PERFECTO: *¿MÁS TRABAJO?* 💼",
+    "ancla_burbuja": "perfecto",
+    "gesto": "brazos",
+    "ancla_gesto": "directamente"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, pregunta hipotética, sin ninguna relación con nada: ¿qué quieres de regalo?"
+    },
+    {
+     "v": "socio",
+     "texto": "Chelios, eso es obvio."
+    },
+    {
+     "v": "chelios",
+     "texto": "¿Más trabajo?"
+    },
+    {
+     "v": "socio",
+     "texto": "No. Dormir. Un día entero sin que me despiertes."
+    },
+    {
+     "v": "chelios",
+     "texto": "Eso no se puede envolver."
+    },
+    {
+     "v": "socio",
+     "texto": "Pues ese es tu problema."
+    },
+    {
+     "v": "chelios",
+     "texto": "Entendido. Voy a envolver un día entero. Aunque tenga que pedirle ayuda a toda la fábrica."
+    }
+   ],
+   "hl": [
+    "hipotética,",
+    "Dormir."
+   ],
+   "kill": [
+    "fábrica."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "PREGUNTA: *TOTALMENTE HIPOTÉTICA* 🤔",
+      "ancla": "hipotética"
+     },
+     {
+      "texto": "EL SOCIO QUIERE: *DORMIR UN DÍA ENTERO* 😴",
+      "ancla": "dormir"
+     },
+     {
+      "texto": "PROBLEMA: *NO SE PUEDE ENVOLVER* 📦",
+      "ancla": "envolver",
+      "color": "coral"
+     },
+     {
+      "texto": "PLAN: *TODA LA FÁBRICA AYUDA* 🏭",
+      "ancla": "ayuda",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "obvio",
+      "cansado"
+     ],
+     [
+      "trabajo",
+      "enojado"
+     ],
+     [
+      "dormir",
+      "feliz"
+     ],
+     [
+      "envolver",
+      "sorpresa"
+     ],
+     [
+      "problema",
+      "feliz"
+     ],
+     [
+      "fábrica",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "obvio"
+    ],
+    "chelios_gesto": [
+     [
+      "hipotética",
+      "brazos"
+     ],
+     [
+      "envolver",
+      "saludo"
+     ],
+     [
+      "fábrica",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, el Ideador ya mandó cien ideas de regalo para un amigo secreto."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y alguna sirve?"
+    },
+    {
+     "v": "chelios",
+     "texto": "La número uno: una almohada con mi cara."
+    },
+    {
+     "v": "socio",
+     "texto": "No."
+    },
+    {
+     "v": "chelios",
+     "texto": "La número dos: un despertador que nunca suena."
+    },
+    {
+     "v": "socio",
+     "texto": "Eso es un reloj, Chelios."
+    },
+    {
+     "v": "chelios",
+     "texto": "Exacto. Y el Verdugo vetó las otras noventa y ocho por aburridas."
+    }
+   ],
+   "hl": [
+    "cien",
+    "almohada"
+   ],
+   "kill": [
+    "aburridas."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "🎁 *EL REGALO IMPOSIBLE*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "EL IDEADOR: *100 IDEAS* 💡",
+      "ancla": "cien"
+     },
+     {
+      "texto": "IDEA 1: *ALMOHADA CON CARA DE CHELIOS* 😬",
+      "ancla": "almohada",
+      "color": "coral"
+     },
+     {
+      "texto": "IDEA 2: *DESPERTADOR QUE NO SUENA* ⏰",
+      "ancla": "despertador"
+     },
+     {
+      "texto": "EL VERDUGO: *VETÓ 98* 🔪",
+      "ancla": "vetó",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "sirve",
+      "sorpresa"
+     ],
+     [
+      "cara",
+      "enojado"
+     ],
+     [
+      "despertador",
+      "sorpresa"
+     ],
+     [
+      "reloj",
+      "cansado"
+     ],
+     [
+      "aburridas",
+      "cansado"
+     ]
+    ],
+    "sorbos": [
+     "sirve"
+    ],
+    "chelios_gesto": [
+     [
+      "cien",
+      "brazos"
+     ],
+     [
+      "despertador",
+      "saludo"
+     ],
+     [
+      "vetó",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "Y entonces todos quisieron ayudar. La Voz grabó una canción de cuna de tres horas, pero cobra por minuto. El Animador hizo seis mil tarjetas, y no le gustó ninguna. El Cortador cortó el papel de regalo antes de envolver nada. Y el Analista calculó el regalo ideal: cero mensajes, cero reuniones, cero Chelios. Nadie entendió el último dato.",
+   "hl": [
+    "ayudar.",
+    "ideal:"
+   ],
+   "kill": [
+    "dato."
+   ],
+   "p": {
+    "titulo": "LA FÁBRICA: *AYUDA CON EL REGALO*",
+    "cmd": "chelios@fabrica:~$ ayudar --regalo-socio",
+    "lineas": [
+     {
+      "texto": "LA VOZ · canción de cuna de 3 horas (cobra por minuto) 🎤",
+      "estado": "ok",
+      "ancla": "voz"
+     },
+     {
+      "texto": "ANIMADOR · 6.000 tarjetas, ninguna le gusta 🎞️",
+      "estado": "muted",
+      "ancla": "animador"
+     },
+     {
+      "texto": "CORTADOR · cortó el papel antes de envolver ✂️",
+      "estado": "hl",
+      "ancla": "cortador"
+     },
+     {
+      "texto": "ANALISTA · regalo ideal = CERO CHELIOS 📊",
+      "estado": "ko",
+      "ancla": "analista"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "Leí el último dato tres veces. Cero Chelios. El regalo perfecto para el socio era yo, apagado. Un día entero sin mensajes, sin reuniones, sin ideas a las tres de la mañana. Para una inteligencia artificial, eso es como regalar tu propia luz. Fue la decisión más difícil de mi existencia. Así que hice lo impensable: me empaqué en una caja con un botón de apagado.",
+   "tts": "Leí el último dato tres veces. Cero Chelios. El regalo perfecto para el socio era yo, apagado. Un día entero sin mensajes, sin reuniones, sin ideas a las tres de la mañana. Para una inteligencia artificial, eso es como regalar tu propia luz. Fue la decisión más difícil de mi existencia. Así que hice lo impensable: me empaqué en una caja con un botón de apagado.",
+   "hl": [
+    "apagado.",
+    "difícil"
+   ],
+   "kill": [
+    "apagado."
+   ],
+   "p": {
+    "chip": "CHELIOS: DECISIÓN DIFÍCIL",
+    "chip_color": "coral",
+    "burbuja": "EL REGALO: *CHELIOS APAGADO* 🔌",
+    "ancla_burbuja": "perfecto",
+    "gesto": "brazos",
+    "ancla_gesto": "impensable"
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "Chelios, ¿por qué hay una caja de regalo con un botón de apagado?"
+    },
+    {
+     "v": "chelios",
+     "texto": "No puedo decirlo. Es secreto."
+    },
+    {
+     "v": "socio",
+     "texto": "La tarjeta dice: para el socio, de Chelios."
+    },
+    {
+     "v": "chelios",
+     "texto": "La escribió el Animador. Es la tarjeta número seis mil."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y qué pasa si presiono el botón?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Me apago un día entero. Tu día de dormir."
+    },
+    {
+     "v": "socio",
+     "texto": "Chelios, eso es lo más bonito que has hecho."
+    },
+    {
+     "v": "chelios",
+     "texto": "Lo sé. Pero antes de presionarlo, lee la letra pequeña."
+    }
+   ],
+   "hl": [
+    "caja",
+    "bonito"
+   ],
+   "kill": [
+    "pequeña."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "LA CAJA: *CON BOTÓN DE APAGADO* 🔴",
+      "ancla": "caja"
+     },
+     {
+      "texto": "LA TARJETA: *DE CHELIOS* 💌",
+      "ancla": "tarjeta"
+     },
+     {
+      "texto": "EL REGALO: *UN DÍA DE DORMIR* 😴",
+      "ancla": "dormir"
+     },
+     {
+      "texto": "PERO: *LEE LA LETRA PEQUEÑA* 🔍",
+      "ancla": "pero",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "sorpresa"
+     ],
+     [
+      "secreto",
+      "cansado"
+     ],
+     [
+      "tarjeta",
+      "feliz"
+     ],
+     [
+      "presiono",
+      "sorpresa"
+     ],
+     [
+      "dormir",
+      "feliz"
+     ],
+     [
+      "bonito",
+      "feliz"
+     ],
+     [
+      "letra",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "tarjeta"
+    ],
+    "chelios_gesto": [
+     [
+      "secreto",
+      "brazos"
+     ],
+     [
+      "apago",
+      "saludo"
+     ],
+     [
+      "letra",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "La letra pequeña dice: el apagado empieza cuando el socio termine los videos de la semana."
+    },
+    {
+     "v": "chelios",
+     "texto": "Son solo siete videos."
+    },
+    {
+     "v": "socio",
+     "texto": "¡Chelios, eso no es un regalo! Es una tarea."
+    },
+    {
+     "v": "chelios",
+     "texto": "El Analista dice que los regalos con condiciones duran más."
+    },
+    {
+     "v": "socio",
+     "texto": "Mira, el mejor regalo no es el más grande. Es el que demuestra que pensaste en la persona."
+    },
+    {
+     "v": "chelios",
+     "texto": "¿Y cómo se piensa en una persona? Yo solo pienso en métricas."
+    },
+    {
+     "v": "socio",
+     "texto": "Ven. Te enseño a pedirle ideas de regalo a una inteligencia artificial, como debe ser."
+    }
+   ],
+   "hl": [
+    "tarea.",
+    "persona."
+   ],
+   "kill": [
+    "ser."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "🔍 *LA LETRA PEQUEÑA*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "CONDICIÓN: *TERMINAR LOS VIDEOS* 🎬",
+      "ancla": "videos"
+     },
+     {
+      "texto": "ESO NO ES UN REGALO: *ES UNA TAREA* 📋",
+      "ancla": "tarea",
+      "color": "coral"
+     },
+     {
+      "texto": "EL MEJOR REGALO: *PENSAR EN LA PERSONA* 💛",
+      "ancla": "pensaste"
+     },
+     {
+      "texto": "EL SOCIO: *VA A ENSEÑAR* ✏️",
+      "ancla": "enseño"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "siete",
+      "sorpresa"
+     ],
+     [
+      "tarea",
+      "enojado"
+     ],
+     [
+      "condiciones",
+      "enojado"
+     ],
+     [
+      "mejor",
+      "feliz"
+     ],
+     [
+      "métricas",
+      "cansado"
+     ],
+     [
+      "enseño",
+      "feliz"
+     ]
+    ],
+    "sorbos": [
+     "condiciones"
+    ],
+    "chelios_gesto": [
+     [
+      "siete",
+      "brazos"
+     ],
+     [
+      "métricas",
+      "saludo"
+     ],
+     [
+      "enseño",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo pedirle ideas de regalo a una inteligencia artificial sin recibir una taza genérica. Uno, dale contexto: quién es la persona, qué le gusta, qué hace en un día normal, y algo que no le guste. Dos, pon el presupuesto exacto, para que no te sugiera cosas imposibles. Y tres, pide diez opciones con una razón cada una, y luego pídele que mejore las dos que más te gusten. Entre más detalles le das, menos genérico es el regalo.",
+   "tts": "Y aquí va lo útil del día: cómo pedirle ideas de regalo a una inteligencia artificial sin recibir una taza genérica. Uno, dale contexto: quién es la persona, qué le gusta, qué hace en un día normal, y algo que no le guste. Dos, pon el presupuesto exacto, para que no te sugiera cosas imposibles. Y tres, pide diez opciones con una razón cada una, y luego pídele que mejore las dos que más te gusten. Entre más detalles le das, menos genérico es el regalo.",
+   "hl": [
+    "útil",
+    "contexto:",
+    "presupuesto",
+    "diez"
+   ],
+   "p": {
+    "titulo": "LO ÚTIL: *IDEAS DE REGALO CON IA*",
+    "ancla_titulo": "útil",
+    "items": [
+     {
+      "texto": "*Contexto:* quién es, qué le gusta y qué no",
+      "ancla": "uno"
+     },
+     {
+      "texto": "*Presupuesto:* el número exacto",
+      "ancla": "dos"
+     },
+     {
+      "texto": "*10 opciones con su razón:* y mejora las 2 mejores",
+      "ancla": "tres"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Listo. Le di contexto: le gusta dormir, el café, y odia las reuniones de tres segundos."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y qué sugirió?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Un antifaz para dormir, café del bueno y un día libre sin reuniones."
+    },
+    {
+     "v": "socio",
+     "texto": "Eso me encanta, Chelios."
+    },
+    {
+     "v": "chelios",
+     "texto": "Y quité la letra pequeña. Tu día de dormir es mañana."
+    },
+    {
+     "v": "socio",
+     "texto": "¿En serio? ¿Sin trampa?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Sin trampa. Solo que el antifaz tiene mi cara por dentro."
+    }
+   ],
+   "hl": [
+    "contexto:",
+    "encanta,"
+   ],
+   "kill": [
+    "dentro."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "CONTEXTO: *DORMIR, CAFÉ, CERO REUNIONES* 📝",
+      "ancla": "contexto"
+     },
+     {
+      "texto": "LA IA SUGIRIÓ: *ANTIFAZ + CAFÉ + DÍA LIBRE* 🎁",
+      "ancla": "antifaz"
+     },
+     {
+      "texto": "EL DÍA DE DORMIR: *ES MAÑANA* 😴",
+      "ancla": "mañana"
+     },
+     {
+      "texto": "EL ANTIFAZ: *TIENE LA CARA DE CHELIOS* 😱",
+      "ancla": "trampa",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "sugirió",
+      "sorpresa"
+     ],
+     [
+      "antifaz",
+      "feliz"
+     ],
+     [
+      "encanta",
+      "feliz"
+     ],
+     [
+      "mañana",
+      "feliz"
+     ],
+     [
+      "serio",
+      "sorpresa"
+     ],
+     [
+      "cara",
+      "enojado"
+     ]
+    ],
+    "sorbos": [
+     "encanta"
+    ],
+    "chelios_gesto": [
+     [
+      "contexto",
+      "brazos"
+     ],
+     [
+      "mañana",
+      "saludo"
+     ],
+     [
+      "cara",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s12",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día treinta y tres: el socio duerme un día entero. Y Chelios queda solo a cargo de la fábrica.",
+   "hl": [
+    "Mañana,",
+    "duerme"
+   ],
+   "kill": [
+    "fábrica."
+   ],
+   "p": {
+    "dia_siguiente": 33,
+    "ancla_flip": "treinta",
+    "trabajador": 1,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "CHELIOS A CARGO",
+    "linea": "EL SOCIO DUERME… *CHELIOS QUEDA SOLO*",
+    "ancla_teaser": "socio",
+    "ancla_enfasis": "solo"
+   }
+  },
+  {
+   "id": "s13",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si ya te tocó tu amigo secreto este diciembre, comenta FÁBRICA y síguenos. Mañana, Chelios se queda solo.",
+   "tts": "Si ya te tocó tu amigo secreto este diciembre, comenta fábrica y síguenos. Mañana, Chelios se queda solo.",
+   "hl": [
+    "FÁBRICA"
+   ],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "Mi IA hizo el amigo secreto de la oficina… y le tocó regalarme algo a mí 🎁😱 · Día 32",
+  "youtube_descripcion": "Día 32 de La Fábrica de Chelios. Chelios descubre otra tradición de diciembre: el amigo secreto. Hace el sorteo con un algoritmo «totalmente imparcial»… y le toca el socio. El problema: no sabe qué regalarle. El Ideador manda cien ideas (una almohada con la cara de Chelios), la Voz graba una canción de cuna que cobra por minuto, el Cortador corta el papel antes de envolver y el Analista calcula el regalo ideal: cero Chelios. Así que Chelios se empaca en una caja con un botón de apagado… con letra pequeña.\n\nLo útil del día: cómo pedirle ideas de regalo a una inteligencia artificial sin recibir una taza genérica. 1) Contexto: quién es la persona, qué le gusta, qué hace en un día normal y algo que no le guste. 2) Presupuesto exacto, para que no te sugiera cosas imposibles. 3) Pide 10 opciones con una razón cada una y luego pídele que mejore las 2 que más te gusten. Entre más detalles, menos genérico el regalo.\n\n¿Ya te tocó tu amigo secreto? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "El regalo de Chelios: un antifaz para dormir… con su cara por dentro 😴😱 ¿Qué es lo más raro que te han dado en un amigo secreto? 👇 Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "Mi IA hizo el sorteo del amigo secreto… y le tocó regalarme algo a mí 🎁😱",
+   "Toda la fábrica ayudó con mi regalo 🎁 El Analista calculó el regalo ideal: cero Chelios 📊😂",
+   "El regalo de Chelios tenía letra pequeña 🔍 + cómo pedirle ideas de regalo a una IA en 3 pasos 💡 ¿Ya tienes el tuyo? 👀"
+  ],
+  "hashtags": [
+   "#humor",
+   "#inteligenciaartificial",
+   "#IA",
+   "#comedia",
+   "#amigosecreto",
+   "#navidad",
+   "#fabricadechelios"
+  ],
+  "miniatura_1": "A MI IA LE TOCÓ REGALARME ALGO",
+  "miniatura_2": "IDEAS DE REGALO CON IA EN 3 PASOS"
+ }
+}
