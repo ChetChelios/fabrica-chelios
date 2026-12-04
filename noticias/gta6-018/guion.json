@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-018",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 18",
+  "titulo": "GTA 6: <i>33.000</i>",
+  "subtitulo": "(y la pista de PC)",
+  "portada": "el robot cuenta vecinos",
+  "intro": {
+    "texto": "GTA seis tiene más de treinta y tres mil personajes únicos. Ojo con el cuatro si esperas la versión de PC.",
+    "tts": "Yitiéi seis tiene más de treinta y tres mil personajes únicos. Ojo con el cuatro si esperas la versión de pecé."
+  },
+  "items": [
+    {
+      "etiqueta": "el mundo",
+      "estilo": "synth",
+      "texto": "Uno: Rob Nelson, de Rockstar, le dijo al Washington Post que hay más de treinta y tres mil personajes únicos, más de mil edificios en los que puedes entrar y más de cien bares.",
+      "tts": "Uno: Rob Nelson, de Rokstar, le dijo al Washington Post que hay más de treinta y tres mil personajes únicos, más de mil edificios en los que puedes entrar y más de cien bares.",
+      "card": {
+        "grande": "33.000",
+        "linea": "PERSONAJES ÚNICOS",
+        "nota": "+1.000 edificios · +100 bares · Washington Post · 3 dic"
+      }
+    },
+    {
+      "etiqueta": "en vivo",
+      "estilo": "neon",
+      "texto": "Dos: Geoff Keighley confirmó que la música de GTA seis sonará en vivo en los Game Awards. Es el jueves diez de diciembre, siete y media de la noche, hora Colombia.",
+      "tts": "Dos: Yeff Kíli confirmó que la música de Yitiéi seis sonará en vivo en los Geim Awords. Es el jueves diez de diciembre, siete y media de la noche, hora Colombia.",
+      "card": {
+        "filas": [
+          {
+            "texto": "EN VIVO",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "JUE 10 DIC",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "7:30 PM",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Keighley en X · 4 dic"
+      }
+    },
+    {
+      "etiqueta": "los demás juegos",
+      "estilo": "synth",
+      "texto": "Tres: según Sensor Tower, en sus primeros once días los jugadores diarios de los demás juegos cayeron treinta y ocho por ciento en PlayStation, y veinticinco en Xbox.",
+      "tts": "Tres: según Sensor Táuer, en sus primeros once días los jugadores diarios de los demás juegos cayeron treinta y ocho por ciento en Pleisteishon, y veinticinco en Equisbox.",
+      "card": {
+        "grande": "−38%",
+        "linea": "OTROS JUEGOS EN PS5",
+        "nota": "Xbox: −25% · Sensor Tower · vía Forbes · 3 dic"
+      }
+    },
+    {
+      "etiqueta": "PC",
+      "estilo": "neon",
+      "texto": "Cuatro: en un aviso legal del tres de diciembre, Take-Two habla de una versión para PC no autorizada antes de su lanzamiento comercial. Suena a que viene, pero Rockstar no ha anunciado nada: si hoy te ofrecen GTA seis para PC, es falso.",
+      "tts": "Cuatro: en un aviso legal del tres de diciembre, Teiktú habla de una versión para pecé no autorizada antes de su lanzamiento comercial. Suena a que viene, pero Rokstar no ha anunciado nada: si hoy te ofrecen Yitiéi seis para pecé, es falso.",
+      "card": {
+        "filas": [
+          {
+            "texto": "¿PC?",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "SIN ANUNCIO",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "NI FECHA",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Take-Two · 3 dic · Dexerto"
+      }
+    },
+    {
+      "etiqueta": "el parche",
+      "estilo": "synth",
+      "texto": "Y cinco: los dos últimos parches salieron un lunes, el veintitrés y el treinta de noviembre. Si se repite, el próximo llegaría el lunes siete. Rockstar no lo ha confirmado.",
+      "tts": "Y cinco: los dos últimos parches salieron un lunes, el veintitrés y el treinta de noviembre. Si se repite, el próximo llegaría el lunes siete. Rokstar no lo ha confirmado.",
+      "card": {
+        "grande": "¿LUNES 7?",
+        "linea": "PRÓXIMO PARCHE",
+        "nota": "patrón, no confirmado · GameRant · 2 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Lo vas a jugar en PC cuando salga? Comenta GTA y sígueme.",
+    "tts": "¿Lo vas a jugar en pecé cuando salga? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "Más de 33.000 NPC únicos que pueden interactuar contigo, más de 1.000 edificios con interior y más de 100 bares: Rob Nelson (jefe de desarrollo de Rockstar) en entrevista de Gene Park, The Washington Post, vía GTA BOOM, Ray Ampoloquio (3 dic 2026); Rockstar no definió qué cuenta como NPC 'único'",
+    "'The Music of Grand Theft Auto VI', actuación en directo en The Game Awards 2026, jueves 10 dic 2026 a las 19:30 ET (19:30 hora Colombia), anunciada por Geoff Keighley en X: Vandal, Ramón Varela (4 dic 2026); VGTimes (4 dic 2026); Beebom (4 dic 2026). Intérprete no confirmado oficialmente (se menciona a Justice como posible)",
+    "Jugadores diarios de juegos distintos de GTA 6: −38% en PlayStation y −25% en Xbox (19–29 nov vs. 8–18 nov 2026), estimación de Sensor Tower: Forbes, Brian Mazique (3 dic 2026); GameDev.net (3 dic 2026)",
+    "Aviso DMCA de Take-Two a GitHub fechado el 3 dic 2026 que habla de 'an unauthorized, functioning PC build of GRAND THEFT AUTO VI prior to Take-Two's commercial release'; Rockstar no ha anunciado versión de PC: Dexerto, James Busby (4 dic 2026); Vandal, Ramón Varela (3 dic 2026)",
+    "Las dos actualizaciones posteriores al lanzamiento salieron los lunes 23 y 30 de noviembre; si se mantiene el patrón la siguiente sería el lunes 7 de diciembre; Rockstar no ha confirmado calendario: GameRant, Daniel Morris (2 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "GTA 6 tiene 33.000 personajes únicos + la pista de PC (ojo con el 4) 🎮👀 #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (4 dic 2026). 1) Rob Nelson, de Rockstar, al Washington Post: más de 33.000 personajes únicos, más de 1.000 edificios con interior y más de 100 bares. 2) Geoff Keighley confirmó 'The Music of Grand Theft Auto VI' en vivo en The Game Awards: jueves 10 de diciembre, 7:30 p. m. hora Colombia. 3) Sensor Tower estima que en los primeros 11 días los jugadores diarios de otros juegos cayeron 38% en PlayStation y 25% en Xbox. 4) Un aviso legal de Take-Two del 3 de diciembre habla de un 'lanzamiento comercial' frente a versiones de PC no autorizadas; Rockstar no ha anunciado versión de PC. 5) Los dos últimos parches salieron un lunes (23 y 30 nov); si se repite, el próximo sería el lunes 7, sin confirmar.\n\n¿Lo vas a jugar en PC cuando salga? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "¿Lo vas a jugar en PC cuando salga? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮☀️",
+    "tiktok": "GTA 6 tiene más de 33.000 personajes únicos 🤯, su música suena en vivo en los Game Awards, los demás juegos se vaciaron y Take-Two dejó una pista de PC (ojo con el 4 👀). ¿Lo jugarías en PC?",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#PS5",
+      "#Xbox",
+      "#gaming",
+      "#fabricadechelios"
+    ]
+  }
+}
