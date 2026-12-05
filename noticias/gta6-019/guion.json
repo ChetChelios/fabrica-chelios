@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-019",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 19",
+  "titulo": "GTA 6: <i>vota hoy</i>",
+  "subtitulo": "(y el auto poseído)",
+  "portada": "el robot vota",
+  "intro": {
+    "texto": "GTA seis tiene una votación que se cierra hoy. Ojo con el cuatro: hay un auto poseído escondido. Sin spoilers.",
+    "tts": "Yitiéi seis tiene una votación que se cierra hoy. Ojo con el cuatro: hay un auto poseído escondido. Sin espóilers."
+  },
+  "items": [
+    {
+      "etiqueta": "vota hoy",
+      "estilo": "synth",
+      "texto": "Uno: GTA seis está entre los diez finalistas del premio del público de los Game Awards. La segunda ronda se cierra hoy sábado a las nueve de la noche, hora Colombia. Eliges hasta cinco juegos.",
+      "tts": "Uno: Yitiéi seis está entre los diez finalistas del premio del público de los Geim Awords. La segunda ronda se cierra hoy sábado a las nueve de la noche, hora Colombia. Eliges hasta cinco juegos.",
+      "card": {
+        "grande": "TOP 10",
+        "linea": "CIERRA HOY · 9 PM",
+        "nota": "Players' Voice · ronda 2 · Gamer Headlines · 4 dic"
+      }
+    },
+    {
+      "etiqueta": "al museo",
+      "estilo": "neon",
+      "texto": "Dos: la Biblioteca Nacional de Francia recibió bocetos y versiones de trabajo inéditas de GTA seis, cedidos por Rockstar. Los investigadores podrán consultarlos a principios de dos mil veintisiete.",
+      "tts": "Dos: la Biblioteca Nacional de Francia recibió bocetos y versiones de trabajo inéditas de Yitiéi seis, cedidos por Rokstar. Los investigadores podrán consultarlos a principios de dos mil veintisiete.",
+      "card": {
+        "filas": [
+          {
+            "texto": "BOCETOS",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "INÉDITOS",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "2027",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "BnF · Euronews/AFP · 3 dic"
+      }
+    },
+    {
+      "etiqueta": "el árbol",
+      "estilo": "synth",
+      "texto": "Tres: en Ambrosia hay un árbol gigante, el Old Goliath. Llega con Jason y Lucía juntos y un cuchillo, talla sus iniciales, y la relación sube bastante.",
+      "tts": "Tres: en Ambrosia hay un árbol gigante, el Old Góliat. Llega con Yeison y Lucía juntos y un cuchillo, talla sus iniciales, y la relación sube bastante.",
+      "card": {
+        "grande": "J+L",
+        "linea": "ÁRBOL OLD GOLIATH",
+        "nota": "Ambrosia · con cuchillo · Gfinity · 3 dic"
+      }
+    },
+    {
+      "etiqueta": "el auto",
+      "estilo": "neon",
+      "texto": "Cuatro: en un garaje de una granja al norte del condado de Leonard hay un homenaje a Christine, el auto asesino de Stephen King. Fíjate en la placa: pe cero cinco e ese de. Se lee possessed: poseído.",
+      "tts": "Cuatro: en un garaje de una granja al norte del condado de Léonard hay un homenaje a Cristín, el auto asesino de Stíven King. Fíjate en la placa: pe, cero, cinco, e, ese, de. Se lee posést: poseído.",
+      "card": {
+        "filas": [
+          {
+            "texto": "P05 ESD",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "POSSESSED",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "N. LEONARD",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Christine · Dexerto · 5 dic"
+      }
+    },
+    {
+      "etiqueta": "el disco",
+      "estilo": "synth",
+      "texto": "Y cinco: el álbum de GTA seis llegó al número uno del Billboard doscientos. Es la primera banda sonora de un videojuego que lo logra.",
+      "tts": "Y cinco: el álbum de Yitiéi seis llegó al número uno del Bilbord doscientos. Es la primera banda sonora de un videojuego que lo logra.",
+      "card": {
+        "grande": "Nº 1",
+        "linea": "BILLBOARD 200",
+        "nota": "primera banda sonora de un juego · Shacknews · 30 nov"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Ya votaste? Comenta GTA y sígueme.",
+    "tts": "¿Ya votaste? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "GTA VI está entre los 10 juegos de la ronda 2 del Players' Voice de The Game Awards 2026 (con 007 First Light, Control Resonant, Crimson Desert, Genshin Impact, Phantom Blade Zero, Pragmata, Resident Evil Requiem, Zelda: Ocarina of Time y Wuthering Waves); la ronda cierra el sábado 5 dic 2026 a las 9:00 p. m. EST (9:00 p. m. hora Colombia) y se pueden elegir hasta 5 juegos en thegameawards.com: Gamer Headlines, Gabriel Foster (4 dic 2026); PlayStation LifeStyle, Anuraag Chatterjee (4 dic 2026)",
+    "La Biblioteca Nacional de Francia (BnF) anunció el 3 dic 2026 que Rockstar le cedió parte de sus archivos de GTA VI (bocetos y versiones de trabajo nunca publicadas); un disco duro estará disponible para investigadores a principios de 2027: Euronews, Etienne Paponaud, con AFP (3 dic 2026)",
+    "Árbol Old Goliath en Ambrosia: con Jason y Lucia juntos y un cuchillo equipado se pueden tallar sus iniciales y sube el estado de la relación: Gfinity Esports, Andrés Aquino (3 dic 2026); PlayStation LifeStyle, vía thegta6map.com (4 dic 2026)",
+    "Homenaje a Christine (Stephen King): Albany Driveshaft Devanity inspirado en el Plymouth Fury de 1958, en un garaje de una granja al norte del condado de Leonard, matrícula P05 ESD ('possessed'): Dexerto Francia, Ludovic Quinson (27 nov 2026); Dread Central, vía thegta6map.com (5 dic 2026)",
+    "'Grand Theft Auto VI: The Album' llegó al nº 1 del Billboard 200, la primera banda sonora de videojuego en lograrlo: Shacknews, TJ Denzer (30 nov 2026); PC Gamer (30 nov 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "GTA 6: la votación que cierra HOY + el auto poseído escondido (ojo con el 4) 🎮👀 #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (5 dic 2026). Sin spoilers. 1) GTA 6 está entre los 10 finalistas del Players' Voice (premio del público) de The Game Awards; la ronda 2 cierra hoy sábado 5 de diciembre a las 9:00 p. m. hora Colombia y puedes elegir hasta 5 juegos. 2) La Biblioteca Nacional de Francia recibió bocetos y versiones de trabajo inéditas de GTA 6 cedidos por Rockstar; los investigadores podrán consultarlos a principios de 2027. 3) En Ambrosia, el árbol Old Goliath: con Jason y Lucía juntos y un cuchillo, tallas sus iniciales y sube la relación. 4) Homenaje a Christine de Stephen King en un garaje de una granja al norte del condado de Leonard, con placa P05 ESD ('possessed'). 5) El álbum de GTA 6 es la primera banda sonora de un videojuego en llegar al nº 1 del Billboard 200.\n\nFuentes: Gamer Headlines y PlayStation LifeStyle (4 dic), Euronews/AFP (3 dic), Gfinity (3 dic), Dexerto y Dread Central, Shacknews y PC Gamer (30 nov).\n\n¿Ya votaste? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "¿Ya votaste por GTA 6? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮☀️",
+    "tiktok": "La votación del público de los Game Awards cierra HOY a las 9 p. m. (hora Colombia) y GTA 6 está en el top 10 🗳️. Además: sus bocetos inéditos van a una biblioteca en Francia, el árbol de J+L y un auto poseído escondido (ojo con el 4 👀). Sin spoilers. ¿Ya votaste?",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#TheGameAwards",
+      "#PS5",
+      "#gaming",
+      "#fabricadechelios"
+    ]
+  }
+}
