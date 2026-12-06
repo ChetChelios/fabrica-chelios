@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-020",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 20",
+  "titulo": "GTA 6: <i>15.000 frases</i>",
+  "subtitulo": "(y un PC falso)",
+  "portada": "el robot avisa",
+  "intro": {
+    "texto": "Cinco datos de GTA seis de hoy. Ojo con el cuatro: te puede costar el computador.",
+    "tts": "Cinco datos de Yitiéi seis de hoy. Ojo con el cuatro: te puede costar el computador."
+  },
+  "items": [
+    {
+      "etiqueta": "la voz",
+      "estilo": "synth",
+      "texto": "Uno: Stephen Root, la voz de Brian, contó en el programa Today que grabó unas quince mil líneas para ese personaje.",
+      "tts": "Uno: Stíven Rut, la voz de Bráian, contó en el programa Tudéi que grabó unas quince mil líneas para ese personaje.",
+      "card": {
+        "grande": "15.000",
+        "linea": "LÍNEAS PARA BRIAN",
+        "nota": "Stephen Root en Today · GamesRadar+ · 5 dic"
+      }
+    },
+    {
+      "etiqueta": "las cartas",
+      "estilo": "neon",
+      "texto": "Dos: las cartas coleccionables de GTA seis, de Panini, salen el dieciocho de diciembre. La caja cuesta entre doscientos cincuenta y trescientos dólares.",
+      "tts": "Dos: las cartas coleccionables de Yitiéi seis, de Panini, salen el dieciocho de diciembre. La caja cuesta entre doscientos cincuenta y trescientos dólares.",
+      "card": {
+        "filas": [
+          {
+            "texto": "18 DIC",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "4 SOBRES",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "US$250–300",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Panini · Sole Retriever · 4 dic"
+      }
+    },
+    {
+      "etiqueta": "speedrun",
+      "estilo": "synth",
+      "texto": "Tres: Speedrun punto com abre las tablas de GTA seis el catorce de diciembre. Hasta recoger a Lucía ya hay un tiempo de cuarenta y nueve minutos, sin verificar.",
+      "tts": "Tres: Espídran punto com abre las tablas de Yitiéi seis el catorce de diciembre. Hasta recoger a Lucía ya hay un tiempo de cuarenta y nueve minutos, sin verificar.",
+      "card": {
+        "grande": "49:27",
+        "linea": "LUCIA% · TABLAS 14/12",
+        "nota": "sin verificar · IGN · 4 dic"
+      }
+    },
+    {
+      "etiqueta": "ojo: PC falso",
+      "estilo": "neon",
+      "texto": "Cuatro: ojo. GTA seis no tiene versión oficial para PC. La firma Flare encontró cincuenta y nueve cuentas de GitHub que ofrecen el juego para PC, y lo que instalan es malware. No lo descargues.",
+      "tts": "Cuatro: ojo. Yitiéi seis no tiene versión oficial para pecé. La firma Fler encontró cincuenta y nueve cuentas de Guitjab que ofrecen el juego para pecé, y lo que instalan es malguer. No lo descargues.",
+      "card": {
+        "filas": [
+          {
+            "texto": "59 CUENTAS",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "124 REPOS",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "NO LO BAJES",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Flare · Security Magazine · 4 dic"
+      }
+    },
+    {
+      "etiqueta": "todo conectado",
+      "estilo": "synth",
+      "texto": "Y cinco: Stephen Donkin, de Rockstar, dice que en el juego todo está conectado. Si cometes un delito frente a un policía que está requisando a otro, el policía decide qué hacer.",
+      "tts": "Y cinco: Stíven Donkin, de Rokstar, dice que en el juego todo está conectado. Si cometes un delito frente a un policía que está requisando a otro, el policía decide qué hacer.",
+      "card": {
+        "grande": "¿CUÁL?",
+        "linea": "EL POLICÍA DECIDE",
+        "nota": "Donkin · TechRadar · 5 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Ya viste alguno de estos? Comenta GTA y sígueme.",
+    "tts": "¿Ya viste alguno de estos? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "Stephen Root (voz de Brian Heder) dijo en The Today Show que grabó '15,000 lines of ADR' para el personaje: GamesRadar+, Kaan Serin (5 dic 2026), citando a IGN; también Insider Gaming y Vice City DB (4–5 dic 2026)",
+    "Cartas 'GTA VI Sports Trading Card Collection' de Panini: salida el 18 dic 2026; caja hobby de 4 sobres de 4 cartas; preventas ~250 US$ (Sole Retriever, 4 dic 2026) y 299,99 US$ en GameStop (RockstarINTEL, citado por Vice City DB, 4 dic 2026); Panini no ha publicado precio oficial",
+    "Speedrun.com levanta el embargo de las tablas de GTA VI el 14 dic 2026; Lucia% (jugar como Jason hasta recoger a Lucia) con un tiempo de 49:27 de EZScape/paul, aún sin verificar en las tablas: GTA6 Creator Lab citando a IGN (4 dic 2026); BozokMedia (4 dic 2026)",
+    "Flare descubrió una red de 59 cuentas de GitHub y 124 repositorios con falsos ports de GTA VI para PC que instalan un loader que desactiva Windows Defender y carga un Cobalt Strike Beacon (acceso remoto); al 2 dic seguían activas 46 cuentas: Security Magazine (4 dic 2026); Flare (4 dic 2026) vía Vice City DB. Rockstar no ha lanzado versión para PC",
+    "Stephen Donkin, vicepresidente de diseño de Rockstar, en notas enviadas a TechRadar Gaming: 'everything speaks to everything else'; ejemplo de un policía que cachea a otro criminal cuando el jugador comete un delito delante: TechRadar (5 dic 2026) vía Vice City DB (5 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "GTA 6: 15.000 frases para un solo personaje + el PC falso que te roba (ojo con el 4) 🎮⚠️ #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (6 dic 2026). Sin spoilers. 1) Stephen Root, la voz de Brian, dijo en el programa Today que grabó unas 15.000 líneas para el personaje. 2) Las cartas coleccionables de GTA 6 de Panini salen el 18 de diciembre; caja de 4 sobres, preventas entre 250 y 300 dólares (no hay precio oficial). 3) Speedrun.com abre las tablas de GTA 6 el 14 de diciembre; en Lucia% ya hay un 49:27 sin verificar. 4) Ojo: GTA 6 no tiene versión oficial para PC. Flare encontró 59 cuentas de GitHub con 124 repositorios de falsos GTA 6 para PC que instalan malware de acceso remoto. No los descargues. 5) Stephen Donkin, de Rockstar, explicó que todos los sistemas del juego están conectados: si cometes un delito frente a un policía que está requisando a otro, el policía decide qué hacer.\n\nFuentes: GamesRadar+ (5 dic), Sole Retriever y RockstarINTEL (4 dic), IGN vía GTA6 Creator Lab (4 dic), Flare y Security Magazine (4 dic), TechRadar (5 dic).\n\n¿Ya viste alguno de estos? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "⚠️ No descargues ningún GTA 6 para PC: no existe versión oficial. 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮☀️",
+    "tiktok": "La voz de Brian grabó unas 15.000 líneas 🤯, las cartas de GTA 6 salen el 18 de diciembre y las tablas de speedrun abren el 14. Y ojo con el 4 ⚠️: hay falsos GTA 6 para PC en GitHub que instalan malware. Sin spoilers. ¿Cuál no sabías?",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#PS5",
+      "#gaming",
+      "#noticiasgamer",
+      "#fabricadechelios"
+    ]
+  }
+}
