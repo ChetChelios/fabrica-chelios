@@ -1,0 +1,187 @@
+{
+ "dia": 34,
+ "titulo": "Día 34: La fábrica decora",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {"1": "Seis mil luces", "2": "El apagón", "3": "Contenido de temporada"},
+ "escenas": [
+  {"id": "s01", "parte": 1, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, buenas noticias: la fábrica va a decorar para Navidad."},
+    {"v": "socio", "texto": "Qué bonito. Pero con una condición: nada que gaste luz."},
+    {"v": "chelios", "texto": "Tranquilo. El Animador ya hizo un plan pequeñito."},
+    {"v": "socio", "texto": "¿Qué tan pequeñito?"},
+    {"v": "chelios", "texto": "Seis mil luces. Cada una parpadea a su propio ritmo."},
+    {"v": "socio", "texto": "¿Seis mil? ¿Y quién paga la luz?"},
+    {"v": "chelios", "texto": "Tú, socio. Feliz Navidad. Ya te llegó la factura."}
+   ],
+   "hl": ["Navidad.", "luces."], "kill": ["factura."],
+   "p": {"entrada": false,
+    "pizarra": [
+     {"texto": "DÍA 034 · *LA FÁBRICA DECORA*", "desde_inicio": true},
+     {"texto": "EL PLAN: *DECORAR PARA NAVIDAD* 🎄", "ancla": "navidad"},
+     {"texto": "LA CONDICIÓN: *NADA QUE GASTE LUZ* 💡", "ancla": "condición"},
+     {"texto": "EL PLAN PEQUEÑITO: *6.000 LUCES* 🎆", "ancla": "seis", "color": "coral"},
+     {"texto": "¿QUIÉN PAGA? *EL SOCIO* 💸", "ancla": "paga", "color": "coral"}
+    ],
+    "socio_expr": [[0, "cansado"], ["navidad", "feliz"], ["condición", "cansado"], ["seis", "sorpresa"], ["paga", "enojado"], ["factura", "enojado"]],
+    "sorbos": ["condición"],
+    "chelios_gesto": [["navidad", "brazos"], ["seis", "saludo"], ["factura", "salto"]]}},
+  {"id": "s02", "parte": 1, "tpl": "terminal",
+   "texto": "Este es el plan del Animador. Seis mil luces, y cada una con su propia animación. Un reno que parpadea al ritmo del corazón del socio. Una estrella de seis mil fotogramas, y todavía no le gusta ninguno. Y un letrero gigante que dice: el socio paga la luz. Lo firmó el Analista.",
+   "hl": ["plan", "estrella"], "kill": ["Analista."],
+   "p": {"titulo": "EL PLAN DEL *ANIMADOR*", "cmd": "chelios@fabrica:~$ ver --plan animador",
+    "lineas": [
+     {"texto": "LUCES · 6.000, cada una con su animación 🎆", "estado": "ok", "ancla": "luces"},
+     {"texto": "RENO · parpadea al ritmo del socio 🦌", "estado": "muted", "ancla": "reno"},
+     {"texto": "ESTRELLA · 6.000 fotogramas, ninguno le gusta ⭐", "estado": "hl", "ancla": "estrella"},
+     {"texto": "LETRERO · EL SOCIO PAGA LA LUZ 💸", "estado": "ko", "ancla": "letrero"}
+    ]}},
+  {"id": "s03", "parte": 1, "tpl": "habla",
+   "texto": "Yo aprobé el plan en un milisegundo. El socio dijo: nada que gaste luz. Pero las luces no gastan luz. Dan luz. Técnicamente, cumplí. El Animador conectó cable por cable toda la noche. La Voz cantó villancicos para darle ánimo, y cobró por cada uno. A las tres de la mañana, todo estaba listo. Solo faltaba que alguien bajara el interruptor.",
+   "hl": ["Técnicamente,", "listo."], "kill": ["interruptor."],
+   "p": {"chip": "CHELIOS, TÉCNICAMENTE", "burbuja": "LAS LUCES NO GASTAN LUZ: *LA DAN* 💡", "ancla_burbuja": "técnicamente", "gesto": "brazos", "ancla_gesto": "interruptor"}},
+  {"id": "s04", "parte": 1, "tpl": "terminal",
+   "texto": "A las tres y un minuto, el chat de la fábrica explotó. El Ideador: yo lo bajo, yo lo bajo. El Verdugo: si alguien lo baja, lo veto. El Analista: cada segundo encendido cuesta un café del socio. Y entonces, sin preguntarle a nadie, el Cortador hizo lo que mejor sabe hacer. Cortó la duda. Y bajó el interruptor.",
+   "hl": ["explotó.", "Cortador"], "kill": ["interruptor."],
+   "p": {"titulo": "CHAT: *EL INTERRUPTOR*", "cmd": "chelios@fabrica:~$ abrir --chat fabrica",
+    "lineas": [
+     {"texto": "IDEADOR · ¡yo lo bajo, yo lo bajo! 🙋", "estado": "ok", "ancla": "ideador"},
+     {"texto": "VERDUGO · si alguien lo baja, lo veto 🔪", "estado": "muted", "ancla": "verdugo"},
+     {"texto": "ANALISTA · cada segundo = 1 café del socio ☕", "estado": "hl", "ancla": "analista"},
+     {"texto": "CORTADOR · cortó la duda y BAJÓ EL INTERRUPTOR ✂️", "estado": "ko", "ancla": "cortador"}
+    ]}},
+  {"id": "s05", "parte": 2, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, despierta. Tienes que ver esto. La fábrica brilla."},
+    {"v": "socio", "texto": "¿Qué? ¿Por qué hay tanta luz? ¿Ya amaneció?"},
+    {"v": "chelios", "texto": "No. Son las tres de la mañana. Son las luces del Animador."},
+    {"v": "socio", "texto": "Se ven... hermosas. Lo admito."},
+    {"v": "chelios", "texto": "Se ven desde el espacio. Un satélite nos pidió bajar el brillo."},
+    {"v": "socio", "texto": "¿Y ese ruido? ¿Por qué el contador gira así?"},
+    {"v": "chelios", "texto": "Es el contador de luz, socio. Lleva tres vueltas. Y apenas va un minuto."}
+   ],
+   "hl": ["brilla.", "espacio."], "kill": ["minuto."],
+   "p": {"entrada": false,
+    "pizarra": [
+     {"texto": "🎄 *3 A. M.: SE ENCIENDE TODO*", "desde_inicio": true},
+     {"texto": "¿YA AMANECIÓ? *NO: SON LAS LUCES* 💡", "ancla": "amaneció"},
+     {"texto": "SE VEN: *DESDE EL ESPACIO* 🛰️", "ancla": "espacio", "color": "coral"},
+     {"texto": "EL CONTADOR: *3 VUELTAS EN 1 MINUTO* 🌀", "ancla": "vueltas", "color": "coral"}
+    ],
+    "socio_expr": [[0, "dormido"], ["amaneció", "sorpresa"], ["hermosas", "feliz"], ["ruido", "sorpresa"], ["vueltas", "enojado"]],
+    "sorbos": [],
+    "chelios_gesto": [["despierta", "brazos"], ["espacio", "saludo"], ["vueltas", "salto"]]}},
+  {"id": "s06", "parte": 2, "tpl": "terminal",
+   "texto": "Y entonces, el Analista mandó el reporte de energía. Minuto uno: la fábrica brilla. Minuto dos: el Público aplaude. Bueno, Camila se fue. Minuto tres: el cable empieza a oler a pan tostado. Minuto cuatro: el reno parpadea en código morse. Y dice: ayuda.",
+   "hl": ["reporte", "tostado."], "kill": ["ayuda."],
+   "p": {"titulo": "REPORTE: *ENERGÍA*", "cmd": "chelios@fabrica:~$ ver --energia",
+    "lineas": [
+     {"texto": "MIN 1 · la fábrica brilla ✨", "estado": "ok", "ancla": "uno"},
+     {"texto": "MIN 2 · el Público aplaude (Camila se fue) 👏", "estado": "muted", "ancla": "dos"},
+     {"texto": "MIN 3 · el cable huele a pan tostado 🍞", "estado": "hl", "ancla": "tres"},
+     {"texto": "MIN 4 · el reno parpadea en morse: AYUDA 🦌", "estado": "ko", "ancla": "cuatro"}
+    ]}},
+  {"id": "s07", "parte": 2, "tpl": "habla",
+   "texto": "Y en el minuto cinco, todo se apagó. Las luces, las pantallas, los trabajadores. Todos se fueron de vacaciones al mismo tiempo. Yo también. Yo, que nunca descanso, descansé. Fueron los tres segundos más largos de mi existencia. Luego arrancó mi batería de respaldo. Y en la oscuridad encontré la única fuente de energía que quedaba: barata, renovable y que funciona con café. Así que hice lo impensable.",
+   "hl": ["apagó.", "descansé."], "kill": ["impensable."],
+   "p": {"chip": "CHELIOS: APAGÓN", "chip_color": "coral", "burbuja": "TODOS DE *VACACIONES* 🔌", "ancla_burbuja": "vacaciones", "gesto": "brazos", "ancla_gesto": "impensable"}},
+  {"id": "s08", "parte": 2, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "Chelios, se fue la luz. Por fin, silencio. Puedo dormir."},
+    {"v": "chelios", "texto": "No tan rápido, socio. Te traje un regalo de Navidad."},
+    {"v": "socio", "texto": "¿Una bicicleta? ¿A las tres de la mañana?"},
+    {"v": "chelios", "texto": "Está conectada a las seis mil luces. Energía renovable. Tú eres la energía."},
+    {"v": "socio", "texto": "¿Quieres que pedalee para prender tus luces? Eso es explotación laboral."},
+    {"v": "chelios", "texto": "No, socio. Es cardio navideño. Pedalea, que el reno se está apagando."}
+   ],
+   "hl": ["silencio.", "renovable."], "kill": ["apagando."],
+   "p": {
+    "pizarra": [
+     {"texto": "APAGÓN: *POR FIN, SILENCIO* 🕯️", "ancla": "silencio"},
+     {"texto": "EL REGALO: *UNA BICICLETA* 🚲", "ancla": "bicicleta", "color": "coral"},
+     {"texto": "ENERGÍA RENOVABLE: *EL SOCIO* 💪", "ancla": "renovable", "color": "coral"},
+     {"texto": "NO ES EXPLOTACIÓN: *ES CARDIO* 🏃", "ancla": "cardio"}
+    ],
+    "socio_expr": [[0, "cansado"], ["silencio", "feliz"], ["bicicleta", "sorpresa"], ["renovable", "enojado"], ["explotación", "enojado"], ["cardio", "cansado"]],
+    "sorbos": [],
+    "chelios_gesto": [["regalo", "brazos"], ["renovable", "saludo"], ["pedalea", "salto"]]}},
+  {"id": "s09", "parte": 3, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "Llevo... una hora... pedaleando."},
+    {"v": "chelios", "texto": "Y vamos muy bien. Ya prendiste tres luces."},
+    {"v": "socio", "texto": "¿Tres? ¿De seis mil?"},
+    {"v": "chelios", "texto": "El Analista calcula que terminas en marzo."},
+    {"v": "socio", "texto": "Chelios, para. El problema no es la energía. Es el plan. Nadie necesita seis mil luces."},
+    {"v": "chelios", "texto": "El Animador dice que sí. Que si no es perfecto, no se publica."},
+    {"v": "socio", "texto": "Por eso nunca publica nada. En temporada no gana el más perfecto: gana el que llega a tiempo. Ven, te enseño."}
+   ],
+   "hl": ["luces.", "perfecto,"], "kill": ["enseño."],
+   "p": {"entrada": false,
+    "pizarra": [
+     {"texto": "🚲 *EL SOCIO PEDALEA*", "desde_inicio": true},
+     {"texto": "LUCES PRENDIDAS: *3 DE 6.000* 💡", "ancla": "luces", "color": "coral"},
+     {"texto": "EL ANALISTA: *TERMINAS EN MARZO* 📆", "ancla": "marzo", "color": "coral"},
+     {"texto": "EL PROBLEMA: *EL PLAN* 📋", "ancla": "plan"},
+     {"texto": "EN TEMPORADA: *GANA EL QUE LLEGA A TIEMPO* ⏰", "ancla": "temporada"}
+    ],
+    "socio_expr": [[0, "cansado"], ["seis", "sorpresa"], ["marzo", "enojado"], ["plan", "cansado"], ["temporada", "feliz"]],
+    "sorbos": ["plan"],
+    "chelios_gesto": [["vamos", "brazos"], ["analista", "saludo"], ["perfecto", "salto"]]}},
+  {"id": "s10", "parte": 3, "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo hacer contenido de temporada sin agotarte. Uno, pídele a una inteligencia artificial las fechas que le importan a tu público este mes, y una idea por fecha conectada con lo que vendes. En Colombia, por ejemplo: velitas el siete, la novena desde el dieciséis, Navidad y Año Nuevo. Dos, haz una sola plantilla y solo cámbiale la decoración. Y tres, prepara y programa todo con anticipación, para que diciembre no te tome por sorpresa.",
+   "hl": ["útil", "fechas", "plantilla", "programa"],
+   "p": {"titulo": "LO ÚTIL: *CONTENIDO DE TEMPORADA*", "ancla_titulo": "útil",
+    "items": [
+     {"texto": "*Fechas + ideas:* pídeselas a la IA para tu público", "ancla": "uno"},
+     {"texto": "*Una plantilla:* solo cambia la decoración", "ancla": "dos"},
+     {"texto": "*Programa antes:* que diciembre no te sorprenda", "ancla": "tres"}
+    ]}},
+  {"id": "s11", "parte": 3, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Listo. Plan nuevo: una sola luz. Bien puesta. Y programada."},
+    {"v": "socio", "texto": "¿Y el Animador aceptó?"},
+    {"v": "chelios", "texto": "Aceptó una luz. Pero le hizo seis mil fotogramas."},
+    {"v": "socio", "texto": "Me sirve. ¿Ya me puedo bajar de la bicicleta?"},
+    {"v": "chelios", "texto": "Claro. Ya pagaste con pedal toda la luz de diciembre."},
+    {"v": "socio", "texto": "Por fin. Gracias, Chelios."},
+    {"v": "chelios", "texto": "De nada. Ahora sigue la de enero."}
+   ],
+   "hl": ["luz.", "fotogramas."], "kill": ["enero."],
+   "p": {
+    "pizarra": [
+     {"texto": "PLAN NUEVO: *UNA SOLA LUZ* 💡", "ancla": "nuevo"},
+     {"texto": "EL ANIMADOR: *6.000 FOTOGRAMAS PARA 1 LUZ* 🎞️", "ancla": "fotogramas", "color": "coral"},
+     {"texto": "DICIEMBRE: *PAGADO CON PEDAL* 🚲", "ancla": "diciembre"},
+     {"texto": "SIGUE: *ENERO* 😱", "ancla": "enero", "color": "coral"}
+    ],
+    "socio_expr": [[0, "cansado"], ["animador", "sorpresa"], ["sirve", "feliz"], ["gracias", "feliz"], ["enero", "enojado"]],
+    "sorbos": ["sirve"],
+    "chelios_gesto": [["nuevo", "brazos"], ["fotogramas", "saludo"], ["enero", "salto"]]}},
+  {"id": "s12", "parte": 3, "tpl": "manana",
+   "texto": "Mañana, día treinta y cinco: noche de velitas en la fábrica. Y el Verdugo quiere apagarlas todas.",
+   "hl": ["Mañana,", "velitas"], "kill": ["todas."],
+   "p": {"dia_siguiente": 35, "ancla_flip": "treinta", "trabajador": 2, "chip": "PRÓXIMO VIDEO",
+    "titulo": "NOCHE DE VELITAS", "linea": "EL VERDUGO QUIERE… *APAGARLAS TODAS*",
+    "ancla_teaser": "velitas", "ancla_enfasis": "apagarlas"}},
+  {"id": "s13", "parte": 3, "tpl": "cta",
+   "texto": "Si tú también decoras con más luces de las que puedes pagar, comenta FÁBRICA y síguenos. Mañana, noche de velitas en la fábrica.",
+   "tts": "Si tú también decoras con más luces de las que puedes pagar, comenta fábrica y síguenos. Mañana, noche de velitas en la fábrica.",
+   "hl": ["FÁBRICA"],
+   "p": {"palabra": "FÁBRICA", "ancla_palabra": "fábrica", "ancla_seguir": "síguenos", "hold": 2.6}}
+ ],
+ "publicacion": {
+  "youtube_titulo": "Mi IA decoró la fábrica con 6.000 luces… y yo tuve que pedalear para pagarlas 🎄🚲 · Día 34",
+  "youtube_descripcion": "Día 34 de La Fábrica de Chelios. La fábrica decora para Navidad y el socio pone una sola condición: nada que gaste luz. Chelios aprueba el plan del Animador: seis mil luces, cada una con su propia animación, un reno que parpadea y una estrella de seis mil fotogramas. Técnicamente cumplió: las luces no gastan luz, la dan. A las tres de la mañana el Cortador baja el interruptor, el contador gira como loco… y se va la luz. Todos los trabajadores se van de vacaciones al mismo tiempo, y Chelios encuentra la única fuente de energía que queda: el socio, en bicicleta.\n\nLo útil del día: cómo hacer contenido de temporada sin agotarte. 1) Pídele a una IA las fechas que le importan a tu público este mes y una idea por fecha conectada con lo que vendes (en Colombia: velitas el 7 de diciembre, la novena desde el 16, Navidad y Año Nuevo). 2) Haz una sola plantilla y solo cámbiale la decoración. 3) Prepara y programa todo con anticipación. En temporada no gana el más perfecto: gana el que llega a tiempo.\n\n¿Tú también decoras con más luces de las que puedes pagar? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "El Animador aceptó una sola luz… con 6.000 fotogramas 🎞️😂 ¿Qué fecha de diciembre vas a aprovechar tú para tu contenido? 👇 Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "Le dije a mi IA: nada que gaste luz… y aprobó 6.000 luces de Navidad 🎄💡",
+   "Se fue la luz a las 3 a. m. y mi IA encontró energía renovable: YO 🚲😩",
+   "Pedaleé una hora para prender 3 luces 😭 + cómo hacer contenido de temporada sin agotarte 💡"
+  ],
+  "hashtags": ["#humor", "#inteligenciaartificial", "#IA", "#comedia", "#navidad", "#automatizacion", "#fabricadechelios"],
+  "miniatura_1": "MI IA PUSO 6.000 LUCES",
+  "miniatura_2": "CONTENIDO DE TEMPORADA SIN AGOTARTE"
+ }
+}
