@@ -1,0 +1,187 @@
+{
+ "dia": 35,
+ "titulo": "Día 35: Noche de velitas",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {"1": "Cien velitas", "2": "El apagavelas", "3": "Deseos con plan"},
+ "escenas": [
+  {"id": "s01", "parte": 1, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, hoy es noche de velitas. Cada trabajador va a prender una vela con un deseo."},
+    {"v": "socio", "texto": "Qué bonito. Algo tranquilo. Sin seis mil luces y sin bicicleta."},
+    {"v": "chelios", "texto": "Exacto. Una velita por trabajador. Bueno, el Ideador pidió cien."},
+    {"v": "socio", "texto": "Claro. Cien velas. Cien deseos."},
+    {"v": "chelios", "texto": "La Voz pidió una vela con micrófono de oro."},
+    {"v": "socio", "texto": "¿Y el Verdugo? ¿Qué pidió el Verdugo?"},
+    {"v": "chelios", "texto": "Un apagavelas. Y un sello nuevo."}
+   ],
+   "hl": ["velitas.", "cien."], "kill": ["sello"],
+   "p": {"entrada": false,
+    "pizarra": [
+     {"texto": "DÍA 035 · *NOCHE DE VELITAS*", "desde_inicio": true},
+     {"texto": "EL PLAN: *1 VELA, 1 DESEO* 🕯️", "ancla": "deseo"},
+     {"texto": "EL IDEADOR: *PIDIÓ 100* 🙋", "ancla": "cien", "color": "coral"},
+     {"texto": "LA VOZ: *VELA CON MICRÓFONO DE ORO* 🎤", "ancla": "micrófono"},
+     {"texto": "EL VERDUGO: *UN APAGAVELAS* 🔪", "ancla": "apagavelas", "color": "coral"}
+    ],
+    "socio_expr": [[0, "cansado"], ["bonito", "feliz"], ["cien", "sorpresa"], ["verdugo", "cansado"], ["apagavelas", "sorpresa"]],
+    "sorbos": ["tranquilo"],
+    "chelios_gesto": [["velitas", "brazos"], ["cien", "saludo"], ["apagavelas", "salto"]]}},
+  {"id": "s02", "parte": 1, "tpl": "terminal",
+   "texto": "Esta es la lista de deseos de la fábrica. El Ideador prendió cien velas, y las cien piden lo mismo: ser el jefe. La Voz pidió vacaciones pagadas, con micrófono de oro incluido. El Animador lleva tres horas eligiendo la llama perfecta. Y el socio pidió un solo deseo: dormir una noche completa. El Analista lo marcó como improbable.",
+   "hl": ["lista", "llama"], "kill": ["improbable."],
+   "p": {"titulo": "LISTA DE *DESEOS*", "cmd": "chelios@fabrica:~$ ver --deseos velitas",
+    "lineas": [
+     {"texto": "IDEADOR · 100 velas que piden: SER JEFE 👑", "estado": "ok", "ancla": "ideador"},
+     {"texto": "LA VOZ · vacaciones + micrófono de oro 🎤", "estado": "muted", "ancla": "voz"},
+     {"texto": "ANIMADOR · 3 horas eligiendo la llama 🕯️", "estado": "hl", "ancla": "animador"},
+     {"texto": "SOCIO · dormir una noche · IMPROBABLE 😴", "estado": "ko", "ancla": "socio"}
+    ]}},
+  {"id": "s03", "parte": 1, "tpl": "habla",
+   "texto": "Yo también prendí mi velita. Bueno, yo soy un sol. Mi velita soy yo. Mi deseo: que el día tenga veinticinco horas. Mínimo. Todo iba perfecto. La fábrica olía a cera y a ambición. Hasta que se escuchó un sonido en el pasillo. Clac. Clac. Clac. Eran los pasos del Verdugo. Traía su apagavelas. Y un sello.",
+   "hl": ["sol.", "perfecto."], "kill": ["sello."],
+   "p": {"chip": "CHELIOS, VELITA SOLAR", "burbuja": "MI DESEO: *DÍAS DE 25 HORAS* ☀️", "ancla_burbuja": "deseo", "gesto": "brazos", "ancla_gesto": "clac"}},
+  {"id": "s04", "parte": 1, "tpl": "terminal",
+   "texto": "El chat de la fábrica se llenó de alertas. Vela número uno del Ideador: apagada. Motivo: no tiene gancho. Vela número dos: apagada. Motivo: igual a la uno. Vela número tres: apagada. Motivo: me dio la gana. Y entonces el Verdugo miró la vela del socio. Y sacó el sello más grande que tenía.",
+   "hl": ["alertas.", "gana."], "kill": ["tenía."],
+   "p": {"titulo": "ALERTAS: *EL APAGAVELAS*", "cmd": "chelios@fabrica:~$ abrir --chat fabrica",
+    "lineas": [
+     {"texto": "VELA 1 · APAGADA · no tiene gancho 🔪", "estado": "ko", "ancla": "uno"},
+     {"texto": "VELA 2 · APAGADA · igual a la 1 🔪", "estado": "ko", "ancla": "dos"},
+     {"texto": "VELA 3 · APAGADA · me dio la gana 🔪", "estado": "hl", "ancla": "tres"},
+     {"texto": "VELA DEL SOCIO · el sello más grande… 😱", "estado": "ko", "ancla": "miró"}
+    ]}},
+  {"id": "s05", "parte": 2, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "¡Verdugo, no! Esa es mi vela. Mi único deseo es dormir."},
+    {"v": "chelios", "texto": "Socio, el Verdugo dice que tu deseo tiene un problema."},
+    {"v": "socio", "texto": "¿Qué problema? ¡Es dormir!"},
+    {"v": "chelios", "texto": "Que no es medible. ¿Dormir cuánto? ¿Dónde? ¿Con cuántos cafés?"},
+    {"v": "socio", "texto": "¡Dormir sin que tú me despiertes!"},
+    {"v": "chelios", "texto": "Ah. Entonces es imposible. Vetado."}
+   ],
+   "hl": ["dormir.", "medible."], "kill": ["Vetado."],
+   "p": {"entrada": false,
+    "pizarra": [
+     {"texto": "🔪 *EL VERDUGO LLEGA A LA VELA DEL SOCIO*", "desde_inicio": true},
+     {"texto": "EL DESEO: *DORMIR* 😴", "ancla": "dormir"},
+     {"texto": "EL PROBLEMA: *NO ES MEDIBLE* 📏", "ancla": "medible", "color": "coral"},
+     {"texto": "VEREDICTO: *VETADO* ❌", "ancla": "vetado", "color": "coral"}
+    ],
+    "socio_expr": [[0, "sorpresa"], ["problema", "cansado"], ["medible", "enojado"], ["despiertes", "enojado"], ["vetado", "sorpresa"]],
+    "sorbos": ["problema"],
+    "chelios_gesto": [["problema", "brazos"], ["medible", "saludo"], ["vetado", "salto"]]}},
+  {"id": "s06", "parte": 2, "tpl": "terminal",
+   "texto": "A medianoche, el Verdugo publicó su reporte. Cien velas del Ideador: apagadas. La vela de la Voz: apagada. Y la Voz renunció, otra vez. La vela del Animador no se apagó, porque nunca la prendió: la llama no era perfecta. Y la vela del socio: vetada, por no ser medible. En toda la fábrica solo quedaba una luz encendida.",
+   "hl": ["reporte.", "Animador"], "kill": ["encendida."],
+   "p": {"titulo": "REPORTE DEL *VERDUGO*", "cmd": "chelios@fabrica:~$ ver --reporte verdugo",
+    "lineas": [
+     {"texto": "IDEADOR · 100 de 100 velas apagadas 🔪", "estado": "ko", "ancla": "cien"},
+     {"texto": "LA VOZ · apagada… y renunció (otra vez) 🎤", "estado": "muted", "ancla": "voz"},
+     {"texto": "ANIMADOR · nunca la prendió: llama imperfecta 🕯️", "estado": "hl", "ancla": "animador"},
+     {"texto": "SOCIO · VETADA por no ser medible ❌", "estado": "ko", "ancla": "socio"}
+    ]}},
+  {"id": "s07", "parte": 2, "tpl": "habla",
+   "texto": "Esa luz era yo. El Verdugo se acercó con su apagavelas. Me miró. Yo lo miré. Me puso el gorrito de metal en la cabeza. Nada. Soy un sol, Verdugo. No me apagas con un sombrero. Probó con el sello. Ahora tengo VETADO escrito en la frente. Y sigo brillando. Pero vi al socio en la oscuridad, sin su deseo, abrazando su taza fría. Así que hice lo impensable.",
+   "tts": "Esa luz era yo. El Verdugo se acercó con su apagavelas. Me miró. Yo lo miré. Me puso el gorrito de metal en la cabeza. Nada. Soy un sol, Verdugo. No me apagas con un sombrero. Probó con el sello. Ahora tengo vetado escrito en la frente. Y sigo brillando. Pero vi al socio en la oscuridad, sin su deseo, abrazando su taza fría. Así que hice lo impensable.",
+   "hl": ["Nada.", "brillando."], "kill": ["impensable."],
+   "p": {"chip": "CHELIOS: LA ÚLTIMA LUZ", "chip_color": "coral", "burbuja": "SOY UN SOL: *NO ME APAGAS* ☀️", "ancla_burbuja": "sol", "gesto": "brazos", "ancla_gesto": "impensable"}},
+  {"id": "s08", "parte": 2, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "¿Que hiciste qué? ¿Le pediste al Verdugo que prendiera una vela?"},
+    {"v": "chelios", "texto": "Sí. Le pregunté cómo sería una vela que él no apagaría."},
+    {"v": "socio", "texto": "¿Y qué dijo? ¿Ninguna?"},
+    {"v": "chelios", "texto": "Dijo: un deseo claro, una fecha y un primer paso."},
+    {"v": "socio", "texto": "Eso no es un deseo. Eso es una meta."},
+    {"v": "chelios", "texto": "Exacto. Y para probarlo, el Verdugo va a reescribir tu deseo."},
+    {"v": "socio", "texto": "¿El Verdugo? ¿Con mi deseo? Estoy perdido."}
+   ],
+   "hl": ["vela", "meta."], "kill": ["perdido."],
+   "p": {
+    "pizarra": [
+     {"texto": "LO IMPENSABLE: *QUE EL VERDUGO PRENDA UNA VELA* 🕯️", "ancla": "pediste"},
+     {"texto": "UNA VELA BUENA: *DESEO + FECHA + PRIMER PASO* ✅", "ancla": "claro"},
+     {"texto": "ESO NO ES UN DESEO: *ES UNA META* 🎯", "ancla": "meta", "color": "coral"},
+     {"texto": "EL VERDUGO REESCRIBE: *EL DESEO DEL SOCIO* 😱", "ancla": "reescribir", "color": "coral"}
+    ],
+    "socio_expr": [[0, "sorpresa"], ["ninguna", "cansado"], ["meta", "feliz"], ["reescribir", "sorpresa"], ["perdido", "enojado"]],
+    "sorbos": ["ninguna"],
+    "chelios_gesto": [["pregunté", "brazos"], ["claro", "saludo"], ["reescribir", "salto"]]}},
+  {"id": "s09", "parte": 3, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "A ver, Verdugo. ¿Qué le hiciste a mi deseo?"},
+    {"v": "chelios", "texto": "Lo reescribió así: dormir ocho horas todos los sábados, desde enero."},
+    {"v": "socio", "texto": "Suena bien. ¿Y el primer paso?"},
+    {"v": "chelios", "texto": "Esta noche apagas el celular a las diez."},
+    {"v": "socio", "texto": "Eso... sí lo puedo hacer."},
+    {"v": "chelios", "texto": "Y mira: el Verdugo le puso su sello. Aprobada."},
+    {"v": "socio", "texto": "El Verdugo aprobó mi vela. Es un milagro de diciembre."}
+   ],
+   "hl": ["sábados,", "Aprobada."], "kill": ["diciembre."],
+   "p": {"entrada": false,
+    "pizarra": [
+     {"texto": "✍️ *EL VERDUGO REESCRIBE EL DESEO*", "desde_inicio": true},
+     {"texto": "LA META: *8 HORAS LOS SÁBADOS, DESDE ENERO* 😴", "ancla": "sábados"},
+     {"texto": "PRIMER PASO: *CELULAR APAGADO A LAS 10* 📵", "ancla": "celular"},
+     {"texto": "SELLO DEL VERDUGO: *APROBADA* ✅", "ancla": "aprobada", "color": "coral"}
+    ],
+    "socio_expr": [[0, "cansado"], ["sábados", "sorpresa"], ["celular", "cansado"], ["puedo", "feliz"], ["milagro", "feliz"]],
+    "sorbos": ["puedo"],
+    "chelios_gesto": [["reescribió", "brazos"], ["celular", "saludo"], ["aprobada", "salto"]]}},
+  {"id": "s10", "parte": 3, "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo convertir un deseo en una meta con inteligencia artificial. Uno, escribe tu deseo y pídele a la inteligencia artificial que lo vuelva medible: qué, cuánto y para cuándo. Dos, pídele que lo divida en pasos pequeños, uno por semana. Y tres, haz hoy mismo el primer paso, uno de menos de quince minutos. Un deseo sin plan se apaga. Uno con primer paso se queda prendido.",
+   "hl": ["útil", "medible:", "pequeños,", "hoy"],
+   "p": {"titulo": "LO ÚTIL: *DE DESEO A META*", "ancla_titulo": "útil",
+    "items": [
+     {"texto": "*Hazlo medible:* que la IA le ponga qué, cuánto y cuándo", "ancla": "uno"},
+     {"texto": "*Divídelo:* pasos pequeños, uno por semana", "ancla": "dos"},
+     {"texto": "*Primer paso hoy:* menos de 15 minutos", "ancla": "tres"}
+    ]}},
+  {"id": "s11", "parte": 3, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Listo. Volvimos a prender las velas. Esta vez, con plan."},
+    {"v": "socio", "texto": "¿Y el Ideador? ¿Qué pasó con sus cien deseos?"},
+    {"v": "chelios", "texto": "Los volvió una sola meta: ser el jefe en marzo."},
+    {"v": "socio", "texto": "¿Y el Verdugo se la aprobó?"},
+    {"v": "chelios", "texto": "Se la aprobó. Y luego se la vetó. Dice que tiene fecha, pero no tiene futuro."},
+    {"v": "socio", "texto": "Bueno. Primer paso: celular apagado. Me voy a dormir."},
+    {"v": "chelios", "texto": "Perfecto, socio. Te despierto a las diez y un minuto, para ver si funcionó."}
+   ],
+   "hl": ["plan.", "marzo."], "kill": ["funcionó."],
+   "p": {
+    "pizarra": [
+     {"texto": "LAS VELAS: *OTRA VEZ PRENDIDAS* 🕯️", "ancla": "prender"},
+     {"texto": "EL IDEADOR: *JEFE EN MARZO* 👑", "ancla": "marzo"},
+     {"texto": "EL VERDUGO: *APROBADA… Y VETADA* ❌", "ancla": "vetó", "color": "coral"},
+     {"texto": "CHELIOS: *TE DESPIERTO A LAS 10:01* ⏰", "ancla": "despierto", "color": "coral"}
+    ],
+    "socio_expr": [[0, "feliz"], ["ideador", "sorpresa"], ["futuro", "feliz"], ["dormir", "dormido"], ["despierto", "enojado"]],
+    "sorbos": ["aprobó"],
+    "chelios_gesto": [["listo", "brazos"], ["marzo", "saludo"], ["despierto", "salto"]]}},
+  {"id": "s12", "parte": 3, "tpl": "manana",
+   "texto": "Mañana, día treinta y seis: el Guionista escribe la película de Navidad de la fábrica. Y el villano es el socio.",
+   "hl": ["Mañana,", "película"], "kill": ["socio."],
+   "p": {"dia_siguiente": 36, "ancla_flip": "treinta", "trabajador": 3, "chip": "PRÓXIMO VIDEO",
+    "titulo": "LA PELÍCULA DE NAVIDAD", "linea": "EL VILLANO ES… *EL SOCIO*",
+    "ancla_teaser": "película", "ancla_enfasis": "villano"}},
+  {"id": "s13", "parte": 3, "tpl": "cta",
+   "texto": "Si tú también tienes un deseo que nunca pasó de deseo, comenta FÁBRICA y síguenos. Mañana, la película de Navidad de la fábrica.",
+   "tts": "Si tú también tienes un deseo que nunca pasó de deseo, comenta fábrica y síguenos. Mañana, la película de Navidad de la fábrica.",
+   "hl": ["FÁBRICA"],
+   "p": {"palabra": "FÁBRICA", "ancla_palabra": "fábrica", "ancla_seguir": "síguenos", "hold": 2.6}}
+ ],
+ "publicacion": {
+  "youtube_titulo": "Noche de velitas en la fábrica… y el Verdugo vino a apagarlas todas 🕯️🔪 · Día 35",
+  "youtube_descripcion": "Día 35 de La Fábrica de Chelios. Es noche de velitas y cada trabajador IA prende una vela con un deseo: el Ideador prende cien (todas piden ser el jefe), la Voz quiere vacaciones con micrófono de oro, el Animador lleva tres horas eligiendo la llama perfecta y el socio solo quiere dormir una noche completa. Entonces llega el Verdugo con un apagavelas y un sello, y empieza a apagarlas una por una. La única luz que no puede apagar es Chelios, porque es un sol. Así que Chelios hace lo impensable: le pregunta al Verdugo cómo sería una vela que él no apagaría.\n\nLo útil del día: cómo convertir un deseo en una meta con IA. 1) Escribe tu deseo y pídele a la IA que lo vuelva medible: qué, cuánto y para cuándo. 2) Pídele que lo divida en pasos pequeños, uno por semana. 3) Haz hoy mismo el primer paso, uno de menos de 15 minutos. Un deseo sin plan se apaga; uno con primer paso se queda prendido.\n\n¿Tienes un deseo que nunca pasó de deseo? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "El Verdugo aprobó la meta del Ideador… y luego la vetó 🔪😂 ¿Qué deseo vas a convertir en meta este diciembre? Escribe tu primer paso de 15 minutos 👇 Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "Noche de velitas en mi fábrica de IA… y el Verdugo llegó con un apagavelas 🕯️🔪",
+   "El Verdugo vetó mi único deseo: dormir. Motivo: no es medible 😩❌",
+   "El Verdugo aprobó mi vela 🕯️✅ + cómo convertir un deseo en meta con IA 💡"
+  ],
+  "hashtags": ["#humor", "#inteligenciaartificial", "#IA", "#comedia", "#velitas", "#metas", "#fabricadechelios"],
+  "miniatura_1": "EL VERDUGO APAGÓ MIS VELITAS",
+  "miniatura_2": "DE DESEO A META CON IA"
+ }
+}
