@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-021",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 21",
+  "titulo": "GTA 6: <i>supercarros</i>",
+  "subtitulo": "(sin rastreador)",
+  "portada": "el robot avisa",
+  "intro": {
+    "texto": "Cinco datos de GTA seis de hoy. Ojo con el cuatro: supercarros sin rastreador.",
+    "tts": "Cinco datos de Yitiéi seis de hoy. Ojo con el cuatro: supercarros sin rastreador."
+  },
+  "items": [
+    {
+      "etiqueta": "nuevo álbum",
+      "estilo": "synth",
+      "texto": "Uno: Rockstar anunció Vice City Dreamin', un álbum con la música de la radio CircoLoco del juego. Sale en marzo de dos mil veintisiete.",
+      "tts": "Uno: Rokstar anunció Vais Siti Drímin, un álbum con la música de la radio Sírcoloco del juego. Sale en marzo de dos mil veintisiete.",
+      "card": {
+        "grande": "MAR 2027",
+        "linea": "VICE CITY DREAMIN'",
+        "nota": "Rockstar Newswire · Music Existence · 4 dic"
+      }
+    },
+    {
+      "etiqueta": "GitHub",
+      "estilo": "neon",
+      "texto": "Dos: Take-Two ya ha hecho borrar unos trece mil ochocientos repositorios de GitHub con ports no oficiales de GTA seis para PC.",
+      "tts": "Dos: Teiktú ya ha hecho borrar unos trece mil ochocientos repositorios de Guitjab con ports no oficiales de Yitiéi seis para pecé.",
+      "card": {
+        "filas": [
+          {
+            "texto": "13.800",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "REPOS",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "BORRADOS",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "VideoCardz · 4–6 dic"
+      }
+    },
+    {
+      "etiqueta": "misterio",
+      "estilo": "synth",
+      "texto": "Tres: en las torres de vigilancia del monte Kalaga hay bitácoras que hablan de radios raras y de un hombre que flota sobre los árboles: el Gliding Man. Nadie lo ha resuelto todavía.",
+      "tts": "Tres: en las torres de vigilancia del monte Kalaga hay bitácoras que hablan de radios raras y de un hombre que flota sobre los árboles: el Gláidin Man. Nadie lo ha resuelto todavía.",
+      "card": {
+        "grande": "4 TORRES",
+        "linea": "EL GLIDING MAN",
+        "nota": "NoobFeed · Gfinity · Sportskeeda · 1–5 dic"
+      }
+    },
+    {
+      "etiqueta": "truco",
+      "estilo": "neon",
+      "texto": "Cuatro: un truco de jugadores para la lista de Randy. Clona la llave del supercarro, deja a tu pareja en él y pídele que te siga: si ella maneja, el rastreador avanzado no salta. Puede ser un error, y Rockstar lo podría arreglar.",
+      "tts": "Cuatro: un truco de jugadores para la lista de Randi. Clona la llave del supercarro, deja a tu pareja en él y pídele que te siga: si ella maneja, el rastreador avanzado no salta. Puede ser un error, y Rokstar lo podría arreglar.",
+      "card": {
+        "filas": [
+          {
+            "texto": "CLONA LLAVE",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "\"SÍGUEME\"",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "SIN RASTREO",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Insider Gaming · 7 dic"
+      }
+    },
+    {
+      "etiqueta": "regalos",
+      "estilo": "synth",
+      "texto": "Y cinco: la tienda de Rockstar sumó treinta y un productos de GTA seis; la chaqueta más cara cuesta ochocientos dólares. Para que llegue antes del veinticuatro, pide antes del catorce en Estados Unidos y Europa.",
+      "tts": "Y cinco: la tienda de Rokstar sumó treinta y un productos de Yitiéi seis; la chaqueta más cara cuesta ochocientos dólares. Para que llegue antes del veinticuatro, pide antes del catorce en Estados Unidos y Europa.",
+      "card": {
+        "grande": "14 DIC",
+        "linea": "PEDIDOS PARA NAVIDAD",
+        "nota": "Rockstar Store · WikiGTAVI · 7 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Ya probaste el truco? Comenta GTA y sígueme.",
+    "tts": "¿Ya probaste el truco? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "Álbum 'Vice City Dreamin'' de CircoLoco Records con la música de CircoLoco Records Radio de GTA VI, sale en marzo de 2027; primer sencillo 'Addicted' de Larry Latenight ya disponible: Rockstar Newswire (dic 2026); Music Existence (4 dic 2026); thegta6map.com (7 dic 2026)",
+    "Take-Two ha hecho retirar unos 13.800 repositorios de GitHub con ports no oficiales de GTA VI para PC, incluido XCL (capa de compatibilidad de Xbox para Windows): Instant Gaming News (4 dic 2026) citando a VideoCardz; PCGH e Inven Global vía thegta6map.com (6 dic 2026)",
+    "Misterio del 'Gliding Man': bitácoras de las torres de vigilancia del parque nacional del monte Kalaga hablan de radios extrañas, apagón de celulares y una figura que flota sobre los árboles; sin resolver: NoobFeed (1 dic 2026), Gfinity Esports (1–2 dic 2026), Sportskeeda vía thegta6map.com (5 dic 2026)",
+    "Truco de jugadores: clonar la llave de un supercarro de la lista de Randy, ordenar a la pareja esperar en él y luego seguirte; si conduce la pareja, el rastreador avanzado no se activa. No es una función de Rockstar; el autor sospecha que es un error: Insider Gaming; TheGamer y GameSpot vía thegta6map.com (7 dic 2026)",
+    "Rockstar Store sumó el 3 dic unos 31 artículos de la colección GTA VI; Golden Bear Varsity Jacket a 799,99 US$; pedidos para entrega antes del 24 dic: 14 dic (EE. UU. y UE), 17 dic (Reino Unido y Canadá): WikiGTAVI (7 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "GTA 6: supercarros SIN rastreador con este truco + el nuevo álbum (ojo con el 4) 🎮🚗 #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (7 dic 2026). Sin spoilers. 1) Rockstar y CircoLoco Records anunciaron Vice City Dreamin', un álbum con la música de la radio CircoLoco del juego: sale en marzo de 2027 y el sencillo Addicted, de Larry Latenight, ya está disponible. 2) Take-Two ya ha hecho retirar unos 13.800 repositorios de GitHub con ports no oficiales de GTA 6 para PC, incluido el emulador XCL. 3) En las torres de vigilancia del monte Kalaga hay bitácoras sobre el misterioso Gliding Man; nadie lo ha resuelto. 4) Truco de jugadores: clona la llave del supercarro de la lista de Randy, deja a tu pareja en él y pídele que te siga; si conduce ella, el rastreador avanzado no salta. Puede ser un error y Rockstar podría corregirlo. 5) La Rockstar Store sumó 31 productos de GTA 6 (la chaqueta más cara, 799,99 US$); para recibir antes del 24, pide antes del 14 de diciembre en EE. UU. y Europa (17 en Reino Unido y Canadá).\n\nFuentes: Rockstar Newswire y Music Existence (4 dic), VideoCardz e Instant Gaming (4 dic), NoobFeed y Gfinity (1–2 dic), Insider Gaming y TheGamer (7 dic), WikiGTAVI (7 dic).\n\n¿Ya probaste el truco? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "🚗 El truco del supercarro puede ser un error: úsalo antes de que lo arreglen. 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮☀️",
+    "tiktok": "Supercarros para Randy SIN rastreador con un truco de jugadores 🚗, nuevo álbum de GTA 6 en marzo 🎧 y 13.800 repos de PC borrados. Sin spoilers. ¿Cuál no sabías?",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#PS5",
+      "#gaming",
+      "#noticiasgamer",
+      "#fabricadechelios"
+    ]
+  }
+}
