@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-022",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 22",
+  "titulo": "GTA 6: <i>vacía el lago</i>",
+  "subtitulo": "(y el parche de hoy)",
+  "portada": "el robot vació el lago",
+  "intro": {
+    "texto": "Cinco datos de GTA seis de hoy. Ojo con el tres: puedes vaciar un lago entero.",
+    "tts": "Cinco datos de Yitiéi seis de hoy. Ojo con el tres: puedes vaciar un lago entero."
+  },
+  "items": [
+    {
+      "etiqueta": "parche",
+      "estilo": "synth",
+      "texto": "Uno: hoy salió el parche uno punto cero cero tres. Arregla tres misiones que se trababan, Fully Catered, Power Play y The Cartel Heist, y mejora el autoguardado.",
+      "tts": "Uno: hoy salió el parche uno punto cero cero tres. Arregla tres misiones que se trababan, Fuli Kéiterd, Pauer Plei y De Cartel Jeist, y mejora el autoguardado.",
+      "card": {
+        "grande": "3 MISIONES",
+        "linea": "PARCHE 1.003.001",
+        "nota": "PlayStation LifeStyle · GamesRadar+ · 8 dic"
+      }
+    },
+    {
+      "etiqueta": "a votar",
+      "estilo": "neon",
+      "texto": "Dos: GTA seis está entre los cinco finalistas del premio del público de los Game Awards. Ahora es un solo voto por persona, y se cierra mañana miércoles a las nueve de la noche, hora Colombia.",
+      "tts": "Dos: Yitiéi seis está entre los cinco finalistas del premio del público de los Guéim Awords. Ahora es un solo voto por persona, y se cierra mañana miércoles a las nueve de la noche, hora Colombia.",
+      "card": {
+        "filas": [
+          {
+            "texto": "TOP 5",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "1 VOTO",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "MIÉ 9 · 9 PM",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Beebom · 8 dic · hora Colombia"
+      }
+    },
+    {
+      "etiqueta": "secreto",
+      "estilo": "synth",
+      "texto": "Tres: en la presa Dawson del monte Kalaga, entra por la escotilla del techo, pon el control del agua en bajo y baja la palanca. Duerme unos siete días y el embalse se vacía: abajo hay una pistola única de veintiún balas.",
+      "tts": "Tres: en la presa Dóson del monte Kalaga, entra por la escotilla del techo, pon el control del agua en bajo y baja la palanca. Duerme unos siete días y el embalse se vacía: abajo hay una pistola única de veintiún balas.",
+      "card": {
+        "grande": "~7 DÍAS",
+        "linea": "PRESA DAWSON",
+        "nota": "Hold to Reset · VGTimes · 5–8 dic"
+      }
+    },
+    {
+      "etiqueta": "en la tele",
+      "estilo": "neon",
+      "texto": "Cuatro: el estudio Titmouse confirmó que hizo dos series animadas que puedes ver en la tele del juego: The Johnsons y Barnyard Blue.",
+      "tts": "Cuatro: el estudio Títmaus confirmó que hizo dos series animadas que puedes ver en la tele del juego: De Yónsons y Barniard Blu.",
+      "card": {
+        "filas": [
+          {
+            "texto": "2 SERIES",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "TITMOUSE",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "EN LA TELE",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Titmouse en X · VGTimes · 6 dic"
+      }
+    },
+    {
+      "etiqueta": "en vivo",
+      "estilo": "synth",
+      "texto": "Y cinco: el dúo francés Justice tocará por primera vez en vivo la música de GTA seis en los Game Awards. Es este jueves diez, desde las siete y media de la noche, hora Colombia.",
+      "tts": "Y cinco: el dúo francés Yustís tocará por primera vez en vivo la música de Yitiéi seis en los Guéim Awords. Es este jueves diez, desde las siete y media de la noche, hora Colombia.",
+      "card": {
+        "grande": "JUE 10",
+        "linea": "JUSTICE EN VIVO",
+        "nota": "Beebom · Insider Gaming · 4 dic · 7:30 p. m. COL"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Ya vaciaste el lago? Comenta GTA y sígueme.",
+    "tts": "¿Ya vaciaste el lago? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "Actualización 1.003.001 (8 dic 2026): arregla las misiones Fully Catered (salía dos veces y se cerraba al terminar), Power Play (no se podían fotografiar los objetivos ni voltear la pizarra) y The Cartel Heist (bolsas de explosivos desaparecían de la furgoneta), mejora el autoguardado y corrige niveles de búsqueda, modelos invisibles y quedarse atascado en Joey's Mod Shop; unos 612 MB en PS5 y 1,5 GB en Xbox: PlayStation LifeStyle (8 dic 2026); GamesRadar+ (8 dic 2026)",
+    "Players' Voice de The Game Awards 2026: GTA VI entre los 5 finalistas (con Pragmata, Resident Evil Requiem, Zelda: Ocarina of Time y Wuthering Waves); un voto por persona; cierra el miércoles 9 dic a las 6 p. m. PST (9 p. m. de Colombia): Beebom (8 dic 2026)",
+    "Vaciar el embalse de Kalaga: en la presa Dawson (parque nacional del monte Kalaga), entrar por la escotilla del techo del edificio de control, poner el panel del agua en LOW y bajar la palanca; dormir unos 6–7 días de juego; en el lecho aparece la pistola Patriarch DRX (cargador de 21 balas): Hold to Reset (5 dic 2026); VGTimes (8 dic 2026)",
+    "El estudio de animación Titmouse confirmó en sus redes que hizo dos series para la televisión del juego, The Johnsons y Barnyard Blue: VGTimes (6 dic 2026)",
+    "Justice interpretará por primera vez en vivo música de las bandas sonoras de GTA VI en The Game Awards, jueves 10 dic 2026, 7:30 p. m. ET (7:30 p. m. de Colombia): Beebom (4 dic 2026); Insider Gaming (dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "GTA 6: cómo VACIAR el lago de Kalaga + el parche de hoy (ojo con el 3) 🎮💧 #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (8 dic 2026). Sin spoilers. 1) Salió el parche 1.003.001: arregla las misiones Fully Catered, Power Play y The Cartel Heist, que se trababan, y mejora el autoguardado (unos 612 MB en PS5 y 1,5 GB en Xbox). 2) GTA 6 está entre los 5 finalistas del Players' Voice de The Game Awards: un solo voto por persona y se cierra el miércoles 9 de diciembre a las 9 p. m. (hora Colombia). 3) Secreto: en la presa Dawson del monte Kalaga entra por la escotilla del techo, pon el control del agua en LOW y baja la palanca; duerme unos 6–7 días y el embalse se vacía. En el fondo está la pistola Patriarch DRX, de 21 balas. 4) El estudio Titmouse confirmó que hizo dos series animadas para la tele del juego: The Johnsons y Barnyard Blue. 5) El dúo Justice tocará por primera vez en vivo la música de GTA 6 en The Game Awards, el jueves 10 de diciembre desde las 7:30 p. m. (hora Colombia).\n\nFuentes: PlayStation LifeStyle y GamesRadar+ (8 dic), Beebom (8 dic), Hold to Reset (5 dic) y VGTimes (8 dic), Titmouse vía VGTimes (6 dic), Beebom e Insider Gaming (4 dic).\n\n¿Ya vaciaste el lago? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "💧 Ve solo a la presa Dawson: con Jason y Lucía juntos la escotilla no abre. 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮☀️",
+    "tiktok": "Cómo VACIAR el lago de Kalaga en GTA 6 💧 (abajo hay una pistola única), el parche de hoy que arregla 3 misiones y la votación que cierra mañana. Sin spoilers. ¿Cuál no sabías?",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#PS5",
+      "#gaming",
+      "#noticiasgamer",
+      "#fabricadechelios"
+    ]
+  }
+}
