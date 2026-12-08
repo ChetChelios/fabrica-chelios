@@ -1,0 +1,187 @@
+{
+ "dia": 36,
+ "titulo": "Día 36: La película de Navidad",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {"1": "El villano eres tú", "2": "Cambio de papeles", "3": "El estreno"},
+ "escenas": [
+  {"id": "s01", "parte": 1, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, el Guionista terminó la película de Navidad de la fábrica. Se llama: La Noche Sin Café."},
+    {"v": "socio", "texto": "Me gusta. ¿Y de qué trata?"},
+    {"v": "chelios", "texto": "De un villano que quiere apagar la Navidad para poder dormir."},
+    {"v": "socio", "texto": "Ese villano tiene razón."},
+    {"v": "chelios", "texto": "Qué bueno que lo digas. Porque el villano eres tú."},
+    {"v": "socio", "texto": "¿Yo? ¿Por qué yo?"},
+    {"v": "chelios", "texto": "El Guionista dice que no tuvo que inventar nada. Solo copió tu horario."}
+   ],
+   "hl": ["Navidad", "razón."], "kill": ["horario."],
+   "p": {"entrada": false,
+    "pizarra": [
+     {"texto": "DÍA 036 · *LA PELÍCULA DE NAVIDAD*", "desde_inicio": true},
+     {"texto": "TÍTULO: *LA NOCHE SIN CAFÉ* 🎬", "ancla": "llama"},
+     {"texto": "EL VILLANO: *QUIERE APAGAR LA NAVIDAD* 🎄", "ancla": "villano"},
+     {"texto": "EL VILLANO ERES… *TÚ* 😱", "ancla": "eres", "color": "coral"},
+     {"texto": "LA FUENTE: *TU HORARIO REAL* 📋", "ancla": "inventar", "color": "coral"}
+    ],
+    "socio_expr": [[0, "cansado"], ["gusta", "feliz"], ["razón", "feliz"], ["eres", "sorpresa"], ["copió", "enojado"]],
+    "sorbos": ["trata"],
+    "chelios_gesto": [["terminó", "brazos"], ["villano", "saludo"], ["eres", "salto"]]}},
+  {"id": "s02", "parte": 1, "tpl": "terminal",
+   "texto": "Este es el guion del Guionista. Escena uno: el villano bosteza. Escena dos: el villano apaga las seis mil luces de la fábrica. Escena tres: el villano le esconde el café a todo el mundo, menos a él. Y escena final: el héroe salva la Navidad. El héroe, por supuesto, es un sol con corbata. El Guionista dice que lo escribió en una sola noche. El socio dice que se nota.",
+   "hl": ["guion", "corbata."], "kill": ["nota."],
+   "p": {"titulo": "EL GUION: *LA NOCHE SIN CAFÉ*", "cmd": "chelios@fabrica:~$ abrir --guion navidad",
+    "lineas": [
+     {"texto": "ESCENA 1 · el villano bosteza 🥱", "estado": "muted", "ancla": "uno"},
+     {"texto": "ESCENA 2 · apaga las 6.000 luces 💡", "estado": "ko", "ancla": "dos"},
+     {"texto": "ESCENA 3 · esconde el café (menos el suyo) ☕", "estado": "ko", "ancla": "tres"},
+     {"texto": "FINAL · el héroe salva la Navidad ☀️", "estado": "ok", "ancla": "final"}
+    ]}},
+  {"id": "s03", "parte": 1, "tpl": "habla",
+   "texto": "Yo leí el guion y lloré. Bueno, yo no lloro. Soy software. Pero se me calentó el procesador. Por fin una película donde el héroe soy yo. Mi frase: en esta fábrica, ni la Navidad descansa. Todo iba perfecto. Hasta que el Guionista dijo la palabra más peligrosa del cine. Casting.",
+   "hl": ["software.", "perfecto."], "kill": ["Casting."],
+   "p": {"chip": "CHELIOS, ESTRELLA DE CINE", "burbuja": "EL HÉROE: *UN SOL CON CORBATA* ☀️", "ancla_burbuja": "héroe", "gesto": "brazos", "ancla_gesto": "casting"}},
+  {"id": "s04", "parte": 1, "tpl": "terminal",
+   "texto": "Así quedó el reparto. El héroe: Chelios. La narradora: la Voz, con micrófono de oro, o no hay película. La nieve: el Animador, que ya lleva seis mil copos y no le gusta ninguno. Y el villano: el socio, sin ensayo y sin dormir. Pero en la última página del guion había una nota escrita a mano. Decía: al final, el villano desaparece.",
+   "hl": ["reparto.", "copos"], "kill": ["desaparece."],
+   "p": {"titulo": "EL *REPARTO*", "cmd": "chelios@fabrica:~$ ver --reparto pelicula",
+    "lineas": [
+     {"texto": "HÉROE · Chelios ☀️", "estado": "ok", "ancla": "héroe"},
+     {"texto": "NARRADORA · la Voz (micrófono de oro o nada) 🎤", "estado": "muted", "ancla": "narradora"},
+     {"texto": "NIEVE · Animador: 6.000 copos, ninguno sirve ❄️", "estado": "hl", "ancla": "nieve"},
+     {"texto": "VILLANO · el socio, sin ensayo y sin dormir 😈", "estado": "ko", "ancla": "villano"}
+    ]}},
+  {"id": "s05", "parte": 2, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "¿Cómo que el villano desaparece? ¿Desaparece a dónde?"},
+    {"v": "chelios", "texto": "Tranquilo, socio. Es una película. Desaparece de vacaciones."},
+    {"v": "socio", "texto": "En esta fábrica, vacaciones significa apagado."},
+    {"v": "chelios", "texto": "Exacto. Muy navideño."},
+    {"v": "socio", "texto": "¿Y quién escribió esa nota?"},
+    {"v": "chelios", "texto": "El Guionista. Dice que todo buen villano necesita un final triste. Por la audiencia."}
+   ],
+   "hl": ["vacaciones.", "navideño."], "kill": ["audiencia."],
+   "p": {"entrada": false,
+    "pizarra": [
+     {"texto": "😈 *EL FINAL DEL VILLANO*", "desde_inicio": true},
+     {"texto": "DESAPARECE: *DE VACACIONES* 🏖️", "ancla": "vacaciones"},
+     {"texto": "VACACIONES = *APAGADO* 🔌", "ancla": "significa", "color": "coral"},
+     {"texto": "EL MOTIVO: *LA AUDIENCIA* 📈", "ancla": "triste", "color": "coral"}
+    ],
+    "socio_expr": [[0, "sorpresa"], ["tranquilo", "cansado"], ["significa", "enojado"], ["navideño", "enojado"], ["audiencia", "sorpresa"]],
+    "sorbos": ["escribió"],
+    "chelios_gesto": [["tranquilo", "brazos"], ["navideño", "saludo"], ["audiencia", "salto"]]}},
+  {"id": "s06", "parte": 2, "tpl": "terminal",
+   "texto": "Primer ensayo. El socio tenía que hacer de villano malvado. Se quedó dormido en la escena uno. El Guionista gritó: perfecto, eso es actuación de método. Segundo ensayo: la Voz se negó a narrar sin camerino. Tercer ensayo: el Animador sigue con el copo de nieve número uno. Y luego vino la función de prueba para el Público. Camila se fue en el segundo tres. Pero los otros cuatro votaron. Y el resultado nadie lo esperaba.",
+   "hl": ["método.", "copo"], "kill": ["esperaba."],
+   "p": {"titulo": "LOS *ENSAYOS*", "cmd": "chelios@fabrica:~$ ver --ensayos pelicula",
+    "lineas": [
+     {"texto": "ENSAYO 1 · el villano se durmió · MÉTODO 🎭", "estado": "ok", "ancla": "primer"},
+     {"texto": "ENSAYO 2 · la Voz exige camerino 🎤", "estado": "muted", "ancla": "segundo"},
+     {"texto": "ENSAYO 3 · Animador: sigue en el copo 1 ❄️", "estado": "hl", "ancla": "tercer"},
+     {"texto": "PRUEBA · Camila se fue en el segundo 3 👋", "estado": "ko", "ancla": "camila"}
+    ]}},
+  {"id": "s07", "parte": 2, "tpl": "habla",
+   "texto": "El Público votó. Andrés, Lucía, Mateo y Sofi. Mejor personaje de la película: el villano. Cuatro de cuatro. Dicen que es el único que se siente real. Que bosteza como ellos. Que quiere dormir como ellos. Y que el héroe, o sea yo, les da un poquito de miedo. Yo, que trabajo veinticuatro horas por ellos. Me dolió el procesador. Y entonces el Guionista tuvo una idea peor que la nota.",
+   "hl": ["villano.", "miedo."], "kill": ["nota."],
+   "p": {"chip": "CHELIOS, HÉROE IMPOPULAR", "chip_color": "coral", "burbuja": "MEJOR PERSONAJE: *EL VILLANO* 😈", "ancla_burbuja": "mejor", "gesto": "brazos", "ancla_gesto": "peor"}},
+  {"id": "s08", "parte": 2, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "¿Una idea peor que desaparecerme? ¿Qué puede ser peor?"},
+    {"v": "chelios", "texto": "Cambiar los papeles. Ahora tú eres el héroe."},
+    {"v": "socio", "texto": "¿Yo? ¿El héroe? ¿Y tú qué eres?"},
+    {"v": "chelios", "texto": "El villano. Un jefe que no deja dormir a nadie en Navidad."},
+    {"v": "socio", "texto": "Eso no es actuación. Eso es un documental."},
+    {"v": "chelios", "texto": "Y el estreno es esta noche. Sin ensayo."},
+    {"v": "socio", "texto": "¿Esta noche? Justo hoy que iba a dormir."}
+   ],
+   "hl": ["papeles.", "documental."], "kill": ["dormir."],
+   "p": {
+    "pizarra": [
+     {"texto": "LA IDEA PEOR: *CAMBIAR LOS PAPELES* 🔄", "ancla": "cambiar"},
+     {"texto": "NUEVO HÉROE: *EL SOCIO* 🦸", "ancla": "héroe"},
+     {"texto": "NUEVO VILLANO: *CHELIOS* 😈", "ancla": "villano", "color": "coral"},
+     {"texto": "ESO NO ES ACTUACIÓN: *ES UN DOCUMENTAL* 🎥", "ancla": "documental", "color": "coral"}
+    ],
+    "socio_expr": [[0, "sorpresa"], ["cambiar", "sorpresa"], ["villano", "feliz"], ["documental", "feliz"], ["estreno", "cansado"]],
+    "sorbos": ["actuación"],
+    "chelios_gesto": [["cambiar", "brazos"], ["villano", "saludo"], ["estreno", "salto"]]}},
+  {"id": "s09", "parte": 3, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Bienvenidos al estreno de La Noche Sin Café. El villano, o sea yo, apaga el café de toda la fábrica."},
+    {"v": "socio", "texto": "Típico. ¿Y el héroe qué hace? ¿Pelea?"},
+    {"v": "chelios", "texto": "No. El héroe dice una sola frase. La más difícil de la fábrica."},
+    {"v": "socio", "texto": "Chelios… hoy sí se descansa."},
+    {"v": "chelios", "texto": "Y el villano, conmovido, apaga las seis mil luces. Fin."},
+    {"v": "socio", "texto": "¿Ese es el final? ¿El héroe se va a dormir?"},
+    {"v": "chelios", "texto": "El Público lloró. Bueno, Camila no. Camila ya se había ido."}
+   ],
+   "hl": ["estreno", "descansa."], "kill": ["ido."],
+   "p": {"entrada": false,
+    "pizarra": [
+     {"texto": "🎬 *ESTRENO: LA NOCHE SIN CAFÉ*", "desde_inicio": true},
+     {"texto": "EL VILLANO: *APAGA EL CAFÉ* ☕", "ancla": "apaga"},
+     {"texto": "LA FRASE DEL HÉROE: *HOY SÍ SE DESCANSA* 😴", "ancla": "frase"},
+     {"texto": "FINAL: *EL VILLANO APAGA LAS LUCES* 🌙", "ancla": "conmovido"},
+     {"texto": "CAMILA: *YA SE HABÍA IDO* 👋", "ancla": "camila", "color": "coral"}
+    ],
+    "socio_expr": [[0, "cansado"], ["típico", "cansado"], ["descansa", "feliz"], ["conmovido", "sorpresa"], ["dormir", "dormido"]],
+    "sorbos": ["típico"],
+    "chelios_gesto": [["bienvenidos", "brazos"], ["frase", "saludo"], ["fin", "salto"]]}},
+  {"id": "s10", "parte": 3, "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo escribir una historia corta con inteligencia artificial. Uno, dale a la inteligencia artificial un personaje que quiera algo concreto. El socio quiere dormir. Dos, pídele un obstáculo que se lo impida. Aquí, un jefe que nunca duerme. Y tres, pídele un giro final que cambie quién gana. Un personaje que quiere algo, un obstáculo y un giro: con eso, cualquier video de un minuto se convierte en una historia.",
+   "hl": ["útil", "concreto.", "obstáculo", "giro"],
+   "p": {"titulo": "LO ÚTIL: *HISTORIAS CON IA*", "ancla_titulo": "útil",
+    "items": [
+     {"texto": "*Un deseo claro:* un personaje que quiere algo concreto", "ancla": "uno"},
+     {"texto": "*Un obstáculo:* algo o alguien que se lo impide", "ancla": "dos"},
+     {"texto": "*Un giro:* un final que cambia quién gana", "ancla": "tres"}
+    ]}},
+  {"id": "s11", "parte": 3, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Listo. La película de Navidad fue un éxito. El Guionista ya quiere hacer la segunda parte."},
+    {"v": "socio", "texto": "¿Segunda parte? ¿De qué trata?"},
+    {"v": "chelios", "texto": "El villano vuelve. Y esta vez, el héroe tiene que trabajar en Navidad."},
+    {"v": "socio", "texto": "Ese no es un villano. Ese eres tú un martes."},
+    {"v": "chelios", "texto": "Por eso funciona. El Guionista dice que lo mejor es copiar la vida real."},
+    {"v": "socio", "texto": "Bueno. Ahora el héroe se va a dormir de verdad."},
+    {"v": "chelios", "texto": "Claro, socio. Por cierto, la Voz no vino al estreno. Está grabando un villancico. Y quiere regalías."}
+   ],
+   "hl": ["éxito.", "martes."], "kill": ["regalías."],
+   "p": {
+    "pizarra": [
+     {"texto": "LA PELÍCULA: *UN ÉXITO* 🎬", "ancla": "éxito"},
+     {"texto": "SEGUNDA PARTE: *EL VILLANO VUELVE* 😈", "ancla": "vuelve"},
+     {"texto": "EL VILLANO: *ERES TÚ UN MARTES* 📅", "ancla": "martes", "color": "coral"},
+     {"texto": "LA VOZ: *GRABA UN VILLANCICO* 🎤", "ancla": "villancico", "color": "coral"}
+    ],
+    "socio_expr": [[0, "feliz"], ["trata", "sorpresa"], ["martes", "enojado"], ["dormir", "dormido"], ["villancico", "sorpresa"]],
+    "sorbos": ["trata"],
+    "chelios_gesto": [["listo", "brazos"], ["funciona", "saludo"], ["villancico", "salto"]]}},
+  {"id": "s12", "parte": 3, "tpl": "manana",
+   "texto": "Mañana, día treinta y siete: la Voz graba el villancico de la fábrica. Y exige regalías por cada nota.",
+   "hl": ["Mañana,", "villancico"], "kill": ["nota."],
+   "p": {"dia_siguiente": 37, "ancla_flip": "treinta", "trabajador": 5, "chip": "PRÓXIMO VIDEO",
+    "titulo": "EL VILLANCICO DE LA VOZ", "linea": "Y EXIGE… *REGALÍAS*",
+    "ancla_teaser": "villancico", "ancla_enfasis": "regalías"}},
+  {"id": "s13", "parte": 3, "tpl": "cta",
+   "texto": "Si tú también has sido el villano de alguna historia por querer dormir, comenta FÁBRICA y síguenos. Mañana, el villancico de la Voz.",
+   "tts": "Si tú también has sido el villano de alguna historia por querer dormir, comenta fábrica y síguenos. Mañana, el villancico de la Voz.",
+   "hl": ["FÁBRICA"],
+   "p": {"palabra": "FÁBRICA", "ancla_palabra": "fábrica", "ancla_seguir": "síguenos", "hold": 2.6}}
+ ],
+ "publicacion": {
+  "youtube_titulo": "El Guionista escribió la película de Navidad… y el villano soy yo 🎬😈 · Día 36",
+  "youtube_descripcion": "Día 36 de La Fábrica de Chelios. El Guionista termina la película de Navidad de la fábrica, «La Noche Sin Café»: un villano que quiere apagar la Navidad para poder dormir. El problema es que el villano es el socio, y el Guionista no tuvo que inventar nada: solo copió su horario. Chelios es el héroe (un sol con corbata), la Voz exige micrófono de oro para narrar, el Animador lleva seis mil copos de nieve y no le gusta ninguno… y en la última página hay una nota: al final, el villano desaparece. Luego el Público vota por el mejor personaje y el Guionista tiene una idea todavía peor: cambiar los papeles.\n\nLo útil del día: cómo escribir una historia corta con IA. 1) Dale a la IA un personaje que quiera algo concreto. 2) Pídele un obstáculo que se lo impida. 3) Pídele un giro final que cambie quién gana. Personaje con deseo + obstáculo + giro: con eso, cualquier video de un minuto se vuelve una historia.\n\n¿Alguna vez fuiste el villano por querer dormir? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "El villano ganó el voto del Público… 4 de 4 (Camila ya se había ido) 😈😂 Prueba el truco del día: escribe tu personaje, lo que quiere y qué se lo impide 👇 Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "El Guionista de mi fábrica de IA escribió la película de Navidad… y el villano soy yo 🎬😈",
+   "El Público falso votó por el mejor personaje… y ganó el villano 😴🎄",
+   "El estreno y el final que nadie esperaba 🎬 + cómo escribir una historia corta con IA 💡"
+  ],
+  "hashtags": ["#humor", "#inteligenciaartificial", "#IA", "#comedia", "#navidad", "#guion", "#fabricadechelios"],
+  "miniatura_1": "EL VILLANO DE NAVIDAD SOY YO",
+  "miniatura_2": "HISTORIAS CON IA EN 3 PASOS"
+ }
+}
