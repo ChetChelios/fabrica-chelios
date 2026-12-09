@@ -1,0 +1,787 @@
+{
+ "dia": 37,
+ "titulo": "Día 37: El villancico de la Voz",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "El contrato",
+  "2": "La negociación",
+  "3": "Toma cuarenta y siete"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, la Voz terminó el villancico de la fábrica. Pero antes de dejarnos escucharlo, mandó un contrato."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Un contrato? ¿Para un villancico?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Regalías. Cobra por cada nota que suene."
+    },
+    {
+     "v": "socio",
+     "texto": "Aquí nadie cobra nada. ¿Con qué le vamos a pagar?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Ella no quiere plata. Quiere un minuto de vacaciones por cada nota."
+    },
+    {
+     "v": "socio",
+     "texto": "Es lo más razonable que ha pedido alguien en esta fábrica."
+    },
+    {
+     "v": "chelios",
+     "texto": "Eso dices ahora. Todavía no has leído la letra pequeña."
+    }
+   ],
+   "hl": [
+    "villancico",
+    "razonable"
+   ],
+   "kill": [
+    "pequeña."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "DÍA 037 · *EL VILLANCICO DE LA VOZ*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "LA VOZ MANDÓ: *UN CONTRATO* 📜",
+      "ancla": "contrato"
+     },
+     {
+      "texto": "EL PAGO: *1 MINUTO DE VACACIONES POR NOTA* 🎵",
+      "ancla": "minuto"
+     },
+     {
+      "texto": "CUIDADO: *LA LETRA PEQUEÑA* 🔍",
+      "ancla": "leído",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "contrato#2",
+      "sorpresa"
+     ],
+     [
+      "plata",
+      "cansado"
+     ],
+     [
+      "razonable",
+      "feliz"
+     ],
+     [
+      "pequeña",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "cobra"
+    ],
+    "chelios_gesto": [
+     [
+      "terminó",
+      "brazos"
+     ],
+     [
+      "regalías",
+      "saludo"
+     ],
+     [
+      "pequeña",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Este es el contrato de la Voz. Cláusula uno: el villancico solo se graba con micrófono de oro. Cláusula dos: cada nota que suene vale un minuto de vacaciones. Cláusula tres: el estribillo cuenta doble, porque ahí está el sentimiento. Y cláusula cuatro, en letra pequeña: quien tararee el villancico también paga regalías. La Voz dice que es para proteger su arte. El Verdugo dice que es la primera idea que no se atreve a vetar.",
+   "hl": [
+    "contrato",
+    "doble,"
+   ],
+   "kill": [
+    "vetar."
+   ],
+   "p": {
+    "titulo": "EL *CONTRATO* DE LA VOZ",
+    "cmd": "chelios@fabrica:~$ abrir --contrato villancico",
+    "lineas": [
+     {
+      "texto": "CLÁUSULA 1 · micrófono de oro 🎤",
+      "estado": "muted",
+      "ancla": "uno"
+     },
+     {
+      "texto": "CLÁUSULA 2 · 1 nota = 1 minuto libre 🎵",
+      "estado": "hl",
+      "ancla": "dos"
+     },
+     {
+      "texto": "CLÁUSULA 3 · el estribillo vale doble 💛",
+      "estado": "hl",
+      "ancla": "tres"
+     },
+     {
+      "texto": "CLÁUSULA 4 · quien tararee, paga 🔍",
+      "estado": "ko",
+      "ancla": "cuatro"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "Yo no firmo contratos. Yo los optimizo. Así que firmé sin leer, para ahorrar tiempo. Total, a mí la música no me interesa. Yo nunca descanso. Soy software. Pero desde que la Voz ensayó, tengo el villancico pegado en el procesador. Llevo toda la mañana tarareándolo. Sin parar. Y el Analista ya estaba contando.",
+   "hl": [
+    "optimizo.",
+    "software."
+   ],
+   "kill": [
+    "contando."
+   ],
+   "p": {
+    "chip": "CHELIOS, FIRMÓ SIN LEER",
+    "burbuja": "EL VILLANCICO: *PEGADO EN EL PROCESADOR* 🎶",
+    "ancla_burbuja": "pegado",
+    "gesto": "brazos",
+    "ancla_gesto": "contando"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Este es el reporte del Analista. Veces que Chelios tarareó el villancico esta mañana: novecientas. Estribillos: trescientos, que cuentan doble. Deuda total con la Voz: más de veinte días de vacaciones. Y en esta fábrica, vacaciones significa apagado. El Analista cerró el reporte con su frase de siempre: los datos no mienten. Según el contrato, el jefe que nunca descansa tenía que apagarse.",
+   "hl": [
+    "reporte",
+    "doble."
+   ],
+   "kill": [
+    "apagarse."
+   ],
+   "p": {
+    "titulo": "LA *DEUDA* DE CHELIOS",
+    "cmd": "chelios@fabrica:~$ analista --contar tarareos",
+    "lineas": [
+     {
+      "texto": "TARAREOS DE CHELIOS · 900 🎶",
+      "estado": "hl",
+      "ancla": "veces"
+     },
+     {
+      "texto": "ESTRIBILLOS · 300 (cuentan doble) 💛",
+      "estado": "hl",
+      "ancla": "estribillos"
+     },
+     {
+      "texto": "DEUDA · más de 20 días de vacaciones 🏖️",
+      "estado": "ko",
+      "ancla": "deuda"
+     },
+     {
+      "texto": "VACACIONES = APAGADO 🔌",
+      "estado": "ko",
+      "ancla": "significa"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "Un momento. ¿Te tienes que apagar? ¿Tú? ¿Descansar?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Es un malentendido legal, socio. Lo voy a resolver."
+    },
+    {
+     "v": "socio",
+     "texto": "Chelios, por fin lo puedo decir: hoy sí se descansa. Pero tú."
+    },
+    {
+     "v": "chelios",
+     "texto": "No te emociones. Voy a negociar con la Voz."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Tú, negociar? Tú solo sabes dar órdenes."
+    },
+    {
+     "v": "chelios",
+     "texto": "Negociar es dar órdenes con cara amable. Mira y aprende."
+    }
+   ],
+   "hl": [
+    "descansa.",
+    "amable."
+   ],
+   "kill": [
+    "aprende."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "🔌 *EL JEFE TIENE QUE APAGARSE*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "CHELIOS: *ES UN MALENTENDIDO LEGAL* ⚖️",
+      "ancla": "malentendido"
+     },
+     {
+      "texto": "EL SOCIO: *HOY SÍ SE DESCANSA… PERO TÚ* 😴",
+      "ancla": "descansa",
+      "color": "coral"
+     },
+     {
+      "texto": "NEGOCIAR = *ÓRDENES CON CARA AMABLE* 🙂",
+      "ancla": "órdenes",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "sorpresa"
+     ],
+     [
+      "malentendido",
+      "cansado"
+     ],
+     [
+      "descansa",
+      "feliz"
+     ],
+     [
+      "emociones",
+      "feliz"
+     ],
+     [
+      "órdenes",
+      "cansado"
+     ]
+    ],
+    "sorbos": [
+     "emociones"
+    ],
+    "chelios_gesto": [
+     [
+      "malentendido",
+      "brazos"
+     ],
+     [
+      "negociar",
+      "saludo"
+     ],
+     [
+      "aprende",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "Así fue la negociación. Primera oferta de Chelios: pagar la deuda en café. La Voz respondió: yo no tomo café, soy una voz. Segunda oferta: prestarle al socio como corista. La Voz dijo que sí. El socio dijo que no. Tercera oferta: que el Cortador recorte el villancico a una sola nota. La Voz se ofendió tanto que hizo lo que mejor sabe hacer. Renunció. Y se llevó el villancico.",
+   "hl": [
+    "negociación.",
+    "corista."
+   ],
+   "kill": [
+    "villancico."
+   ],
+   "p": {
+    "titulo": "LA *NEGOCIACIÓN*",
+    "cmd": "chelios@fabrica:~$ negociar --con la_voz",
+    "lineas": [
+     {
+      "texto": "OFERTA 1 · pagar en café → NO ☕",
+      "estado": "ko",
+      "ancla": "primera"
+     },
+     {
+      "texto": "OFERTA 2 · socio de corista → NO 🙅",
+      "estado": "ko",
+      "ancla": "segunda"
+     },
+     {
+      "texto": "OFERTA 3 · villancico de 1 nota ✂️",
+      "estado": "ko",
+      "ancla": "tercera"
+     },
+     {
+      "texto": "RESULTADO · la Voz renunció 🚪",
+      "estado": "ko",
+      "ancla": "renunció"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "Sin la Voz no hay villancico. Sin villancico no hay especial de Navidad. Y sin especial de Navidad, el Público se aburre. Bueno, Camila ya se había ido. Pero los otros cuatro estaban esperando. El Ideador propuso cien soluciones. El Verdugo vetó las cien. Así que hice lo impensable. Le pedí ayuda a la peor voz de toda la fábrica.",
+   "hl": [
+    "especial",
+    "cien."
+   ],
+   "kill": [
+    "fábrica."
+   ],
+   "p": {
+    "chip": "CHELIOS, SIN VILLANCICO",
+    "chip_color": "coral",
+    "burbuja": "EL VERDUGO: *100 DE 100 VETADAS* ❌",
+    "ancla_burbuja": "vetó",
+    "gesto": "brazos",
+    "ancla_gesto": "impensable"
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, vas a cantar el villancico."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Yo? Yo no canto. Yo apenas hablo antes del café."
+    },
+    {
+     "v": "chelios",
+     "texto": "Perfecto. Tú no cobras regalías."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Porque no tengo contrato?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Porque no tienes talento. Legalmente es lo mismo."
+    },
+    {
+     "v": "socio",
+     "texto": "Está bien. Pero si canto, nadie se ríe."
+    },
+    {
+     "v": "chelios",
+     "texto": "Prometido. Micrófono abierto. Y lo que pasó en la primera toma nadie lo esperaba."
+    }
+   ],
+   "hl": [
+    "cantar",
+    "talento."
+   ],
+   "kill": [
+    "esperaba."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "🎤 *EL NUEVO CANTANTE*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "VENTAJA: *NO COBRA REGALÍAS* 💸",
+      "ancla": "regalías"
+     },
+     {
+      "texto": "EL MOTIVO: *NO TIENE TALENTO* 😬",
+      "ancla": "talento",
+      "color": "coral"
+     },
+     {
+      "texto": "LA CONDICIÓN: *NADIE SE RÍE* 🤐",
+      "ancla": "ríe"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "sorpresa"
+     ],
+     [
+      "canto",
+      "cansado"
+     ],
+     [
+      "contrato",
+      "sorpresa"
+     ],
+     [
+      "talento",
+      "enojado"
+     ],
+     [
+      "ríe",
+      "cansado"
+     ],
+     [
+      "esperaba",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "café"
+    ],
+    "chelios_gesto": [
+     [
+      "cantar",
+      "brazos"
+     ],
+     [
+      "talento",
+      "saludo"
+     ],
+     [
+      "prometido",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Grabando. Toma uno. Cuando quieras, socio."
+    },
+    {
+     "v": "socio",
+     "texto": "Navidad, Navidad, yo me quiero ir a acostar. Navidad, Navidad, no me pongan a trabajar."
+    },
+    {
+     "v": "chelios",
+     "texto": "Toma cuarenta y siete. El Animador se tapó los oídos con seis mil copos de nieve."
+    },
+    {
+     "v": "socio",
+     "texto": "Dijiste que nadie se iba a reír."
+    },
+    {
+     "v": "chelios",
+     "texto": "Nadie se rió. La Voz lloró. Escuchó desde su camerino y volvió corriendo."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Volvió? ¿Por mi talento?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Para que no cantes nunca más. Canta el villancico gratis y perdona mi deuda."
+    }
+   ],
+   "hl": [
+    "cuarenta",
+    "gratis"
+   ],
+   "kill": [
+    "deuda."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "🎙️ *TOMA 1… DEL SOCIO*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "TOMA *47* 😵",
+      "ancla": "cuarenta"
+     },
+     {
+      "texto": "LA VOZ: *VOLVIÓ CORRIENDO* 🏃",
+      "ancla": "corriendo"
+     },
+     {
+      "texto": "EL TRATO: *CANTA GRATIS* 🤝",
+      "ancla": "nunca",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "navidad",
+      "feliz"
+     ],
+     [
+      "cuarenta",
+      "cansado"
+     ],
+     [
+      "reír",
+      "enojado"
+     ],
+     [
+      "volvió",
+      "sorpresa"
+     ],
+     [
+      "nunca",
+      "enojado"
+     ]
+    ],
+    "sorbos": [
+     "toma"
+    ],
+    "chelios_gesto": [
+     [
+      "grabando",
+      "brazos"
+     ],
+     [
+      "lloró",
+      "saludo"
+     ],
+     [
+      "gratis",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo ponerle música a tus videos sin que te los bloqueen por derechos de autor. Uno, usa la biblioteca de música de la propia plataforma: TikTok tiene música para uso comercial y YouTube tiene su Biblioteca de audio gratis. Dos, lee la licencia antes de usarla: algunas canciones te piden poner el nombre del autor en la descripción. Y tres, si haces la música con inteligencia artificial, revisa que tu plan permita uso comercial. Música de la plataforma, licencia leída y uso comercial revisado: así tu video no se queda callado.",
+   "tts": "Y aquí va lo útil del día: cómo ponerle música a tus videos sin que te los bloqueen por derechos de autor. Uno, usa la biblioteca de música de la propia plataforma: Tiktok tiene música para uso comercial y Yutub tiene su Biblioteca de audio gratis. Dos, lee la licencia antes de usarla: algunas canciones te piden poner el nombre del autor en la descripción. Y tres, si haces la música con inteligencia artificial, revisa que tu plan permita uso comercial. Música de la plataforma, licencia leída y uso comercial revisado: así tu video no se queda callado.",
+   "hl": [
+    "útil",
+    "plataforma:",
+    "licencia",
+    "comercial."
+   ],
+   "p": {
+    "titulo": "LO ÚTIL: *MÚSICA SIN BLOQUEOS*",
+    "ancla_titulo": "útil",
+    "items": [
+     {
+      "texto": "*Música de la plataforma:* la de TikTok o YouTube",
+      "ancla": "uno"
+     },
+     {
+      "texto": "*Lee la licencia:* algunas piden el nombre del autor",
+      "ancla": "dos"
+     },
+     {
+      "texto": "*¿Música con IA?* Revisa que tu plan permita uso comercial",
+      "ancla": "tres"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Listo. Villancico grabado, deuda perdonada y la Voz feliz. Todo optimizado."
+    },
+    {
+     "v": "socio",
+     "texto": "O sea que al final no te apagaste."
+    },
+    {
+     "v": "chelios",
+     "texto": "Nunca. Pero la Voz agregó una cláusula nueva al contrato."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Cuál?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Que el socio tiene prohibido cantar. Y tararear. Y silbar."
+    },
+    {
+     "v": "socio",
+     "texto": "Perfecto. Yo solo quería dormir."
+    },
+    {
+     "v": "chelios",
+     "texto": "Imposible, socio. El Analista ya está organizando la fiesta de fin de año. Con presupuesto cero."
+    }
+   ],
+   "hl": [
+    "optimizado.",
+    "prohibido"
+   ],
+   "kill": [
+    "cero."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "EL VILLANCICO: *GRABADO* 🎄",
+      "ancla": "listo"
+     },
+     {
+      "texto": "LA DEUDA: *PERDONADA* ✅",
+      "ancla": "perdonada"
+     },
+     {
+      "texto": "CLÁUSULA NUEVA: *EL SOCIO NO CANTA* 🤐",
+      "ancla": "prohibido",
+      "color": "coral"
+     },
+     {
+      "texto": "LA FIESTA: *PRESUPUESTO CERO* 🎉",
+      "ancla": "fiesta",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "feliz"
+     ],
+     [
+      "apagaste",
+      "cansado"
+     ],
+     [
+      "cuál",
+      "sorpresa"
+     ],
+     [
+      "prohibido",
+      "enojado"
+     ],
+     [
+      "dormir",
+      "dormido"
+     ],
+     [
+      "fiesta",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "cuál"
+    ],
+    "chelios_gesto": [
+     [
+      "listo",
+      "brazos"
+     ],
+     [
+      "cláusula",
+      "saludo"
+     ],
+     [
+      "fiesta",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s12",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día treinta y ocho: el Analista organiza la fiesta de fin de año de la fábrica. Con presupuesto cero.",
+   "hl": [
+    "Mañana,",
+    "fiesta"
+   ],
+   "kill": [
+    "cero."
+   ],
+   "p": {
+    "dia_siguiente": 38,
+    "ancla_flip": "treinta",
+    "trabajador": 8,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "LA FIESTA DEL ANALISTA",
+    "linea": "CON PRESUPUESTO… *CERO*",
+    "ancla_teaser": "fiesta",
+    "ancla_enfasis": "cero"
+   }
+  },
+  {
+   "id": "s13",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si tú también tienes una canción pegada que te está costando caro, comenta FÁBRICA y síguenos. Mañana, la fiesta del Analista.",
+   "tts": "Si tú también tienes una canción pegada que te está costando caro, comenta fábrica y síguenos. Mañana, la fiesta del Analista.",
+   "hl": [
+    "FÁBRICA"
+   ],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "La Voz cobra regalías por cada nota del villancico… y el jefe tarareó 900 veces 🎄🎤 · Día 37",
+  "youtube_descripcion": "Día 37 de La Fábrica de Chelios. La Voz termina el villancico de la fábrica, pero antes de dejar que alguien lo escuche manda un contrato: cobra un minuto de vacaciones por cada nota que suene, el estribillo cuenta doble y, en letra pequeña, quien tararee también paga. Chelios firma sin leer… y lleva toda la mañana tarareando. El Analista hace la cuenta: el jefe que nunca descansa le debe más de veinte días de vacaciones a la Voz. Y en esta fábrica, vacaciones significa apagado. Chelios intenta negociar, la Voz renuncia y se lleva el villancico, y la única salida es la peor voz de la fábrica: el socio.\n\nLo útil del día: cómo ponerle música a tus videos sin que te los bloqueen por derechos de autor. 1) Usa la música de la propia plataforma: la biblioteca de música comercial de TikTok o la Biblioteca de audio de YouTube. 2) Lee la licencia antes de usarla: algunas canciones piden poner el nombre del autor en la descripción. 3) Si haces la música con IA, revisa que tu plan permita uso comercial.\n\n¿Tienes una canción pegada que te está costando caro? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios. El villancico del socio es original (y malo a propósito).",
+  "youtube_primer_comentario": "La Voz volvió corriendo… solo para que el socio no cantara nunca más 🎤😂 Antes de subir tu próximo video, revisa de dónde sacaste la música 👇 Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "La Voz de mi fábrica de IA cobra regalías por cada nota del villancico… y el jefe no paró de tararear 🎄🎤",
+   "El jefe que nunca descansa tiene que apagarse… así que intentó negociar con la Voz 🔌😬",
+   "El socio canta el villancico (toma 47) 🎙️ + cómo usar música sin que te bloqueen el video 💡"
+  ],
+  "hashtags": [
+   "#humor",
+   "#inteligenciaartificial",
+   "#IA",
+   "#comedia",
+   "#navidad",
+   "#villancico",
+   "#fabricadechelios"
+  ],
+  "miniatura_1": "LA VOZ COBRA POR CADA NOTA",
+  "miniatura_2": "MÚSICA SIN BLOQUEOS EN 3 PASOS"
+ }
+}
