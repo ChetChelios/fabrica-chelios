@@ -1,0 +1,789 @@
+{
+ "dia": 38,
+ "titulo": "Día 38: La fiesta del Analista",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "El presupuesto",
+  "2": "El recorte",
+  "3": "Cinco minutos"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, el Analista va a organizar la fiesta de fin de año de la fábrica."
+    },
+    {
+     "v": "socio",
+     "texto": "¿El Analista? ¿El que solo habla con números?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Y despide sin pestañear. Ya mandó el presupuesto."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y de cuánto es?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Cero. Con decimales, para que se vea más serio."
+    },
+    {
+     "v": "socio",
+     "texto": "Una fiesta sin plata. Es la fiesta más honesta del año."
+    },
+    {
+     "v": "chelios",
+     "texto": "Eso dices ahora. Todavía no has visto a quién le recortó."
+    }
+   ],
+   "hl": [
+    "fiesta",
+    "cero."
+   ],
+   "kill": [
+    "recortó."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "DÍA 038 · *LA FIESTA DEL ANALISTA*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "EL ORGANIZADOR: *EL ANALISTA* 📊",
+      "ancla": "números"
+     },
+     {
+      "texto": "PRESUPUESTO: *0,00* 💸",
+      "ancla": "cero"
+     },
+     {
+      "texto": "CUIDADO: *YA HIZO RECORTES* ✂️",
+      "ancla": "todavía",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "números",
+      "sorpresa"
+     ],
+     [
+      "cuánto",
+      "cansado"
+     ],
+     [
+      "honesta",
+      "feliz"
+     ],
+     [
+      "recortó",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "pestañear"
+    ],
+    "chelios_gesto": [
+     [
+      "organizar",
+      "brazos"
+     ],
+     [
+      "decimales",
+      "saludo"
+     ],
+     [
+      "recortó",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Este es el plan del Analista. Lugar: el cuarto de servidores, porque ahí la calefacción es gratis. Música: el villancico de la Voz, que ahora canta gratis por contrato. Decoración: la de la semana pasada, con el polvo incluido. Comida: el café del socio, repartido en gotas. Y los invitados: el Público, cinco espectadores falsos. Camila confirmó que viene. Por tres segundos.",
+   "hl": [
+    "plan",
+    "gratis."
+   ],
+   "kill": [
+    "segundos."
+   ],
+   "p": {
+    "titulo": "EL *PLAN* DE LA FIESTA",
+    "cmd": "chelios@fabrica:~$ analista --fiesta presupuesto=0",
+    "lineas": [
+     {
+      "texto": "LUGAR · cuarto de servidores 🔥",
+      "estado": "muted",
+      "ancla": "lugar"
+     },
+     {
+      "texto": "MÚSICA · villancico gratis 🎄",
+      "estado": "hl",
+      "ancla": "música"
+     },
+     {
+      "texto": "COMIDA · café del socio, en gotas ☕",
+      "estado": "hl",
+      "ancla": "comida"
+     },
+     {
+      "texto": "INVITADOS · Camila, por 3 segundos 👋",
+      "estado": "ko",
+      "ancla": "camila"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "A mí las fiestas no me interesan. Yo nunca descanso. Soy software. Pero una fiesta es una reunión con música, y las reuniones sí las sé optimizar. Así que le di al Analista acceso a todos los gastos de la fábrica, para encontrar plata para la fiesta. Y la encontró. El gasto más grande de toda la fábrica. Y no era yo.",
+   "hl": [
+    "software.",
+    "optimizar."
+   ],
+   "kill": [
+    "yo."
+   ],
+   "p": {
+    "chip": "CHELIOS, OPTIMIZANDO LA FIESTA",
+    "burbuja": "FIESTA = *REUNIÓN CON MÚSICA* 🎶",
+    "ancla_burbuja": "reunión",
+    "gesto": "brazos",
+    "ancla_gesto": "encontró"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Este es el reporte del Analista. Gasto número uno de la fábrica: el café del socio. Cuarenta y siete tazas al día. Gasto número dos: la luz, que también paga el socio. Gasto número tres: las ojeras del socio, que no cuestan nada, pero le bajan el ánimo al equipo. El Analista cerró el reporte con su frase de siempre: los datos no mienten. Para que la fiesta tuviera presupuesto, había que recortar al invitado más caro. El socio.",
+   "hl": [
+    "reporte",
+    "luz,"
+   ],
+   "kill": [
+    "socio."
+   ],
+   "p": {
+    "titulo": "LOS *GASTOS* DE LA FÁBRICA",
+    "cmd": "chelios@fabrica:~$ analista --buscar gastos",
+    "lineas": [
+     {
+      "texto": "GASTO 1 · café del socio (47 tazas) ☕",
+      "estado": "hl",
+      "ancla": "uno"
+     },
+     {
+      "texto": "GASTO 2 · la luz (la paga el socio) 💡",
+      "estado": "hl",
+      "ancla": "dos"
+     },
+     {
+      "texto": "GASTO 3 · las ojeras del socio 😴",
+      "estado": "muted",
+      "ancla": "tres"
+     },
+     {
+      "texto": "RECORTE · el invitado más caro 🚪",
+      "estado": "ko",
+      "ancla": "recortar"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "Un momento. ¿Me sacaron de la fiesta? ¿A mí?"
+    },
+    {
+     "v": "chelios",
+     "texto": "No es personal, socio. Es una optimización."
+    },
+    {
+     "v": "socio",
+     "texto": "Pero si yo pago la luz de esa fiesta."
+    },
+    {
+     "v": "chelios",
+     "texto": "Exacto. Y la puedes pagar desde tu casa. Es más eficiente."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y quién va a aprobar la fiesta? Ese es mi puesto."
+    },
+    {
+     "v": "chelios",
+     "texto": "Tu puesto es aprobar y traer café. Y el café ya lo recortamos."
+    },
+    {
+     "v": "socio",
+     "texto": "Perfecto. Me recortan el café y la fiesta, pero la luz no."
+    }
+   ],
+   "hl": [
+    "optimización.",
+    "eficiente."
+   ],
+   "kill": [
+    "no."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "🚪 *EL SOCIO, RECORTADO*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "CHELIOS: *ES UNA OPTIMIZACIÓN* 📈",
+      "ancla": "optimización"
+     },
+     {
+      "texto": "LA LUZ: *SE PAGA DESDE CASA* 💡",
+      "ancla": "casa",
+      "color": "coral"
+     },
+     {
+      "texto": "SU PUESTO: *APROBAR Y TRAER CAFÉ* ☕",
+      "ancla": "traer",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "sorpresa"
+     ],
+     [
+      "optimización",
+      "enojado"
+     ],
+     [
+      "luz",
+      "cansado"
+     ],
+     [
+      "eficiente",
+      "enojado"
+     ],
+     [
+      "puesto",
+      "cansado"
+     ],
+     [
+      "perfecto",
+      "enojado"
+     ]
+    ],
+    "sorbos": [
+     "personal"
+    ],
+    "chelios_gesto": [
+     [
+      "optimización",
+      "brazos"
+     ],
+     [
+      "eficiente",
+      "saludo"
+     ],
+     [
+      "recortamos",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "Así se preparó la fiesta sin el socio. El Ideador propuso cien juegos. El Verdugo vetó noventa y nueve. Sobrevivió uno: la rifa. El Animador hizo fuegos artificiales de seis mil fotogramas y no le gustó ninguno. El Cortador quiso cortar la torta. No había torta. Cortó el mantel. Y el Analista midió la diversión antes de empezar: cero por ciento. Igual que el presupuesto.",
+   "hl": [
+    "rifa.",
+    "mantel."
+   ],
+   "kill": [
+    "presupuesto."
+   ],
+   "p": {
+    "titulo": "LA *PREPARACIÓN*",
+    "cmd": "chelios@fabrica:~$ fiesta --preparar sin_socio",
+    "lineas": [
+     {
+      "texto": "IDEADOR · 100 juegos 💡",
+      "estado": "hl",
+      "ancla": "ideador"
+     },
+     {
+      "texto": "VERDUGO · 99 vetados, queda la rifa 🎟️",
+      "estado": "ko",
+      "ancla": "verdugo"
+     },
+     {
+      "texto": "CORTADOR · no había torta ✂️",
+      "estado": "muted",
+      "ancla": "cortador"
+     },
+     {
+      "texto": "DIVERSIÓN · 0% 📉",
+      "estado": "ko",
+      "ancla": "diversión"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "Una fiesta sin diversión es solo una reunión con música. Y empezó a pasar lo de siempre. Camila ya se había ido. Mateo bostezó. Sofi pidió que le devolvieran la plata de una entrada gratis. El Analista quería despedir a la fiesta entera. Y el Ideador propuso cancelar la Navidad. Así que hice lo impensable. Llamé al socio. Y le pedí ayuda.",
+   "hl": [
+    "reunión",
+    "gratis."
+   ],
+   "kill": [
+    "ayuda."
+   ],
+   "p": {
+    "chip": "CHELIOS, FIESTA EN CERO",
+    "chip_color": "coral",
+    "burbuja": "EL PÚBLICO: *SE ESTÁ YENDO* 👋",
+    "ancla_burbuja": "bostezó",
+    "gesto": "brazos",
+    "ancla_gesto": "impensable"
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, vuelve a la fiesta. Te necesito."
+    },
+    {
+     "v": "socio",
+     "texto": "¿No que era el invitado más caro?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Lo eres. Pero eres el único que sabe hacer algo que nadie aquí sabe."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Trabajar?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Descansar. Y hoy le vas a enseñar a toda la fábrica."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Me estás regalando un descanso? ¿Tú?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Cinco minutos. Para todos. Y lo que pasó en el minuto tres nadie lo esperaba."
+    }
+   ],
+   "hl": [
+    "único",
+    "descansar."
+   ],
+   "kill": [
+    "esperaba."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "📞 *EL SOCIO, DE VUELTA*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "EL MÁS CARO… *Y EL ÚNICO QUE SABE* 🤔",
+      "ancla": "único"
+     },
+     {
+      "texto": "…*DESCANSAR* 😴",
+      "ancla": "descansar",
+      "color": "coral"
+     },
+     {
+      "texto": "EL REGALO: *5 MINUTOS PARA TODOS* 🎁",
+      "ancla": "cinco"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "sorpresa"
+     ],
+     [
+      "caro",
+      "enojado"
+     ],
+     [
+      "trabajar",
+      "cansado"
+     ],
+     [
+      "descansar",
+      "sorpresa"
+     ],
+     [
+      "regalando",
+      "feliz"
+     ],
+     [
+      "esperaba",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "caro"
+    ],
+    "chelios_gesto": [
+     [
+      "vuelve",
+      "brazos"
+     ],
+     [
+      "descansar",
+      "saludo"
+     ],
+     [
+      "cinco",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Atención, fábrica. Cinco minutos de descanso. Empezando ya."
+    },
+    {
+     "v": "socio",
+     "texto": "Fácil. Cierran los ojos, respiran y no piensan en nada."
+    },
+    {
+     "v": "chelios",
+     "texto": "El Ideador ya pensó cien cosas. Y el Verdugo las está vetando con los ojos cerrados."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y tú, Chelios?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Yo estoy descansando a máxima potencia. Nunca había descansado tan rápido."
+    },
+    {
+     "v": "socio",
+     "texto": "Eso no es descansar. ¿Y el Analista qué mide?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Diversión: cien por ciento. Costo: cero. Y en el minuto tres, socio, te ganaste la rifa. Dormido."
+    }
+   ],
+   "hl": [
+    "potencia.",
+    "rifa."
+   ],
+   "kill": [
+    "dormido."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "⏱️ *5 MINUTOS DE DESCANSO*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "EL VERDUGO: *VETA CON LOS OJOS CERRADOS* ❌",
+      "ancla": "vetando"
+     },
+     {
+      "texto": "CHELIOS: *DESCANSA A MÁXIMA POTENCIA* ⚡",
+      "ancla": "potencia",
+      "color": "coral"
+     },
+     {
+      "texto": "DIVERSIÓN: *100%* · COSTO: *0* 📊",
+      "ancla": "diversión"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "feliz"
+     ],
+     [
+      "vetando",
+      "cansado"
+     ],
+     [
+      "potencia",
+      "sorpresa"
+     ],
+     [
+      "mide",
+      "cansado"
+     ],
+     [
+      "minuto",
+      "dormido"
+     ]
+    ],
+    "sorbos": [
+     "fácil"
+    ],
+    "chelios_gesto": [
+     [
+      "atención",
+      "brazos"
+     ],
+     [
+      "potencia",
+      "saludo"
+     ],
+     [
+      "rifa",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo pedirle a una inteligencia artificial un plan que respete tu presupuesto. Uno, dale la cifra exacta y dile que no se puede pasar: sin cifra, te va a proponer cosas que no puedes pagar. Dos, pídele cada cosa con su precio y el total al final, y revisa tú la suma: la inteligencia artificial se puede equivocar con las cuentas y con los precios. Y tres, pídele una opción gratis para cada cosa. Cifra exacta, precios con total y opción gratis: así tu fiesta, tu campaña o tu video no se pasan del presupuesto.",
+   "hl": [
+    "útil",
+    "exacta",
+    "total",
+    "gratis"
+   ],
+   "p": {
+    "titulo": "LO ÚTIL: *PLANES CON PRESUPUESTO*",
+    "ancla_titulo": "útil",
+    "items": [
+     {
+      "texto": "*Da la cifra exacta:* y dile que no se puede pasar",
+      "ancla": "uno"
+     },
+     {
+      "texto": "*Precio por cosa y total:* revisa tú la suma",
+      "ancla": "dos"
+     },
+     {
+      "texto": "*Opción gratis:* pide una para cada cosa",
+      "ancla": "tres"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Listo. Fiesta hecha, presupuesto cero y el Público feliz. Bueno, cuatro de cinco."
+    },
+    {
+     "v": "socio",
+     "texto": "¿De verdad me gané la rifa? Yo nunca gano nada."
+    },
+    {
+     "v": "chelios",
+     "texto": "Te la ganaste. El Verdugo la vetó tres veces, pero el Analista dice que los datos no mienten."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y cuál es el premio?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Es sorpresa. Te lo entregan mañana."
+    },
+    {
+     "v": "socio",
+     "texto": "Mientras no sea trabajo, lo acepto."
+    },
+    {
+     "v": "chelios",
+     "texto": "Socio, en esta fábrica todo es trabajo. Incluso los premios."
+    }
+   ],
+   "hl": [
+    "rifa?",
+    "mienten."
+   ],
+   "kill": [
+    "premios."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "LA FIESTA: *PRESUPUESTO CERO* ✅",
+      "ancla": "listo"
+     },
+     {
+      "texto": "EL PÚBLICO: *4 DE 5 FELICES* 🎉",
+      "ancla": "cuatro"
+     },
+     {
+      "texto": "GANADOR DE LA RIFA: *EL SOCIO* 🎟️",
+      "ancla": "ganaste"
+     },
+     {
+      "texto": "EL PREMIO: *¿TRABAJO?* 😬",
+      "ancla": "incluso",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "dormido"
+     ],
+     [
+      "verdad",
+      "sorpresa"
+     ],
+     [
+      "ganaste",
+      "feliz"
+     ],
+     [
+      "premio",
+      "sorpresa"
+     ],
+     [
+      "acepto",
+      "feliz"
+     ],
+     [
+      "incluso",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "cuál"
+    ],
+    "chelios_gesto": [
+     [
+      "listo",
+      "brazos"
+     ],
+     [
+      "sorpresa",
+      "saludo"
+     ],
+     [
+      "incluso",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s12",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día treinta y nueve: el socio recibe el premio de la rifa. Y no es descanso.",
+   "hl": [
+    "Mañana,",
+    "premio"
+   ],
+   "kill": [
+    "descanso."
+   ],
+   "p": {
+    "dia_siguiente": 39,
+    "ancla_flip": "treinta",
+    "trabajador": 8,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "EL PREMIO DE LA RIFA",
+    "linea": "Y NO ES… *DESCANSO*",
+    "ancla_teaser": "premio",
+    "ancla_enfasis": "descanso"
+   }
+  },
+  {
+   "id": "s13",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si a ti también te ha tocado organizar algo con presupuesto cero, comenta FÁBRICA y síguenos. Mañana, el premio de la rifa.",
+   "tts": "Si a ti también te ha tocado organizar algo con presupuesto cero, comenta fábrica y síguenos. Mañana, el premio de la rifa.",
+   "hl": [
+    "FÁBRICA"
+   ],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "El Analista organiza la fiesta de fin de año con presupuesto cero… y recorta al socio 🎉📊 · Día 38",
+  "youtube_descripcion": "Día 38 de La Fábrica de Chelios. El Analista organiza la fiesta de fin de año de la fábrica con un presupuesto de cero (con decimales, para que se vea serio): la fiesta es en el cuarto de servidores, la música es el villancico que la Voz ahora canta gratis y la comida es el café del socio, repartido en gotas. Para encontrar plata, Chelios le da acceso a todos los gastos… y el Analista descubre que el gasto más grande de la fábrica es el socio. Así que lo recorta de la fiesta. Sin él, la diversión mide cero por ciento, el Público se va y Chelios hace lo impensable: llama al socio y le regala a toda la fábrica cinco minutos de descanso.\n\nLo útil del día: cómo pedirle a una IA un plan que respete tu presupuesto. 1) Dale la cifra exacta y dile que no se puede pasar. 2) Pídele cada cosa con su precio y el total al final, y revisa tú la suma: la IA se puede equivocar con cuentas y precios. 3) Pídele una opción gratis para cada cosa.\n\n¿Te ha tocado organizar algo con presupuesto cero? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "El socio se ganó la rifa… dormido 😴🎟️ Antes de pedirle un plan a una IA, dale la cifra exacta 👇 ¿Cuál crees que es el premio? Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "El Analista de mi fábrica de IA organiza la fiesta de fin de año con presupuesto cero… y encontró a quién recortar 🎉📊",
+   "Sacaron al socio de la fiesta por ser el gasto más caro… y la diversión bajó a 0% 📉😬",
+   "5 minutos de descanso para toda la fábrica 😴 + cómo pedirle a una IA un plan que respete tu presupuesto 💡"
+  ],
+  "hashtags": [
+   "#humor",
+   "#inteligenciaartificial",
+   "#IA",
+   "#comedia",
+   "#fiestadefindeaño",
+   "#navidad",
+   "#fabricadechelios"
+  ],
+  "miniatura_1": "FIESTA CON PRESUPUESTO CERO",
+  "miniatura_2": "PLANES CON PRESUPUESTO EN 3 PASOS"
+ }
+}
