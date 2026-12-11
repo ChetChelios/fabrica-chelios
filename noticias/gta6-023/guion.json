@@ -1,0 +1,100 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-023",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 23",
+  "titulo": "GTA 6: <i>juego del año</i>",
+  "subtitulo": "(y rompió un récord)",
+  "portada": "el robot ganó el trofeo",
+  "intro": {
+    "texto": "GTA seis es el juego del año. Cinco datos de la noche. Ojo con el cinco: lo puedes jugar sin consola.",
+    "tts": "Yitiéi seis es el juego del año. Cinco datos de la noche. Ojo con el cinco: lo puedes jugar sin consola."
+  },
+  "items": [
+    {
+      "etiqueta": "el premio",
+      "estilo": "synth",
+      "texto": "Uno: anoche GTA seis ganó el juego del año en los Game Awards. Es la primera vez que Rockstar se lleva ese premio en esa gala.",
+      "tts": "Uno: anoche Yitiéi seis ganó el juego del año en los Guéim Awords. Es la primera vez que Rókstar se lleva ese premio en esa gala.",
+      "card": {
+        "grande": "GOTY",
+        "linea": "THE GAME AWARDS 2026",
+        "nota": "Wccftech · Digital Citizen · 11 dic"
+      }
+    },
+    {
+      "etiqueta": "el récord",
+      "estilo": "neon",
+      "texto": "Dos: tenía nueve nominaciones y ganó ocho. Solo perdió dirección de arte, contra Ocarina of Time. Con los dos premios a lo más esperado, suma diez: el juego más premiado en la historia de la gala.",
+      "tts": "Dos: tenía nueve nominaciones y ganó ocho. Solo perdió dirección de arte, contra Ocarina of Taim. Con los dos premios a lo más esperado, suma diez: el juego más premiado en la historia de la gala.",
+      "card": {
+        "filas": [
+          {"texto": "8 DE 9", "color": "#45E3FF"},
+          {"texto": "10 EN TOTAL", "color": "#FF4FD8"},
+          {"texto": "RÉCORD", "color": "#5BE75B"}
+        ],
+        "nota": "Wccftech · 11 dic"
+      }
+    },
+    {
+      "etiqueta": "actuación",
+      "estilo": "synth",
+      "texto": "Tres: Manni Perez ganó mejor actuación por hacer de Lucía. Y el voto del público también fue para GTA seis.",
+      "tts": "Tres: Mani Perez ganó mejor actuación por hacer de Lucía. Y el voto del público también fue para Yitiéi seis.",
+      "card": {
+        "grande": "LUCÍA",
+        "linea": "MEJOR ACTUACIÓN",
+        "nota": "Digital Citizen · Wccftech · 11 dic"
+      }
+    },
+    {
+      "etiqueta": "en vivo",
+      "estilo": "neon",
+      "texto": "Cuatro: la gala abrió con The Weeknd y Justice cantando My Only Vice, su canción para GTA seis, en Los Ángeles.",
+      "tts": "Cuatro: la gala abrió con De Uíkend y Yustís cantando Mai Onli Vais, su canción para Yitiéi seis, en Los Ányeles.",
+      "card": {
+        "filas": [
+          {"texto": "THE WEEKND", "color": "#45E3FF"},
+          {"texto": "JUSTICE", "color": "#FF4FD8"},
+          {"texto": "ABRIÓ LA GALA", "color": "#5BE75B"}
+        ],
+        "nota": "Revolt · 10–11 dic"
+      }
+    },
+    {
+      "etiqueta": "sin consola",
+      "estilo": "synth",
+      "texto": "Y cinco: si tienes el juego en Xbox, ya puedes jugarlo en televisores Samsung de dos mil veintiuno en adelante, por la nube y con un control. Hay una opción gratis con anuncios.",
+      "tts": "Y cinco: si tienes el juego en Equisbox, ya puedes jugarlo en televisores Sámsung de dos mil veintiuno en adelante, por la nube y con un control. Hay una opción gratis con anuncios.",
+      "card": {
+        "grande": "TV 2021+",
+        "linea": "XBOX CLOUD · SAMSUNG",
+        "nota": "Dexerto · 8 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Se lo merecía? Comenta GTA y sígueme.",
+    "tts": "¿Se lo merecía? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "The Game Awards 2026 (jueves 10 dic, Peacock Theater, Los Ángeles): GTA VI gana Juego del Año, el primero de Rockstar en la gala (Red Dead Redemption 2 perdió en 2018): Wccftech (11 dic 2026); Digital Citizen (11 dic 2026)",
+    "GTA VI ganó 8 de sus 9 nominaciones (Juego del Año, Dirección, Narrativa, Banda sonora y música, Diseño de audio, Actuación, Acción/Aventura y Players' Voice); solo perdió Dirección de arte ante The Legend of Zelda: Ocarina of Time. Con sus premios a Juego más esperado de 2024 y 2025 suma 10 en total, el juego más premiado en la historia de The Game Awards: Wccftech (11 dic 2026)",
+    "Manni L. Perez gana Mejor Actuación por Lucía Caminos; GTA VI gana también el Players' Voice (voto del público): Digital Citizen (11 dic 2026); Wccftech (11 dic 2026)",
+    "The Weeknd abrió la ceremonia interpretando 'My Only Vice', su colaboración con Justice para GTA VI: Revolt (dic 2026)",
+    "GTA VI disponible por Xbox Cloud Gaming en televisores Samsung seleccionados de 2021 en adelante: hace falta tener el juego, una cuenta de Xbox y un control Bluetooth; se puede con Game Pass, comprando tiempo de nube o gratis con anuncios; Xbox recomienda 20 Mbps: Dexerto (8 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "GTA 6 es el JUEGO DEL AÑO: 8 premios y un récord histórico (ojo con el 5) 🏆🎮 #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (11 dic 2026). Sin spoilers. 1) GTA 6 ganó Juego del Año en The Game Awards 2026 (jueves 10 de diciembre): es el primero de Rockstar en esa gala. 2) Tenía 9 nominaciones y ganó 8; solo perdió Dirección de arte, ante Zelda: Ocarina of Time. Sumando sus premios a lo más esperado de 2024 y 2025 tiene 10, el juego más premiado en la historia de la gala. 3) Manni L. Perez ganó Mejor Actuación por Lucía, y GTA 6 también ganó el voto del público (Players' Voice). 4) La gala abrió con The Weeknd interpretando My Only Vice, su canción con Justice para GTA 6. 5) Si tienes el juego en Xbox, ya puedes jugarlo por Xbox Cloud Gaming en televisores Samsung de 2021 en adelante, con un control Bluetooth; hay opción gratis con anuncios (Xbox recomienda 20 Mbps).\n\nFuentes: Wccftech y Digital Citizen (11 dic), Revolt (dic), Dexerto (8 dic).\n\n¿Se lo merecía? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "🏆 8 premios de 9 nominaciones. ¿Cuál fue tu favorito de la noche? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮☀️",
+    "tiktok": "GTA 6 es el JUEGO DEL AÑO 🏆 8 premios de 9, récord en la historia de The Game Awards, Lucía ganó mejor actuación y ya lo puedes jugar en tele Samsung sin consola. Sin spoilers. ¿Se lo merecía?",
+    "hashtags": ["#GTA6", "#GTAVI", "#TheGameAwards", "#gaming", "#noticiasgamer", "#fabricadechelios"]
+  }
+}
