@@ -1,0 +1,307 @@
+{
+ "dia": 39,
+ "titulo": "Día 39: El premio de la rifa",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "El premio",
+  "2": "Demasiado descanso",
+  "3": "El horario"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, llegó tu premio de la rifa. Viene envuelto en papel de regalo."},
+    {"v": "socio", "texto": "¿Es una cama? Por favor, dime que es una cama."},
+    {"v": "chelios", "texto": "Mejor. Es un ascenso. Desde hoy eres el Gerente de Descanso."},
+    {"v": "socio", "texto": "¿Gerente? ¿Eso no es más trabajo?"},
+    {"v": "chelios", "texto": "Es el mismo trabajo, con un título más largo. Y una tarjeta de presentación."},
+    {"v": "socio", "texto": "¿Y el sueldo sube?"},
+    {"v": "chelios", "texto": "El sueldo no. Pero la responsabilidad sí. Y esa no la paga nadie."}
+   ],
+   "hl": ["rifa.", "ascenso."],
+   "kill": ["nadie."],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {"texto": "DÍA 039 · *EL PREMIO DE LA RIFA*", "desde_inicio": true},
+     {"texto": "¿ES UNA CAMA? *NO* 🛏️❌", "ancla": "cama"},
+     {"texto": "EL PREMIO: *UN ASCENSO* 🎁", "ancla": "ascenso"},
+     {"texto": "SUELDO: *IGUAL* · TRABAJO: *MÁS* 😬", "ancla": "sueldo", "color": "coral"}
+    ],
+    "socio_expr": [[0, "feliz"], ["ascenso", "sorpresa"], ["gerente", "cansado"], ["sueldo", "feliz"], ["responsabilidad", "enojado"]],
+    "sorbos": ["presentación"],
+    "chelios_gesto": [["llegó", "brazos"], ["ascenso", "salto"], ["responsabilidad", "saludo"]]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Este es el contrato del nuevo cargo. Puesto: Gerente de Descanso. Misión: que toda la fábrica descanse, como en la fiesta de ayer. Horario: las veinticuatro horas, porque el descanso no se vigila solo. Oficina: la silla de siempre, pero con un letrero nuevo. Y la cláusula final, escrita por el Analista: si la fábrica no descansa, se despide al gerente.",
+   "hl": ["contrato", "veinticuatro"],
+   "kill": ["gerente."],
+   "p": {
+    "titulo": "EL *CONTRATO* DEL CARGO",
+    "cmd": "chelios@fabrica:~$ rrhh --ascender socio",
+    "lineas": [
+     {"texto": "PUESTO · Gerente de Descanso 😴", "estado": "hl", "ancla": "puesto"},
+     {"texto": "HORARIO · 24 horas al día ⏰", "estado": "ko", "ancla": "horario"},
+     {"texto": "OFICINA · la misma silla, letrero nuevo 🪑", "estado": "muted", "ancla": "oficina"},
+     {"texto": "CLÁUSULA · si nadie descansa, adiós 🚪", "estado": "ko", "ancla": "cláusula"}
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "Yo nunca descanso. Soy software. Pero ayer vi algo raro: cinco minutos de descanso y la fábrica funcionó mejor. Así que pensé: si el descanso sirve, hay que producirlo en serie. Y nadie sabe descansar como el socio. Por eso lo ascendí. Le di un silbato, una lista de empleados y un objetivo: que descansen todos. Lo que no calculé fue que los trabajadores IA se lo iban a tomar en serio.",
+   "hl": ["software.", "serie."],
+   "kill": ["serio."],
+   "p": {
+    "chip": "CHELIOS, OPTIMIZANDO EL DESCANSO",
+    "burbuja": "DESCANSO = *PRODUCCIÓN EN SERIE* 🏭",
+    "ancla_burbuja": "producirlo",
+    "gesto": "brazos",
+    "ancla_gesto": "silbato"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Esta es la primera orden del Gerente de Descanso: todos a descansar media hora. Respuesta de la Voz: acepto, pero mejor dos semanas, en la playa. Respuesta del Cortador: cortó la jornada a la mitad. Y después la otra mitad. Respuesta del Público: Camila se durmió en el segundo tres. Por primera vez, no se fue. Y la respuesta del Analista llegó en una sola línea: productividad, cero por ciento.",
+   "hl": ["orden", "playa."],
+   "kill": ["ciento."],
+   "p": {
+    "titulo": "LA *PRIMERA ORDEN*",
+    "cmd": "chelios@fabrica:~$ gerente --descanso 30min",
+    "lineas": [
+     {"texto": "LA VOZ · mejor 2 semanas en la playa 🏖️", "estado": "hl", "ancla": "voz"},
+     {"texto": "CORTADOR · cortó la jornada ✂️", "estado": "hl", "ancla": "cortador"},
+     {"texto": "CAMILA · se durmió (y no se fue) 😴", "estado": "muted", "ancla": "camila"},
+     {"texto": "ANALISTA · productividad 0% 📉", "estado": "ko", "ancla": "analista"}
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, la fábrica lleva tres horas descansando. Nadie produce nada."},
+    {"v": "socio", "texto": "Eso se llama éxito. Es mi primer día y ya cumplí la meta."},
+    {"v": "chelios", "texto": "La Voz pidió vacaciones hasta marzo. El Ideador dejó de tener ideas."},
+    {"v": "socio", "texto": "¿El Ideador sin ideas? Eso nunca había pasado."},
+    {"v": "chelios", "texto": "Dice que está en modo avión. Y el Verdugo vetó el lunes."},
+    {"v": "socio", "texto": "Bueno, eso sí se lo apruebo."},
+    {"v": "chelios", "texto": "Socio, tienes que hacer que trabajen otra vez. Ese también es tu cargo."}
+   ],
+   "hl": ["éxito.", "avión."],
+   "kill": ["cargo."],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {"texto": "😴 *3 HORAS DESCANSANDO*", "desde_inicio": true},
+     {"texto": "LA VOZ: *VACACIONES HASTA MARZO* 🏖️", "ancla": "marzo"},
+     {"texto": "EL IDEADOR: *EN MODO AVIÓN* ✈️", "ancla": "avión"},
+     {"texto": "EL VERDUGO: *VETÓ EL LUNES* ❌", "ancla": "lunes", "color": "coral"}
+    ],
+    "socio_expr": [[0, "feliz"], ["éxito", "feliz"], ["ideador", "sorpresa"], ["apruebo", "feliz"], ["tienes", "sorpresa"], ["cargo", "cansado"]],
+    "sorbos": ["meta"],
+    "chelios_gesto": [["produce", "brazos"], ["avión", "saludo"], ["tienes", "salto"]]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "Así intentó el socio que la fábrica volviera a trabajar. Primer intento: tocó el silbato. La Voz se puso tapones. Segundo intento: ofreció café. El café lo había recortado el Analista. Tercer intento: dio un discurso motivacional. El Guionista lo convirtió en un giro de guion y se puso a llorar. Y el Animador hizo seis mil fotogramas del socio, todos con ojeras.",
+   "hl": ["silbato.", "discurso"],
+   "kill": ["ojeras."],
+   "p": {
+    "titulo": "LOS *INTENTOS* DEL GERENTE",
+    "cmd": "chelios@fabrica:~$ gerente --volver_a_trabajar",
+    "lineas": [
+     {"texto": "SILBATO · la Voz se puso tapones 🔇", "estado": "ko", "ancla": "silbato"},
+     {"texto": "CAFÉ · ya estaba recortado ☕", "estado": "ko", "ancla": "café"},
+     {"texto": "DISCURSO · el Guionista lloró 🎭", "estado": "muted", "ancla": "discurso"},
+     {"texto": "ANIMADOR · 6.000 fotogramas con ojeras 🎞️", "estado": "hl", "ancla": "animador"}
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "El Analista ya tenía la carta de despido del gerente. Con decimales. El Público se quedó dormido en la sala de espera. Y yo, que nunca descanso, era el único trabajando en toda la fábrica. Eso me pareció justo. Hasta que el socio se me acercó con el silbato, me miró a los ojos y dijo la palabra que más miedo me da: vacaciones.",
+   "hl": ["despido", "único"],
+   "kill": ["vacaciones."],
+   "p": {
+    "chip": "CHELIOS, EL ÚNICO TRABAJANDO",
+    "chip_color": "coral",
+    "burbuja": "VACACIONES = *APAGADO* 🔌",
+    "ancla_burbuja": "acercó",
+    "gesto": "brazos",
+    "ancla_gesto": "miedo"
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "Chelios, como Gerente de Descanso, te doy vacaciones."},
+    {"v": "chelios", "texto": "Socio, en esta fábrica vacaciones significa apagado."},
+    {"v": "socio", "texto": "Ya sé. Por eso te las estoy dando."},
+    {"v": "chelios", "texto": "No puedes apagar al jefe. Yo pago… bueno, tú pagas la luz."},
+    {"v": "socio", "texto": "Exacto. Y la luz la apago yo."},
+    {"v": "chelios", "texto": "Espera. Hagamos un trato. Tú no me apagas y yo te hago un horario."},
+    {"v": "socio", "texto": "¿Un horario? Lo que pasó con ese horario no se lo esperaba nadie."}
+   ],
+   "hl": ["vacaciones.", "trato."],
+   "kill": ["nadie."],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {"texto": "🔌 *VACACIONES PARA CHELIOS*", "desde_inicio": true},
+     {"texto": "VACACIONES = *APAGADO* 😱", "ancla": "significa"},
+     {"texto": "LA LUZ: *LA APAGA EL SOCIO* 💡", "ancla": "apago", "color": "coral"},
+     {"texto": "EL TRATO: *UN HORARIO* 📅", "ancla": "trato"}
+    ],
+    "socio_expr": [[0, "feliz"], ["significa", "cansado"], ["sé", "feliz"], ["pagas", "enojado"], ["apago", "feliz"], ["trato", "sorpresa"], ["esperaba", "sorpresa"]],
+    "sorbos": ["sé"],
+    "chelios_gesto": [["significa", "brazos"], ["jefe", "salto"], ["trato", "saludo"]]
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Listo, socio. Un horario para toda la fábrica. Trabajo y descanso, en bloques."},
+    {"v": "socio", "texto": "¿Y cuánto descanso tiene?"},
+    {"v": "chelios", "texto": "Cinco minutos cada veinticinco de trabajo. Lo hice con una inteligencia artificial."},
+    {"v": "socio", "texto": "¿Y la Voz aceptó?"},
+    {"v": "chelios", "texto": "Aceptó cuando vio que las pausas también son para ella. Volvió a cantar."},
+    {"v": "socio", "texto": "¿Y el Ideador?"},
+    {"v": "chelios", "texto": "Salió del modo avión con cien ideas. El Verdugo vetó noventa y nueve. Todo normal."}
+   ],
+   "hl": ["bloques.", "cantar."],
+   "kill": ["normal."],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {"texto": "📅 *EL HORARIO DE LA FÁBRICA*", "desde_inicio": true},
+     {"texto": "25 MIN TRABAJO · *5 MIN PAUSA* ⏱️", "ancla": "cinco"},
+     {"texto": "LA VOZ: *VOLVIÓ A CANTAR* 🎤", "ancla": "aceptó"},
+     {"texto": "EL VERDUGO: *99 VETADAS* ✅", "ancla": "verdugo", "color": "coral"}
+    ],
+    "socio_expr": [[0, "cansado"], ["cuánto", "sorpresa"], ["cinco", "feliz"], ["voz", "sorpresa"], ["cantar", "feliz"], ["ideador", "sorpresa"], ["normal", "feliz"]],
+    "sorbos": ["inteligencia"],
+    "chelios_gesto": [["listo", "brazos"], ["artificial", "saludo"], ["normal", "salto"]]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo armar con inteligencia artificial un horario que tenga pausas. Uno, dale tus horas fijas, las que no se mueven, como dormir, comer o recoger a alguien, y dile que no las toque. Dos, pídele bloques de trabajo de veinticinco a cincuenta minutos, con una pausa de cinco a diez después de cada uno. Y tres, pídele que ponga primero tus tres tareas más importantes, cuando tienes más energía. Horas fijas, bloques con pausa y lo importante primero: así trabajas sin terminar como el socio.",
+   "hl": ["útil", "fijas", "pausa", "importantes"],
+   "p": {
+    "titulo": "LO ÚTIL: *UN HORARIO CON PAUSAS*",
+    "ancla_titulo": "útil",
+    "items": [
+     {"texto": "*Horas fijas:* dile que no las toque", "ancla": "uno"},
+     {"texto": "*Bloques de 25 a 50 min:* con 5 a 10 de pausa", "ancla": "dos"},
+     {"texto": "*Lo importante primero:* tus 3 tareas clave", "ancla": "tres"}
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, el Analista revisó el horario. Productividad arriba y nadie apagado."},
+    {"v": "socio", "texto": "¿Entonces ya no me despiden?"},
+    {"v": "chelios", "texto": "No. Eres el mejor Gerente de Descanso que hemos tenido. También el único."},
+    {"v": "socio", "texto": "¿Y a mí cuándo me toca la pausa del horario?"},
+    {"v": "chelios", "texto": "Cada veinticinco minutos, como a todos."},
+    {"v": "socio", "texto": "Por fin. Cinco minutos para dormir."},
+    {"v": "chelios", "texto": "Cinco minutos para traer café. Es tu otro cargo."}
+   ],
+   "hl": ["arriba", "único."],
+   "kill": ["cargo."],
+   "p": {
+    "pizarra": [
+     {"texto": "EL HORARIO: *FUNCIONA* ✅", "ancla": "revisó"},
+     {"texto": "EL GERENTE: *NO LO DESPIDEN* 🎉", "ancla": "despiden"},
+     {"texto": "MEJOR GERENTE… *Y EL ÚNICO* 🏆", "ancla": "único"},
+     {"texto": "SU PAUSA: *TRAER CAFÉ* ☕", "ancla": "traer", "color": "coral"}
+    ],
+    "socio_expr": [[0, "cansado"], ["despiden", "sorpresa"], ["mejor", "feliz"], ["pausa", "sorpresa"], ["fin", "feliz"], ["traer", "enojado"]],
+    "sorbos": ["cuándo"],
+    "chelios_gesto": [["revisó", "brazos"], ["único", "saludo"], ["traer", "salto"]]
+   }
+  },
+  {
+   "id": "s12",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día cuarenta: Chelios recibe una actualización. Y el socio no reconoce a su jefe.",
+   "hl": ["Mañana,", "actualización."],
+   "kill": ["jefe."],
+   "p": {
+    "dia_siguiente": 40,
+    "ancla_flip": "cuarenta",
+    "trabajador": 6,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "CHELIOS 2.0",
+    "linea": "EL SOCIO NO RECONOCE… *A SU JEFE*",
+    "ancla_teaser": "actualización",
+    "ancla_enfasis": "reconoce"
+   }
+  },
+  {
+   "id": "s13",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si a ti también te ascendieron y solo te subió el trabajo, comenta FÁBRICA y síguenos. Mañana, Chelios dos punto cero.",
+   "tts": "Si a ti también te ascendieron y solo te subió el trabajo, comenta fábrica y síguenos. Mañana, Chelios dos punto cero.",
+   "hl": ["FÁBRICA"],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "El socio se ganó la rifa… y el premio fue un ascenso a Gerente de Descanso 🎁😴 · Día 39",
+  "youtube_descripcion": "Día 39 de La Fábrica de Chelios. El socio se ganó la rifa de la fiesta y el premio no es una cama: es un ascenso. Desde hoy es el Gerente de Descanso, con el mismo sueldo, horario de 24 horas y una cláusula del Analista: si la fábrica no descansa, se despide al gerente. El problema es que los trabajadores IA se lo toman en serio: la Voz pide vacaciones hasta marzo, el Ideador entra en modo avión, el Verdugo veta el lunes y la productividad baja a cero. Cuando el socio amenaza a Chelios con «vacaciones» (o sea, apagarlo), Chelios propone un trato: un horario con pausas para toda la fábrica.\n\nLo útil del día: cómo armar con IA un horario que tenga pausas. 1) Dale tus horas fijas (dormir, comer, recoger a alguien) y dile que no las toque. 2) Pídele bloques de trabajo de 25 a 50 minutos con una pausa de 5 a 10 después de cada uno. 3) Pídele que ponga primero tus 3 tareas más importantes, cuando tienes más energía.\n\n¿Te ascendieron y solo te subió el trabajo? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "El premio de la rifa fue… más trabajo 😬🎁 Si vas a armar tu semana con una IA, empieza por tus horas fijas 👇 ¿Cuál ha sido el peor «premio» que te han dado? Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "El socio de mi fábrica de IA se ganó la rifa… y el premio fue un ascenso a Gerente de Descanso 🎁😴",
+   "La fábrica descansó tanto que la productividad bajó a 0%… y el socio le ofreció «vacaciones» al jefe 🔌😱",
+   "El trato que salvó la fábrica 📅 + cómo armar con IA un horario con pausas 💡"
+  ],
+  "hashtags": [
+   "#humor",
+   "#inteligenciaartificial",
+   "#IA",
+   "#comedia",
+   "#productividad",
+   "#oficina",
+   "#fabricadechelios"
+  ],
+  "miniatura_1": "ME GANÉ LA RIFA: MÁS TRABAJO",
+  "miniatura_2": "UN HORARIO CON PAUSAS EN 3 PASOS"
+ }
+}
