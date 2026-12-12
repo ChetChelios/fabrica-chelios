@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-024",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 24",
+  "titulo": "GTA 6: <i>letra pequeña</i>",
+  "subtitulo": "(del juego del año)",
+  "portada": "el récord que no fue",
+  "intro": {
+    "texto": "GTA seis ganó todo, pero hay letra pequeña. Cinco datos. Ojo con el cuatro: una pista escondida en un barco.",
+    "tts": "Yitiéi seis ganó todo, pero hay letra pequeña. Cinco datos. Ojo con el cuatro: una pista escondida en un barco."
+  },
+  "items": [
+    {
+      "etiqueta": "el discurso",
+      "estilo": "synth",
+      "texto": "Uno: el premio lo recibió Rob Nelson, jefe de Rockstar North. Su mensaje: la gente todavía quiere grandes juegos para un solo jugador.",
+      "tts": "Uno: el premio lo recibió Rob Nélson, jefe de Rókstar Nort. Su mensaje: la gente todavía quiere grandes juegos para un solo jugador.",
+      "card": {
+        "grande": "1 JUGADOR",
+        "linea": "ROB NELSON · ROCKSTAR NORTH",
+        "nota": "GamesRadar+ · 11 dic"
+      }
+    },
+    {
+      "etiqueta": "la letra pequeña",
+      "estilo": "neon",
+      "texto": "Dos: en una sola noche no batió el récord. Ganó ocho, y Clair Obscur ganó nueve el año pasado. El récord de GTA seis es el total: diez premios en la historia de la gala.",
+      "tts": "Dos: en una sola noche no batió el récord. Ganó ocho, y Cler Obscur ganó nueve el año pasado. El récord de Yitiéi seis es el total: diez premios en la historia de la gala.",
+      "card": {
+        "filas": [
+          {
+            "texto": "8 EN 1 NOCHE",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "RÉCORD: 9",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "10 EN TOTAL",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Dexerto · 11 dic"
+      }
+    },
+    {
+      "etiqueta": "otro premio",
+      "estilo": "synth",
+      "texto": "Tres: también ganó mejor juego del año en los premios de IGN, con más del cincuenta y cinco por ciento de los votos, y mejor acción y aventura.",
+      "tts": "Tres: también ganó mejor juego del año en los premios de Iyién, con más del cincuenta y cinco por ciento de los votos, y mejor acción y aventura.",
+      "card": {
+        "grande": "+55 %",
+        "linea": "IGN · MEJOR JUEGO 2026",
+        "nota": "EGW News · 9 dic"
+      }
+    },
+    {
+      "etiqueta": "la pista",
+      "estilo": "neon",
+      "texto": "Cuatro: en el barco Platypus cuatro, en Millport, hay un mapa de GTA cuatro con el número dos nueve cero cuatro dos ocho. Los fans creen que es el veintinueve de abril de dos mil veintiocho, los veinte años de GTA cuatro. Rockstar no ha anunciado nada.",
+      "tts": "Cuatro: en el barco Plátipus cuatro, en Milport, hay un mapa de Yitiéi cuatro con el número dos nueve cero cuatro dos ocho. Los fans creen que es el veintinueve de abril de dos mil veintiocho, los veinte años de Yitiéi cuatro. Rókstar no ha anunciado nada.",
+      "card": {
+        "filas": [
+          {
+            "texto": "PLATYPUS IV",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "290428",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "SOLO TEORÍA",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "PS LifeStyle · Dexerto · 10 dic"
+      }
+    },
+    {
+      "etiqueta": "esta semana",
+      "estilo": "synth",
+      "texto": "Y cinco: en GTA Online, hasta el dieciséis de diciembre, los saltos en paracaídas Junk Energy pagan cuádruple, y Project Overthrow triple.",
+      "tts": "Y cinco: en Yitiéi Online, hasta el dieciséis de diciembre, los saltos en paracaídas Yonk Énerlli pagan cuádruple, y Próyect Óverzrou triple.",
+      "card": {
+        "grande": "4X",
+        "linea": "GTA ONLINE · HASTA EL 16 DIC",
+        "nota": "Rockstar Newswire vía PCQuest · 10 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Cuenta como récord o no? Comenta GTA y sígueme.",
+    "tts": "¿Cuenta como récord o no? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "Rob Nelson, jefe de Rockstar North, recibió el premio a Juego del Año de The Game Awards 2026 y dijo que 'people still want great single-player experiences of all shapes and sizes': GamesRadar+ (11 dic 2026)",
+    "GTA VI ganó 8 premios en la gala de 2026; el récord de una sola edición es de Clair Obscur: Expedition 33 con 9 (2025), antes The Last of Us Part II con 7 (2020). Con Most Anticipated Game 2024 y 2025, GTA VI suma 10 premios en total: Dexerto (11 dic 2026)",
+    "IGN Awards 2026: GTA VI ganó Mejor juego de 2026 (más del 55 % de los votos) y Mejor acción-aventura (51,7 %): EGW News (9 dic 2026)",
+    "Easter egg en el carguero Platypus IV (Millport): referencia al mapa de GTA IV con el número 290428; la lectura '29 de abril de 2028' (20 años de GTA IV, lanzado el 29 abr 2008) es una teoría de fans, Rockstar no ha anunciado nada: PlayStation LifeStyle (10 dic 2026); Dexerto (dic 2026)",
+    "GTA Online, evento semanal del 10 al 16 dic 2026 (aviación): 4X GTA$ y RP en Junk Energy Skydives, 3X en Project Overthrow, 2X en ventas de Air Freight Cargo y otras; reto semanal de GTA$100.000: Rockstar Newswire vía PCQuest (10 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "GTA 6 NO batió el récord de una noche… pero sí el total 🏆 (ojo con el 4) #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (12 dic 2026). Sin spoilers. 1) El premio a Juego del Año en The Game Awards lo recibió Rob Nelson, jefe de Rockstar North: dijo que la gente todavía quiere grandes juegos para un jugador. 2) En una sola gala GTA 6 ganó 8 premios; el récord de una noche sigue siendo de Clair Obscur: Expedition 33, con 9 (2025). El récord de GTA 6 es el total: 10 premios contando Most Anticipated Game 2024 y 2025. 3) En los IGN Awards 2026 ganó Mejor juego (más del 55 % de los votos) y Mejor acción-aventura (51,7 %). 4) En el carguero Platypus IV, en Millport, hay una referencia al mapa de GTA IV con el número 290428; los fans creen que es el 29 de abril de 2028, los 20 años de GTA IV. Es teoría: Rockstar no ha anunciado nada. 5) En GTA Online, del 10 al 16 de diciembre, los Junk Energy Skydives pagan 4X GTA$ y RP y Project Overthrow 3X.\n\nFuentes: GamesRadar+ y Dexerto (11 dic), EGW News (9 dic), PlayStation LifeStyle (10 dic), Rockstar Newswire vía PCQuest (10 dic).\n\n¿Cuenta como récord o no? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "🏆 8 en una noche, 10 en total. ¿Cuenta como récord? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮☀️",
+    "tiktok": "GTA 6 NO batió el récord de una noche 👀 Ganó 8 (Clair Obscur tiene 9), pero suma 10 en total. Además: ganó en IGN, una pista de Liberty City en un barco y 4X en GTA Online esta semana. Sin spoilers. ¿Cuenta como récord?",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#TheGameAwards",
+      "#gaming",
+      "#noticiasgamer",
+      "#fabricadechelios"
+    ]
+  }
+}
