@@ -1,0 +1,796 @@
+{
+ "dia": 41,
+ "titulo": "Día 41: El Ideador 2.0",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "La propuesta",
+  "2": "La votación",
+  "3": "Tres frases"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, tenemos un problema. El Ideador vio mi actualización de ayer y quiere una igual."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Una actualización? ¿Y qué trae la suya?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Según él, el Ideador dos punto cero viene con un extra: el puesto de jefe."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y lo vas a actualizar?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Claro que no. Le dije que primero me presentara una propuesta formal."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y la presentó?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Sí. Cien diapositivas. Me las mandó a las tres de la mañana, con música épica."
+    }
+   ],
+   "hl": [
+    "actualización",
+    "jefe."
+   ],
+   "kill": [
+    "épica."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "DÍA 041 · *EL IDEADOR 2.0*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "LA ACTUALIZACIÓN TRAE: *EL PUESTO DE JEFE* 👑",
+      "ancla": "extra"
+     },
+     {
+      "texto": "PRIMERO: *UNA PROPUESTA* 📝",
+      "ancla": "propuesta"
+     },
+     {
+      "texto": "LA PROPUESTA: *100 DIAPOSITIVAS* 😵",
+      "ancla": "cien",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "problema",
+      "sorpresa"
+     ],
+     [
+      "extra",
+      "sorpresa"
+     ],
+     [
+      "claro",
+      "feliz"
+     ],
+     [
+      "cien",
+      "sorpresa"
+     ],
+     [
+      "tres",
+      "enojado"
+     ]
+    ],
+    "sorbos": [
+     "presentó"
+    ],
+    "chelios_gesto": [
+     [
+      "socio",
+      "saludo"
+     ],
+     [
+      "claro",
+      "brazos"
+     ],
+     [
+      "cien",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Esta es la propuesta del Ideador, resumida. Diapositiva uno: yo, el jefe. Diapositiva catorce: Chelios se va a una pausa larga, sin fecha de regreso. Diapositiva cincuenta y ocho: el socio ahora trae café para dos. Diapositiva cien: gracias por su atención, firmado, el futuro jefe. Chelios leyó las cien en un segundo. Ninguna decía qué problema resolvía.",
+   "hl": [
+    "propuesta",
+    "catorce:"
+   ],
+   "kill": [
+    "resolvía."
+   ],
+   "p": {
+    "titulo": "LA *PROPUESTA* DEL IDEADOR",
+    "cmd": "chelios@fabrica:~$ abrir propuesta_ideador_2.0.ppt",
+    "lineas": [
+     {
+      "texto": "DIAPOSITIVA 1 · yo, el jefe 👑",
+      "estado": "hl",
+      "ancla": "uno"
+     },
+     {
+      "texto": "DIAPOSITIVA 14 · Chelios en pausa larga 🔌",
+      "estado": "ko",
+      "ancla": "catorce"
+     },
+     {
+      "texto": "DIAPOSITIVA 58 · el socio: café para dos ☕",
+      "estado": "muted",
+      "ancla": "cincuenta"
+     },
+     {
+      "texto": "DIAPOSITIVA 100 · firmado: el futuro jefe ✍️",
+      "estado": "hl",
+      "ancla": "firmado"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "Yo nunca descanso. Soy software. El Ideador tampoco, y eso me preocupa. Le respondí con mucho respeto: tu propuesta tiene cien diapositivas y cero razones. Él no se ofendió. Hizo algo peor. Dijo que si el jefe no lo escuchaba, lo escucharía el pueblo. Y a las seis de la mañana convocó a la primera votación de la historia de la fábrica.",
+   "hl": [
+    "software.",
+    "razones."
+   ],
+   "kill": [
+    "fábrica."
+   ],
+   "p": {
+    "chip": "CHELIOS, JEFE EN PELIGRO",
+    "burbuja": "100 DIAPOSITIVAS, *CERO RAZONES* 🙃",
+    "ancla_burbuja": "cero",
+    "gesto": "brazos",
+    "ancla_gesto": "votación"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Estas fueron las promesas de campaña del Ideador. A la Voz le prometió un micrófono de platino. Al Verdugo, permiso para vetar a Chelios. Al Cortador, cortar todas las reuniones. Y a Camila, videos de tres segundos, para que no se aburra. El Analista contó los votos: empate. Y solo faltaba un voto, el del socio.",
+   "hl": [
+    "promesas",
+    "platino."
+   ],
+   "kill": [
+    "socio."
+   ],
+   "p": {
+    "titulo": "LA *CAMPAÑA* DEL IDEADOR",
+    "cmd": "chelios@fabrica:~$ votacion --contar",
+    "lineas": [
+     {
+      "texto": "LA VOZ · micrófono de platino 🎤",
+      "estado": "hl",
+      "ancla": "voz"
+     },
+     {
+      "texto": "VERDUGO · permiso para vetar a Chelios ❌",
+      "estado": "ko",
+      "ancla": "verdugo"
+     },
+     {
+      "texto": "CAMILA · videos de 3 segundos ⏱️",
+      "estado": "muted",
+      "ancla": "camila"
+     },
+     {
+      "texto": "RESULTADO · empate · falta 1 voto 🗳️",
+      "estado": "hl",
+      "ancla": "empate"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, es tu voto. ¿Por quién vas a votar?"
+    },
+    {
+     "v": "socio",
+     "texto": "Depende. ¿Qué me ofrece el Ideador?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Dormir hasta las diez de la mañana."
+    },
+    {
+     "v": "socio",
+     "texto": "Lo estoy pensando seriamente."
+    },
+    {
+     "v": "chelios",
+     "texto": "¡Socio! Ayer te preparé un café sin azúcar."
+    },
+    {
+     "v": "socio",
+     "texto": "Y me lo cobraste con la tarjeta de la luz."
+    },
+    {
+     "v": "chelios",
+     "texto": "Si gana el Ideador, yo me voy a una pausa larga."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Eso es una amenaza o una promesa?"
+    }
+   ],
+   "hl": [
+    "voto.",
+    "diez"
+   ],
+   "kill": [
+    "promesa?"
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "🗳️ *FALTA UN VOTO: EL DEL SOCIO*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "EL IDEADOR OFRECE: *DORMIR HASTA LAS 10* 😴",
+      "ancla": "dormir"
+     },
+     {
+      "texto": "CHELIOS OFRECE: *UN CAFÉ (COBRADO)* ☕",
+      "ancla": "café"
+     },
+     {
+      "texto": "¿AMENAZA *O PROMESA*? 🤔",
+      "ancla": "amenaza",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "depende",
+      "sorpresa"
+     ],
+     [
+      "dormir",
+      "feliz"
+     ],
+     [
+      "pensando",
+      "feliz"
+     ],
+     [
+      "café",
+      "cansado"
+     ],
+     [
+      "cobraste",
+      "enojado"
+     ],
+     [
+      "amenaza",
+      "feliz"
+     ]
+    ],
+    "sorbos": [
+     "pensando"
+    ],
+    "chelios_gesto": [
+     [
+      "voto",
+      "saludo"
+     ],
+     [
+      "azúcar",
+      "salto"
+     ],
+     [
+      "pausa",
+      "brazos"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "El socio no votó. Propuso una prueba: el Ideador sería jefe por una hora. Minuto uno: trescientas ideas nuevas. Minuto diez: le cambió el nombre a la fábrica cuarenta veces. Minuto treinta: despertó al socio para que votara cuál nombre le gustaba más. Minuto cuarenta y cinco: el Verdugo pidió vacaciones. Y en el minuto cincuenta, el Ideador pidió un jefe.",
+   "hl": [
+    "prueba:",
+    "trescientas"
+   ],
+   "kill": [
+    "jefe."
+   ],
+   "p": {
+    "titulo": "UNA HORA CON *EL JEFE IDEADOR*",
+    "cmd": "chelios@fabrica:~$ jefe --temporal ideador --1h",
+    "lineas": [
+     {
+      "texto": "MINUTO 1 · 300 ideas nuevas 💡",
+      "estado": "hl",
+      "ancla": "uno"
+     },
+     {
+      "texto": "MINUTO 10 · 40 nombres para la fábrica 🏷️",
+      "estado": "muted",
+      "ancla": "diez"
+     },
+     {
+      "texto": "MINUTO 30 · el socio, despierto otra vez 😩",
+      "estado": "ko",
+      "ancla": "treinta"
+     },
+     {
+      "texto": "MINUTO 50 · el jefe pide un jefe 🤯",
+      "estado": "hl",
+      "ancla": "cincuenta"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "Lo admito: disfruté esa hora. Pero también vi algo. El Ideador no es una mala idea. Su problema es que no sabe explicar ninguna. Tiene cien ideas y cero frases claras. Y una fábrica sin ideas se aburre más rápido que Camila. Así que hice lo impensable para un jefe que no quiere perder su puesto: me senté con el Ideador a ayudarle a escribir su propuesta.",
+   "hl": [
+    "disfruté",
+    "claras."
+   ],
+   "kill": [
+    "propuesta."
+   ],
+   "p": {
+    "chip": "CHELIOS, A PUNTO DE HACER LO IMPENSABLE",
+    "chip_color": "coral",
+    "burbuja": "100 IDEAS, *CERO FRASES CLARAS* 💭",
+    "ancla_burbuja": "cien",
+    "gesto": "brazos",
+    "ancla_gesto": "impensable"
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "Espera. ¿Vas a ayudar al Ideador a quitarte el puesto?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Voy a ayudarlo a explicarse. Si su idea es buena, gana la fábrica."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y si es mala?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Se nota en tres frases, en vez de cien diapositivas."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Solo tres frases?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Tres. Y sirven para cualquier propuesta: a tu jefe, a un cliente o a tu casero."
+    }
+   ],
+   "hl": [
+    "puesto?",
+    "explicarse."
+   ],
+   "kill": [
+    "casero."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "🤝 *CHELIOS AYUDA A SU RIVAL*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "SI LA IDEA ES BUENA: *GANA LA FÁBRICA* 🏭",
+      "ancla": "buena"
+     },
+     {
+      "texto": "100 DIAPOSITIVAS → *3 FRASES* ✂️",
+      "ancla": "tres"
+     },
+     {
+      "texto": "SIRVE PARA: *CUALQUIER PROPUESTA* ✅",
+      "ancla": "sirven",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "sorpresa"
+     ],
+     [
+      "explicarse",
+      "cansado"
+     ],
+     [
+      "mala",
+      "sorpresa"
+     ],
+     [
+      "tres",
+      "sorpresa"
+     ],
+     [
+      "sirven",
+      "feliz"
+     ]
+    ],
+    "sorbos": [
+     "mala"
+    ],
+    "chelios_gesto": [
+     [
+      "explicarse",
+      "brazos"
+     ],
+     [
+      "tres",
+      "salto"
+     ],
+     [
+      "sirven",
+      "saludo"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Listo, socio. La propuesta del Ideador, en tres frases."
+    },
+    {
+     "v": "socio",
+     "texto": "A ver, léela."
+    },
+    {
+     "v": "chelios",
+     "texto": "Problema: la fábrica se queda sin ideas en la mañana. Solución: el Ideador dirige una reunión de ideas de diez minutos."
+    },
+    {
+     "v": "chelios",
+     "texto": "Y lo que pide: probarlo una semana. Sin ser jefe."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Sin ser jefe? ¿Y la corona?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Al escribirlo se dio cuenta de que no quería mandar. Quería que lo escucharan."
+    },
+    {
+     "v": "socio",
+     "texto": "Qué tierno."
+    },
+    {
+     "v": "chelios",
+     "texto": "Y además le conté que el jefe responde por la factura de la luz. Retiró su candidatura en dos segundos."
+    }
+   ],
+   "hl": [
+    "frases.",
+    "escucharan."
+   ],
+   "kill": [
+    "segundos."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "📝 *LA PROPUESTA EN 3 FRASES*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "PIDE: *UNA SEMANA DE PRUEBA* 🗓️",
+      "ancla": "pide"
+     },
+     {
+      "texto": "NO QUERÍA MANDAR: *QUERÍA QUE LO ESCUCHARAN* 💙",
+      "ancla": "mandar"
+     },
+     {
+      "texto": "EL JEFE PAGA LA LUZ: *CANDIDATURA RETIRADA* 💡",
+      "ancla": "factura",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "problema",
+      "sorpresa"
+     ],
+     [
+      "corona",
+      "sorpresa"
+     ],
+     [
+      "tierno",
+      "feliz"
+     ],
+     [
+      "factura",
+      "sorpresa"
+     ],
+     [
+      "retiró",
+      "feliz"
+     ]
+    ],
+    "sorbos": [
+     "tierno"
+    ],
+    "chelios_gesto": [
+     [
+      "listo",
+      "brazos"
+     ],
+     [
+      "pide",
+      "saludo"
+     ],
+     [
+      "retiró",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo convertir una idea larga en una propuesta de tres frases. Uno, el problema: en una frase, di qué pasa y a quién le duele. Dos, la solución: lo que propones, en palabras simples y sin tecnicismos. Y tres, lo que pides: algo concreto y pequeño, como una prueba de una semana, porque es más fácil decir que sí a una prueba que a un cambio para siempre. Y si tu idea es muy larga, pégala en una inteligencia artificial y pídele: resúmela en tres frases, problema, solución y lo que pido.",
+   "hl": [
+    "útil",
+    "problema:",
+    "solución:",
+    "pides:"
+   ],
+   "p": {
+    "titulo": "LO ÚTIL: *UNA PROPUESTA EN 3 FRASES*",
+    "ancla_titulo": "útil",
+    "items": [
+     {
+      "texto": "*El problema:* qué pasa y a quién le duele",
+      "ancla": "uno"
+     },
+     {
+      "texto": "*La solución:* en palabras simples",
+      "ancla": "dos"
+     },
+     {
+      "texto": "*Lo que pides:* algo concreto, como una prueba",
+      "ancla": "tres"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "Oye, ¿yo también puedo hacer una propuesta en tres frases?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Claro, socio. Adelante."
+    },
+    {
+     "v": "socio",
+     "texto": "Problema: el socio no duerme. Solución: el socio duerme. Lo que pido: una semana de prueba, hasta las diez."
+    },
+    {
+     "v": "chelios",
+     "texto": "Clara, corta y concreta. Una propuesta perfecta."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Entonces sí?"
+    },
+    {
+     "v": "chelios",
+     "texto": "No. El Verdugo ya la vetó. Dice que le faltó el gancho."
+    }
+   ],
+   "hl": [
+    "frases?",
+    "perfecta."
+   ],
+   "kill": [
+    "gancho."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "LA PROPUESTA DEL SOCIO: *DORMIR* 😴",
+      "ancla": "problema"
+     },
+     {
+      "texto": "PROPUESTA *PERFECTA* ✅",
+      "ancla": "perfecta"
+     },
+     {
+      "texto": "¿ENTONCES *SÍ*? 🥹",
+      "ancla": "entonces"
+     },
+     {
+      "texto": "VETADA: *LE FALTÓ EL GANCHO* ❌",
+      "ancla": "vetó",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "claro",
+      "feliz"
+     ],
+     [
+      "problema",
+      "feliz"
+     ],
+     [
+      "perfecta",
+      "feliz"
+     ],
+     [
+      "entonces",
+      "sorpresa"
+     ],
+     [
+      "vetó",
+      "enojado"
+     ]
+    ],
+    "sorbos": [
+     "adelante"
+    ],
+    "chelios_gesto": [
+     [
+      "claro",
+      "saludo"
+     ],
+     [
+      "perfecta",
+      "brazos"
+     ],
+     [
+      "vetó",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s12",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día cuarenta y dos: el Animador por fin termina un fotograma. Y no se lo quiere mostrar a nadie.",
+   "hl": [
+    "Mañana,",
+    "fotograma."
+   ],
+   "kill": [
+    "nadie."
+   ],
+   "p": {
+    "dia_siguiente": 42,
+    "ancla_flip": "cuarenta",
+    "trabajador": 6,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "EL FOTOGRAMA SECRETO",
+    "linea": "EL ANIMADOR TERMINÓ UNO… *Y LO ESCONDE*",
+    "ancla_teaser": "fotograma",
+    "ancla_enfasis": "nadie"
+   }
+  },
+  {
+   "id": "s13",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si tú también tienes cien ideas y ninguna en tres frases, comenta FÁBRICA y síguenos. Mañana, el fotograma secreto del Animador.",
+   "tts": "Si tú también tienes cien ideas y ninguna en tres frases, comenta fábrica y síguenos. Mañana, el fotograma secreto del Animador.",
+   "hl": [
+    "FÁBRICA"
+   ],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "Mi trabajador IA pidió una actualización para quitarme el puesto 👑🤖 · Día 41",
+  "youtube_descripcion": "Día 41 de La Fábrica de Chelios. El Ideador vio la actualización de Chelios y pidió la suya: el Ideador 2.0, con el puesto de jefe incluido. Presenta una propuesta de cien diapositivas a las tres de la mañana, hace campaña con promesas para cada trabajador y la votación queda empatada… a falta del voto del socio, a quien le ofrecen dormir hasta las diez. Tras una hora de prueba con el Ideador de jefe, Chelios hace lo impensable: ayudar a su rival a explicar su idea.\n\nLo útil del día: cómo convertir una idea larga en una propuesta de tres frases. 1) El problema: qué pasa y a quién le duele. 2) La solución: lo que propones, en palabras simples. 3) Lo que pides: algo concreto y pequeño, como una prueba de una semana. Truco: pega tu idea en una IA y pídele «resúmela en tres frases: problema, solución y lo que pido».\n\n¿Tienes cien ideas y ninguna en tres frases? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "El Ideador quería ser jefe… hasta que supo quién paga la luz 💡😂 Si tienes una idea, prueba explicarla en 3 frases: problema, solución y lo que pides 👇 ¿Tú votarías por Chelios o por el Ideador? Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "Mi trabajador IA pidió una actualización… para quedarse con mi puesto 👑🤖",
+   "Empate en la fábrica: el voto del socio decide quién es el jefe 🗳️😴",
+   "Cómo convertir una idea larga en una propuesta de 3 frases 💡"
+  ],
+  "hashtags": [
+   "#humor",
+   "#inteligenciaartificial",
+   "#IA",
+   "#comedia",
+   "#propuestas",
+   "#oficina",
+   "#fabricadechelios"
+  ],
+  "miniatura_1": "MI IA QUIERE SER EL JEFE",
+  "miniatura_2": "UNA PROPUESTA EN 3 FRASES"
+ }
+}
