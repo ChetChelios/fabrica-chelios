@@ -1,0 +1,107 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-025",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 25",
+  "titulo": "GTA 6 <i>perdió</i> un récord",
+  "subtitulo": "(una semana después del premio)",
+  "portada": "bajó de 99 a 98",
+  "intro": {
+    "texto": "GTA seis ganó el juego del año, pero acaba de perder un récord. Cinco datos. Ojo con el tres.",
+    "tts": "Yitiéi seis ganó el juego del año, pero acaba de perder un récord. Cinco datos. Ojo con el tres."
+  },
+  "items": [
+    {
+      "etiqueta": "lo más buscado",
+      "estilo": "synth",
+      "texto": "Uno: Google publicó su resumen del año, y GTA seis es el juego número uno en tendencia de dos mil veintiséis.",
+      "tts": "Uno: Gúgol publicó su resumen del año, y Yitiéi seis es el juego número uno en tendencia de dos mil veintiséis.",
+      "card": {
+        "grande": "#1",
+        "linea": "GOOGLE · JUEGOS EN TENDENCIA 2026",
+        "nota": "LevelUp · 9 dic · Android Authority"
+      }
+    },
+    {
+      "etiqueta": "la música",
+      "estilo": "neon",
+      "texto": "Dos: ya salió la banda sonora original de Justice. Son cincuenta y un temas: más de tres horas de música.",
+      "tts": "Dos: ya salió la banda sonora original de Yustís. Son cincuenta y un temas: más de tres horas de música.",
+      "card": {
+        "filas": [
+          {"texto": "51 TEMAS", "color": "#45E3FF"},
+          {"texto": "3 H 20 MIN", "color": "#FF4FD8"},
+          {"texto": "DESDE EL 11 DIC", "color": "#5BE75B"}
+        ],
+        "nota": "Rockstar · 11 dic"
+      }
+    },
+    {
+      "etiqueta": "el récord perdido",
+      "estilo": "synth",
+      "texto": "Tres: en Metacritic bajó de noventa y nueve a noventa y ocho por una nueva reseña de setenta. Ocarina of Time vuelve a ser el juego mejor calificado de la historia.",
+      "tts": "Tres: en Metacritic bajó de noventa y nueve a noventa y ocho por una nueva reseña de setenta. Ocarina of Taim vuelve a ser el juego mejor calificado de la historia.",
+      "card": {
+        "grande": "99 → 98",
+        "linea": "METASCORE · OCARINA RECUPERA EL #1",
+        "nota": "LevelUp · 11 dic"
+      }
+    },
+    {
+      "etiqueta": "prohibido",
+      "estilo": "neon",
+      "texto": "Cuatro: Irak prohibió el juego. Las tiendas que lo sigan vendiendo pueden pagar treinta millones de dinares de multa, unos veinte mil dólares.",
+      "tts": "Cuatro: Irak prohibió el juego. Las tiendas que lo sigan vendiendo pueden pagar treinta millones de dinares de multa, unos veinte mil dólares.",
+      "card": {
+        "filas": [
+          {"texto": "IRAK", "color": "#45E3FF"},
+          {"texto": "30 M DINARES", "color": "#FF4FD8"},
+          {"texto": "≈ 20.000 USD", "color": "#5BE75B"}
+        ],
+        "nota": "Al Jazeera · 10 dic"
+      }
+    },
+    {
+      "etiqueta": "la radio",
+      "estilo": "synth",
+      "texto": "Y cinco: Kerry King, de Slayer, conduce la emisora de metal, The Chamber, ciento seis punto seis. Contó que rechazó canciones que le propuso Rockstar porque odiaba a esas bandas.",
+      "tts": "Y cinco: Kerri King, de Sléyer, conduce la emisora de metal, De Chéimber, ciento seis punto seis. Contó que rechazó canciones que le propuso Rókstar porque odiaba a esas bandas.",
+      "card": {
+        "grande": "106.6",
+        "linea": "THE CHAMBER · KERRY KING VETÓ BANDAS",
+        "nota": "Dexerto · 10 dic · Louder · 11 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Noventa y ocho es injusto? Comenta GTA y sígueme.",
+    "tts": "¿Noventa y ocho es injusto? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "Google Year in Search 2026: Grand Theft Auto VI encabeza la lista de juegos en tendencia del año: LevelUp (9 dic 2026); Android Authority (dic 2026)",
+    "Grand Theft Auto VI: Original Score by Justice salió el 11 dic 2026 en streaming, CD y vinilo; la edición digital tiene 51 temas y dura 3 h 20 min: Rockstar Newswire (11 dic 2026); Karlobag.eu (11 dic 2026)",
+    "El Metascore de GTA VI bajó de 99 a 98 tras una reseña de 70/100 de The Jimquisition; The Legend of Zelda: Ocarina of Time (99) recupera el primer puesto: LevelUp (11 dic 2026)",
+    "La Comisión de Comunicaciones y Medios de Irak prohibió GTA VI; quien lo siga vendiendo o distribuyendo se expone a multas de 30 millones de dinares iraquíes (unos 20.000 dólares): Al Jazeera, con INA y Anadolu (10 dic 2026)",
+    "Kerry King, que conduce con Tom Araya la emisora de metal The Chamber 106.6, dijo que rechazó varias canciones propuestas por Rockstar porque odiaba a esas bandas, y que hubo varias idas y vueltas hasta la lista final: Dexerto (10 dic 2026); Louder (11 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "GTA 6 perdió el récord de Metacritic 😳 (99 → 98) y 4 datos más #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (13 dic 2026). Sin spoilers. 1) Google publicó su Year in Search 2026: GTA 6 es el juego número uno en tendencia del año. 2) Ya salió Grand Theft Auto VI: Original Score by Justice (11 dic): 51 temas en digital, unas 3 horas y 20 minutos, en streaming, CD y vinilo. 3) En Metacritic, GTA 6 bajó de 99 a 98 tras una nueva reseña de 70/100 (The Jimquisition); Zelda: Ocarina of Time vuelve a ser el juego mejor calificado. 4) Irak prohibió GTA 6: quien lo siga vendiendo puede recibir multas de 30 millones de dinares (unos 20.000 dólares). 5) Kerry King, de Slayer, que conduce con Tom Araya la emisora de metal The Chamber 106.6, contó que rechazó canciones que le propuso Rockstar porque odiaba a esas bandas.\n\nFuentes: LevelUp (9 y 11 dic), Android Authority (dic), Rockstar Newswire y Karlobag (11 dic), Al Jazeera (10 dic), Dexerto (10 dic) y Louder (11 dic).\n\n¿98 es injusto? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "📉 De 99 a 98 por una sola reseña. ¿Es injusto? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮☀️",
+    "tiktok": "GTA 6 perdió el récord de Metacritic 😳 Bajó de 99 a 98 y Ocarina of Time recupera el #1. Además: #1 en tendencias de Google 2026, la banda sonora de Justice (51 temas), Irak lo prohibió y Kerry King vetó bandas de su radio. Sin spoilers. ¿98 es injusto?",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#Metacritic",
+      "#gaming",
+      "#noticiasgamer",
+      "#fabricadechelios"
+    ]
+  }
+}
