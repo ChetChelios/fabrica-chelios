@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-026",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 26",
+  "titulo": "GTA 6: <i>baneados</i> por un logro",
+  "subtitulo": "(Microsoft admitió el error)",
+  "portada": "un logro = suspensión",
+  "intro": {
+    "texto": "En Xbox suspendieron cuentas por un logro de GTA seis. Cinco datos. Ojo con el tres.",
+    "tts": "En Equisbox suspendieron cuentas por un logro de Yitiéi seis. Cinco datos. Ojo con el tres."
+  },
+  "items": [
+    {
+      "etiqueta": "lo destronaron",
+      "estilo": "synth",
+      "texto": "Uno: el álbum de GTA seis duró dos semanas número uno en Billboard. Ya bajó al dos, y lo sacó Don Toliver, que canta en ese mismo álbum.",
+      "tts": "Uno: el álbum de Yitiéi seis duró dos semanas número uno en Bílbord. Ya bajó al dos, y lo sacó Don Tóliver, que canta en ese mismo álbum.",
+      "card": {
+        "grande": "#1 → #2",
+        "linea": "BILLBOARD 200 · LO SACÓ DON TOLIVER",
+        "nota": "Billboard vía Yahoo · 13 dic"
+      }
+    },
+    {
+      "etiqueta": "el vetado",
+      "estilo": "neon",
+      "texto": "Dos: el cantante de Avenged Sevenfold dio a entender que Kerry King los dejó por fuera de la radio de metal. Y dijo que ya les habían pagado por su música.",
+      "tts": "Dos: el cantante de Avényed Sévenfold dio a entender que Kerri King los dejó por fuera de la radio de metal. Y dijo que ya les habían pagado por su música.",
+      "card": {
+        "filas": [
+          {
+            "texto": "AVENGED SEVENFOLD",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "FUERA DE LA RADIO",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "YA COBRARON",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Louder · 13 dic"
+      }
+    },
+    {
+      "etiqueta": "baneados",
+      "estilo": "synth",
+      "texto": "Tres: Xbox suspendió cuentas por desbloquear un logro del juego que tiene groserías en el nombre. Microsoft admitió el error y está quitando las suspensiones.",
+      "tts": "Tres: Equisbox suspendió cuentas por desbloquear un logro del juego que tiene groserías en el nombre. Máicrosoft admitió el error y está quitando las suspensiones.",
+      "card": {
+        "grande": "BANEO",
+        "linea": "XBOX · UN LOGRO CON GROSERÍAS",
+        "nota": "Windows Central · 14 dic"
+      }
+    },
+    {
+      "etiqueta": "modo psycho",
+      "estilo": "neon",
+      "texto": "Cuatro: un jugador mostró que si Jason maltrata animales frente a Lucia, el juego lo marca como psycho y ella se va. Hay que volver a llamarla.",
+      "tts": "Cuatro: un jugador mostró que si Yéison maltrata animales frente a Lucía, el juego lo marca como sáico y ella se va. Hay que volver a llamarla.",
+      "card": {
+        "filas": [
+          {
+            "texto": "MODO PSYCHO",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "LUCIA SE VA",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "REAGRUPAR",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "VGTimes · 14 dic"
+      }
+    },
+    {
+      "etiqueta": "indultados",
+      "estilo": "synth",
+      "texto": "Y cinco: en Miami indultaron dos cerdos de Navidad llamados Jason y Lucia. La alcaldesa prometió que vivirán con cero estrellas de búsqueda.",
+      "tts": "Y cinco: en Máiami indultaron dos cerdos de Navidad llamados Yéison y Lucía. La alcaldesa prometió que vivirán con cero estrellas de búsqueda.",
+      "card": {
+        "grande": "0 ESTRELLAS",
+        "linea": "2 CERDOS INDULTADOS",
+        "nota": "WLRN · 9 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Te llegó un baneo? Comenta GTA y sígueme.",
+    "tts": "¿Te llegó un baneo? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "Grand Theft Auto VI: The Album bajó al n.º 2 del Billboard 200 en su tercera semana (82.000 unidades, −25 %), tras dos semanas en el n.º 1; lo superó 'Nitrous' de Don Toliver (207.000 unidades), que participa en el álbum de GTA VI con 'Let's Rock' y 'TF?': Billboard vía Yahoo Entertainment (13 dic 2026); Ratings Game Music (13 dic 2026); Complex (lista de canciones)",
+    "M. Shadows (Avenged Sevenfold), preguntado si Kerry King fue la razón de que la banda no esté en GTA VI, respondió 'Basically' y añadió 'We were paid for music and likeness yet it hasn't shown up yet'; Kerry King había dicho a RadioacktivaColombia que rechazó canciones de bandas que odia para The Chamber: Louder / Metal Hammer (13 dic 2026); NME (dic 2026)",
+    "Xbox suspendió cuentas que desbloquearon un logro de GTA VI con groserías en el nombre; un portavoz de Microsoft dijo que 'some Xbox accounts were incorrectly suspended', que ya se aplicó un arreglo y que se están retirando las suspensiones: Windows Central (14 dic 2026); VideoCardz (dic 2026)",
+    "En un clip de NikTek en X, tras maltratar animales frente a Lucia, el juego muestra 'Jason is now psycho. Refrain from further acts of extreme violence to recover', Lucia se va y aparece la opción 'Regroup'; Rockstar no lo ha comentado: VGTimes (14 dic 2026)",
+    "La alcaldesa de Miami-Dade, Daniella Levine Cava, indultó en el noveno indulto anual a dos cerdos llamados Jason y Lucia ('Grand Theft Lechón', Latin Café 2000) y dijo que vivirán 'with zero wanted stars': WLRN (9 dic 2026); VGTimes (12 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "Xbox baneó jugadores de GTA 6 por un logro 😳 y 4 datos más #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (14 dic 2026). Sin spoilers. 1) GTA VI: The Album duró dos semanas como n.º 1 del Billboard 200 y ya bajó al n.º 2: lo superó 'Nitrous' de Don Toliver, que canta en el mismo álbum. 2) M. Shadows, de Avenged Sevenfold, dio a entender que Kerry King los dejó fuera de la radio de metal The Chamber, y dijo que ya les habían pagado por su música e imagen. 3) Xbox suspendió cuentas por desbloquear un logro de GTA 6 con groserías en el nombre; Microsoft admitió el error y está retirando las suspensiones. 4) Un jugador mostró que si Jason maltrata animales frente a Lucia, el juego lo marca como 'psycho' y ella se va hasta que la vuelves a llamar. 5) En Miami indultaron dos cerdos de Navidad llamados Jason y Lucia: vivirán 'con cero estrellas de búsqueda'.\n\n¿Te llegó un baneo? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "🚫 Baneados por un logro… ¿te pasó a ti? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮☀️",
+    "tiktok": "Xbox suspendió cuentas de GTA 6 por un logro con groserías 😳 Microsoft ya admitió el error. Además: el álbum perdió el #1 de Billboard (contra Don Toliver, que canta en él), Avenged Sevenfold acusa a Kerry King, el modo 'psycho' de Jason y dos cerditos indultados en Miami. Sin spoilers. ¿Te llegó un baneo?",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#Xbox",
+      "#gaming",
+      "#noticiasgamer",
+      "#fabricadechelios"
+    ]
+  }
+}
