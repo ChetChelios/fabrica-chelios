@@ -1,0 +1,780 @@
+{
+ "dia": 42,
+ "titulo": "Día 42: El fotograma secreto",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "El fotograma escondido",
+  "2": "Los pedazos",
+  "3": "Una sola pregunta"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, tenemos un problema. El Animador por fin terminó un fotograma."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Uno? ¿Después de cuántos?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Seis mil intentos. Y ahora no se lo quiere mostrar a nadie."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Ni a ti, que eres el jefe?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Ni a mí. Lo guardó en una carpeta con contraseña."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y cuál es la contraseña?"
+    },
+    {
+     "v": "chelios",
+     "texto": "No sé. Pero la carpeta se llama: no abrir, no está listo, versión final final."
+    }
+   ],
+   "hl": [
+    "fotograma.",
+    "mil"
+   ],
+   "kill": [
+    "final."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "DÍA 042 · *EL FOTOGRAMA SECRETO*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "6.000 INTENTOS → *1 FOTOGRAMA* 🎞️",
+      "ancla": "seis"
+     },
+     {
+      "texto": "GUARDADO: *CON CONTRASEÑA* 🔒",
+      "ancla": "guardó"
+     },
+     {
+      "texto": "CARPETA: *NO_ABRIR_FINAL_FINAL* 😵",
+      "ancla": "llama",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "problema",
+      "sorpresa"
+     ],
+     [
+      "seis",
+      "sorpresa"
+     ],
+     [
+      "jefe",
+      "feliz"
+     ],
+     [
+      "cuál",
+      "sorpresa"
+     ],
+     [
+      "llama",
+      "cansado"
+     ]
+    ],
+    "sorbos": [
+     "cuál"
+    ],
+    "chelios_gesto": [
+     [
+      "socio",
+      "saludo"
+     ],
+     [
+      "seis",
+      "salto"
+     ],
+     [
+      "llama",
+      "brazos"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Chelios revisó el registro del Animador. Intento uno: muy oscuro. Intento cuatro mil: el sol de Chelios salió con cara de lunes. Intento seis mil: terminado. Y justo debajo, una última línea: no se lo muestres a nadie, van a decir que está feo.",
+   "hl": [
+    "registro",
+    "oscuro."
+   ],
+   "kill": [
+    "feo."
+   ],
+   "p": {
+    "titulo": "EL *REGISTRO* DEL ANIMADOR",
+    "cmd": "chelios@fabrica:~$ cat animador/registro.log",
+    "lineas": [
+     {
+      "texto": "INTENTO 1 · muy oscuro 🌑",
+      "estado": "muted",
+      "ancla": "uno"
+     },
+     {
+      "texto": "INTENTO 4.000 · Chelios con cara de lunes 😑",
+      "estado": "ko",
+      "ancla": "cuatro"
+     },
+     {
+      "texto": "INTENTO 6.000 · TERMINADO ✅",
+      "estado": "hl",
+      "ancla": "seis"
+     },
+     {
+      "texto": "NOTA · no lo muestres, van a decir que está feo 🙈",
+      "estado": "hl",
+      "ancla": "última"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "Yo nunca descanso. Soy software. Y tampoco escondo nada, salvo la factura de la luz. Le pregunté al Animador por qué lo escondía. Me dijo: si nadie lo ve, nadie lo puede criticar. Es una lógica perfecta. También es la razón por la que lleva seis mil intentos sin mostrar un solo video. Le di hasta el mediodía para enseñarlo. Y a las once y cincuenta y nueve, el fotograma desapareció.",
+   "hl": [
+    "software.",
+    "perfecta."
+   ],
+   "kill": [
+    "desapareció."
+   ],
+   "p": {
+    "chip": "CHELIOS, DETECTIVE DE FOTOGRAMAS",
+    "burbuja": "SI NADIE LO VE, *NADIE LO CRITICA* 🙈",
+    "ancla_burbuja": "nadie",
+    "gesto": "brazos",
+    "ancla_gesto": "desapareció"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Estos fueron los sospechosos. El Ideador, que tenía cien teorías sobre qué mostraba el fotograma. El Verdugo, que ya había preparado su sello de vetada, por si acaso. El Cortador, que fue visto cerca de la carpeta con unas tijeras. Y el Público, que quería verlo primero. El Analista revisó las cámaras: el fotograma no salió de la fábrica. Seguía adentro. Y alguien lo tenía.",
+   "hl": [
+    "sospechosos.",
+    "teorías"
+   ],
+   "kill": [
+    "tenía."
+   ],
+   "p": {
+    "titulo": "LOS *SOSPECHOSOS*",
+    "cmd": "chelios@fabrica:~$ buscar --fotograma perdido",
+    "lineas": [
+     {
+      "texto": "IDEADOR · 100 teorías 💡",
+      "estado": "muted",
+      "ancla": "ideador"
+     },
+     {
+      "texto": "VERDUGO · sello listo, por si acaso ❌",
+      "estado": "ko",
+      "ancla": "verdugo"
+     },
+     {
+      "texto": "CORTADOR · visto con tijeras ✂️",
+      "estado": "hl",
+      "ancla": "cortador"
+     },
+     {
+      "texto": "CÁMARAS · el fotograma sigue adentro 📹",
+      "estado": "hl",
+      "ancla": "cámaras"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "Chelios, ¿por qué hay un pedazo de dibujo pegado en mi taza?"
+    },
+    {
+     "v": "chelios",
+     "texto": "¡Socio! Ese es un pedazo del fotograma secreto."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Un pedazo? ¿Cómo que un pedazo?"
+    },
+    {
+     "v": "chelios",
+     "texto": "El Cortador lo encontró y lo cortó en ocho partes. Una para cada trabajador."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y por qué hizo eso?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Dice que así nadie ve el fotograma completo, y nadie lo critica."
+    },
+    {
+     "v": "socio",
+     "texto": "Eso es lo más tierno y lo más inútil que he oído hoy."
+    },
+    {
+     "v": "chelios",
+     "texto": "Son las cinco de la mañana. Aún tienes tiempo de oír cosas peores."
+    }
+   ],
+   "hl": [
+    "taza?",
+    "ocho"
+   ],
+   "kill": [
+    "peores."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "🧩 *EL FOTOGRAMA, EN 8 PEDAZOS*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "UN PEDAZO: *EN LA TAZA DEL SOCIO* ☕",
+      "ancla": "secreto"
+     },
+     {
+      "texto": "EL CORTADOR: *LO CORTÓ EN 8* ✂️",
+      "ancla": "cortador"
+     },
+     {
+      "texto": "TIERNO *E INÚTIL* 🙃",
+      "ancla": "tierno",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "sorpresa"
+     ],
+     [
+      "cómo",
+      "enojado"
+     ],
+     [
+      "cortador",
+      "sorpresa"
+     ],
+     [
+      "tierno",
+      "feliz"
+     ],
+     [
+      "peores",
+      "cansado"
+     ]
+    ],
+    "sorbos": [
+     "hizo"
+    ],
+    "chelios_gesto": [
+     [
+      "secreto",
+      "brazos"
+     ],
+     [
+      "ocho",
+      "saludo"
+     ],
+     [
+      "peores",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "Chelios reunió a los trabajadores para armar el fotograma. El Ideador trajo su pedazo y dijo que mejoraría con un dragón. La Voz trajo el suyo y exigió aparecer en el centro. El Verdugo trajo el suyo con un sello encima. Y el Público no trajo nada: Camila se aburrió y lo usó de servilleta. Faltaban dos pedazos. Y el Animador no aparecía por ningún lado.",
+   "hl": [
+    "armar",
+    "dragón."
+   ],
+   "kill": [
+    "lado."
+   ],
+   "p": {
+    "titulo": "ARMANDO *EL ROMPECABEZAS*",
+    "cmd": "chelios@fabrica:~$ unir pedazos/*.png",
+    "lineas": [
+     {
+      "texto": "IDEADOR · ¿y si le ponemos un dragón? 🐉",
+      "estado": "muted",
+      "ancla": "ideador"
+     },
+     {
+      "texto": "LA VOZ · yo en el centro 🎤",
+      "estado": "hl",
+      "ancla": "voz"
+     },
+     {
+      "texto": "VERDUGO · pedazo con sello: VETADO ❌",
+      "estado": "ko",
+      "ancla": "verdugo"
+     },
+     {
+      "texto": "CAMILA · lo usó de servilleta 🧻",
+      "estado": "ko",
+      "ancla": "camila"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "Lo encontré escondido detrás del servidor, con los dos pedazos que faltaban. Me dijo: ¿ves? Apenas lo vieron, le pusieron un dragón, un sello y una servilleta. Y tenía razón. Pero el problema no era el dibujo. El problema fue cómo lo mostramos: todos opinaron de todo, y nadie dijo nada útil. Así que hice lo impensable para un jefe que opina de todo: le quité el sello al Verdugo y me callé.",
+   "hl": [
+    "escondido",
+    "útil."
+   ],
+   "kill": [
+    "callé."
+   ],
+   "p": {
+    "chip": "CHELIOS, A PUNTO DE HACER LO IMPENSABLE",
+    "chip_color": "coral",
+    "burbuja": "TODOS OPINARON, *NADIE AYUDÓ* 💬",
+    "ancla_burbuja": "opinaron",
+    "gesto": "brazos",
+    "ancla_gesto": "impensable"
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "Espera. ¿Tú te callaste? ¿Por voluntad propia?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Fueron tres segundos. Los más largos de mi existencia."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y el Animador?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Aceptó mostrarlo otra vez. Pero con reglas nuevas."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Qué reglas?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Nada de dragones. Nada de sellos. Y una sola pregunta para el que lo mire."
+    }
+   ],
+   "hl": [
+    "callaste?",
+    "existencia."
+   ],
+   "kill": [
+    "mire."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "🤐 *CHELIOS SE CALLÓ*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "DURACIÓN: *3 SEGUNDOS* ⏱️",
+      "ancla": "tres"
+     },
+     {
+      "texto": "EL ANIMADOR: *LO MUESTRA OTRA VEZ* 🎞️",
+      "ancla": "aceptó"
+     },
+     {
+      "texto": "REGLA: *UNA SOLA PREGUNTA* ❓",
+      "ancla": "pregunta",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "sorpresa"
+     ],
+     [
+      "tres",
+      "feliz"
+     ],
+     [
+      "aceptó",
+      "sorpresa"
+     ],
+     [
+      "reglas",
+      "cansado"
+     ],
+     [
+      "dragones",
+      "feliz"
+     ]
+    ],
+    "sorbos": [
+     "animador"
+    ],
+    "chelios_gesto": [
+     [
+      "tres",
+      "salto"
+     ],
+     [
+      "aceptó",
+      "saludo"
+     ],
+     [
+      "pregunta",
+      "brazos"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Listo, socio. El fotograma secreto, completo. Y tú eres el primero en verlo."
+    },
+    {
+     "v": "socio",
+     "texto": "A ver. Espera. ¿Ese soy yo?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Eres tú. Sonriendo. Con los ojos abiertos. A las cinco de la mañana."
+    },
+    {
+     "v": "socio",
+     "texto": "Pero eso nunca ha pasado."
+    },
+    {
+     "v": "chelios",
+     "texto": "Por eso tardó seis mil intentos. No tenía referencias."
+    },
+    {
+     "v": "chelios",
+     "texto": "Y la pregunta es: ¿se nota en un segundo que estás feliz?"
+    },
+    {
+     "v": "socio",
+     "texto": "Se nota. Es lo más bonito que han hecho de mí."
+    },
+    {
+     "v": "chelios",
+     "texto": "El Animador está llorando detrás del servidor. Pero de felicidad."
+    }
+   ],
+   "hl": [
+    "completo.",
+    "abiertos."
+   ],
+   "kill": [
+    "felicidad."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "🖼️ *EL FOTOGRAMA, COMPLETO*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "ES EL SOCIO: *SONRIENDO A LAS 5 A. M.* 😁",
+      "ancla": "sonriendo"
+     },
+     {
+      "texto": "6.000 INTENTOS: *NO HABÍA REFERENCIAS* 📸",
+      "ancla": "tardó"
+     },
+     {
+      "texto": "LA PREGUNTA: *¿SE NOTA EN 1 SEGUNDO?* ⏱️",
+      "ancla": "pregunta",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "espera",
+      "sorpresa"
+     ],
+     [
+      "sonriendo",
+      "sorpresa"
+     ],
+     [
+      "nunca",
+      "enojado"
+     ],
+     [
+      "bonito",
+      "feliz"
+     ]
+    ],
+    "sorbos": [
+     "referencias"
+    ],
+    "chelios_gesto": [
+     [
+      "listo",
+      "brazos"
+     ],
+     [
+      "sonriendo",
+      "saludo"
+     ],
+     [
+      "llorando",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo pedir opiniones que sí te sirven. Uno, muestra un borrador temprano: es más fácil corregir un boceto que algo en lo que ya trabajaste seis mil veces. Dos, haz una pregunta concreta: en vez de, ¿te gusta?, pregunta, ¿se entiende en un segundo?, o ¿en qué parte te aburriste? Y tres, si se lo pides a una inteligencia artificial, pídele que no te adule: dime los puntos más débiles de esto, ordenados por importancia, y cómo arreglarlos.",
+   "hl": [
+    "útil",
+    "borrador",
+    "concreta:",
+    "adule:"
+   ],
+   "p": {
+    "titulo": "LO ÚTIL: *PIDE OPINIONES QUE SIRVEN*",
+    "ancla_titulo": "útil",
+    "items": [
+     {
+      "texto": "*Muestra un borrador* temprano",
+      "ancla": "uno"
+     },
+     {
+      "texto": "*Haz una pregunta concreta*, no «¿te gusta?»",
+      "ancla": "dos"
+     },
+     {
+      "texto": "*A la IA pídele* sus críticas, sin halagos",
+      "ancla": "tres"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "Oye, ¿y dónde vamos a usar el fotograma?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Ya lo decidí. Va a ser la nueva miniatura del canal."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Mi cara sonriendo, en todas partes? Me encanta."
+    },
+    {
+     "v": "chelios",
+     "texto": "Y debajo va un letrero gigante."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Qué dice?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Ficción. Cualquier parecido con la realidad es pura coincidencia."
+    }
+   ],
+   "hl": [
+    "fotograma?",
+    "miniatura"
+   ],
+   "kill": [
+    "coincidencia."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "EL FOTOGRAMA: *NUEVA MINIATURA* 🖼️",
+      "ancla": "miniatura"
+     },
+     {
+      "texto": "EL SOCIO: *ME ENCANTA* 🥹",
+      "ancla": "encanta"
+     },
+     {
+      "texto": "¿QUÉ DICE *EL LETRERO*? 🪧",
+      "ancla": "debajo"
+     },
+     {
+      "texto": "«*FICCIÓN*: CUALQUIER PARECIDO ES COINCIDENCIA» 😂",
+      "ancla": "ficción",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "miniatura",
+      "sorpresa"
+     ],
+     [
+      "encanta",
+      "feliz"
+     ],
+     [
+      "dice",
+      "sorpresa"
+     ],
+     [
+      "ficción",
+      "enojado"
+     ]
+    ],
+    "sorbos": [
+     "gigante"
+    ],
+    "chelios_gesto": [
+     [
+      "decidí",
+      "brazos"
+     ],
+     [
+      "gigante",
+      "saludo"
+     ],
+     [
+      "ficción",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s12",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día cuarenta y tres: el Verdugo lleva un día sin su sello. Y empieza a vetar cosas con la mirada.",
+   "hl": [
+    "Mañana,",
+    "sello."
+   ],
+   "kill": [
+    "mirada."
+   ],
+   "p": {
+    "dia_siguiente": 43,
+    "ancla_flip": "cuarenta",
+    "trabajador": 2,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "EL VERDUGO SIN SELLO",
+    "linea": "SIN SELLO… *VETA CON LA MIRADA*",
+    "ancla_teaser": "sello",
+    "ancla_enfasis": "mirada"
+   }
+  },
+  {
+   "id": "s13",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si tú también tienes un trabajo escondido porque no está listo, comenta FÁBRICA y síguenos. Mañana, el Verdugo sin sello.",
+   "tts": "Si tú también tienes un trabajo escondido porque no está listo, comenta fábrica y síguenos. Mañana, el Verdugo sin sello.",
+   "hl": [
+    "FÁBRICA"
+   ],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "Mi animador IA tardó 6.000 intentos en un dibujo… y lo escondió 🎞️🤖 · Día 42",
+  "youtube_descripcion": "Día 42 de La Fábrica de Chelios. El Animador por fin terminó un fotograma, después de seis mil intentos… y lo escondió en una carpeta con contraseña para que nadie lo critique. Cuando el fotograma desaparece, Chelios interroga a los sospechosos, descubre que el Cortador lo partió en ocho pedazos y que todos opinan de todo sin ayudar en nada. Al final, Chelios hace lo impensable: se calla. Y el fotograma secreto resulta ser lo más inesperado de la fábrica.\n\nLo útil del día: cómo pedir opiniones que sí te sirven. 1) Muestra un borrador temprano: es más fácil corregir un boceto que algo terminado. 2) Haz una pregunta concreta: en vez de «¿te gusta?», pregunta «¿se entiende en un segundo?» o «¿en qué parte te aburriste?». 3) Si se lo pides a una IA, pídele que no te adule: «dime los puntos más débiles de esto, ordenados por importancia, y cómo arreglarlos».\n\n¿Tienes un trabajo escondido porque «no está listo»? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "Seis mil intentos y el fotograma secreto era… el socio sonriendo a las 5 a. m. 😂🎞️ Truco del día: no preguntes «¿te gusta?», pregunta «¿se entiende en un segundo?» 👇 ¿Tú también tienes algo guardado porque «no está listo»? Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "Mi animador IA terminó un fotograma después de 6.000 intentos… y lo escondió 🎞️🤖",
+   "El fotograma secreto apareció… cortado en 8 pedazos 🧩😵",
+   "Cómo pedir opiniones que sí te sirven (y no un «me gusta») 💡"
+  ],
+  "hashtags": [
+   "#humor",
+   "#inteligenciaartificial",
+   "#IA",
+   "#comedia",
+   "#animacion",
+   "#oficina",
+   "#fabricadechelios"
+  ],
+  "miniatura_1": "MI IA ESCONDIÓ SU DIBUJO",
+  "miniatura_2": "PIDE OPINIONES QUE SIRVEN"
+ }
+}
