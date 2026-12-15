@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-027",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 27",
+  "titulo": "GTA 6: robar con <i>estiércol</i>",
+  "subtitulo": "(sin disparar un tiro)",
+  "portada": "tractor + joyería",
+  "intro": {
+    "texto": "En GTA seis puedes robar una joyería con estiércol. Cinco datos. Ojo con el tres.",
+    "tts": "En Yitiéi seis puedes robar una joyería con estiércol. Cinco datos. Ojo con el tres."
+  },
+  "items": [
+    {
+      "etiqueta": "robo apestoso",
+      "estilo": "synth",
+      "texto": "Uno: engancha el esparcidor de estiércol a un tractor y rocía la joyería. Empleados y guardias salen corriendo. No siempre funciona, y en los bancos va mal.",
+      "tts": "Uno: engancha el esparcidor de estiércol a un tractor y rocía la joyería. Empleados y guardias salen corriendo. No siempre funciona, y en los bancos va mal.",
+      "card": {
+        "grande": "0 TIROS",
+        "linea": "TRACTOR + ESTIÉRCOL",
+        "nota": "GameSpot · ComicBook · 14 dic"
+      }
+    },
+    {
+      "etiqueta": "noche récord",
+      "estilo": "neon",
+      "texto": "Dos: el Miami Heat jugó una noche como Vice City, justo antes del estreno. Ingresó casi cinco millones de dólares y vendió la mercancía de unos diez partidos.",
+      "tts": "Dos: el Máiami Jit jugó una noche como Vais Siti, justo antes del estreno. Ingresó casi cinco millones de dólares y vendió la mercancía de unos diez partidos.",
+      "card": {
+        "filas": [
+          {
+            "texto": "CASI $5 M",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "EN 1 NOCHE",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "RÉCORD",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "SBJ vía BroBible · 14 dic"
+      }
+    },
+    {
+      "etiqueta": "cartas infinitas",
+      "estilo": "synth",
+      "texto": "Tres: en el banco Fleeca de Peacock Bay, entra por el parqueadero. En el depósito hay una caja con una carta coleccionable. Duerme un día, vuelve, y sale otra. Es un fallo: lo pueden quitar.",
+      "tts": "Tres: en el banco Flica de Pícok Bey, entra por el parqueadero. En el depósito hay una caja con una carta coleccionable. Duerme un día, vuelve, y sale otra. Es un fallo: lo pueden quitar.",
+      "card": {
+        "grande": "1 AL DÍA",
+        "linea": "CARTAS · FLEECA DE PEACOCK BAY",
+        "nota": "Push Square · 15 dic"
+      }
+    },
+    {
+      "etiqueta": "¿la ia puede?",
+      "estilo": "neon",
+      "texto": "Cuatro: un jefe de Epic Games dijo que nada de lo que tiene GTA seis está fuera del alcance de la IA. Le llovieron críticas. Para Take-Two, que una herramienta fabrique un éxito es risible.",
+      "tts": "Cuatro: un jefe de Épic Guéims dijo que nada de lo que tiene Yitiéi seis está fuera del alcance de la iá. Le llovieron críticas. Para Teiktú, que una herramienta fabrique un éxito es risible.",
+      "card": {
+        "filas": [
+          {
+            "texto": "EPIC: SÍ",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "TAKE-TWO:",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "RISIBLE",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Kotaku · 14 dic · Forbes · 15 dic"
+      }
+    },
+    {
+      "etiqueta": "en la vida real",
+      "estilo": "synth",
+      "texto": "Y cinco: WAiNK, la app del juego para escanear carros, ya existe en la vida real. La hicieron fans, no Rockstar: apuntas a un carro en la calle y lo coleccionas.",
+      "tts": "Y cinco: Uéink, la ap del juego para escanear carros, ya existe en la vida real. La hicieron fans, no Rókstar: apuntas a un carro en la calle y lo coleccionas.",
+      "card": {
+        "grande": "WAiNK",
+        "linea": "ESCANEA CARROS DE VERDAD",
+        "nota": "web de fans · VGTimes · 15 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿La IA podría hacer un GTA? Comenta GTA y sígueme.",
+    "tts": "¿La iá podría hacer un yitiéi? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "Con un tractor y el esparcidor de estiércol ('Manure Spray') se rocía la joyería y empleados y guardias salen sin llamar a la policía: GameSpot (14 dic 2026). El truco no funciona el 100 % de las veces y los bancos son mal objetivo, porque guardias y cajeros se ponen en alerta: ComicBook.com (14 dic 2026)",
+    "La noche 'Vice City' del Miami Heat (18 nov 2026) dejó casi 5 millones de dólares, récord de la franquicia en un partido de temporada regular, y vendió 'about 10 games' worth of merchandise in one night': Sports Business Journal vía BroBible (14 dic 2026); RockstarINTEL (15 dic 2026)",
+    "La caja del depósito del banco Fleeca de Peacock Bay repone una carta coleccionable cada día; probablemente es un fallo y podría corregirse: Push Square (15 dic 2026); GameRant, que lo probó (14 dic 2026)",
+    "Daniel Vogel, director de operaciones de Epic Games: 'GTA is a masterpiece of decomposable features, but none of them are out of reach of AI'; la gente seguiría haciendo falta para la 'human validation of fun': Kotaku (14 dic 2026). Strauss Zelnick, CEO de Take-Two, ya había llamado 'a laughable notion' a la idea de que las nuevas herramientas permitan a una persona generar un éxito; no es una respuesta directa a Vogel: Forbes (15 dic 2026)",
+    "'WAiNK in Public', web no oficial de fans que permite escanear y coleccionar carros reales con el celular; no tiene relación con Rockstar: VGTimes (15 dic 2026); Gadget Review (15 dic 2026), que advierte que no se conoce su política de privacidad"
+  ],
+  "publicacion": {
+    "youtube_titulo": "GTA 6: roban joyerías con ESTIÉRCOL 💩 y 4 datos más (ojo con el 3) #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (15 dic 2026). Sin spoilers de la historia. 1) Con un tractor y un esparcidor de estiércol puedes vaciar una joyería sin disparar; no siempre funciona y en los bancos va mal. 2) La noche 'Vice City' del Miami Heat dejó casi 5 millones de dólares y vendió la mercancía de unos diez partidos. 3) En el banco Fleeca de Peacock Bay aparece una carta coleccionable nueva cada día: es un fallo y lo pueden corregir. 4) Daniel Vogel, de Epic Games, dijo que nada de GTA 6 está fuera del alcance de la IA; el CEO de Take-Two ya había llamado 'risible' la idea de que una herramienta fabrique un éxito. 5) Fans hicieron una versión real de WAiNK, la app del juego para escanear carros (no es de Rockstar; revisa qué datos te pide antes de registrarte).\n\n¿La IA podría hacer un GTA? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "🤖 ¿Una IA podría hacer un GTA? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮☀️",
+    "tiktok": "En GTA 6 están robando joyerías con un tractor y estiércol 💩 sin disparar un tiro. Además: la noche de casi 5 millones del Miami Heat, el fallo que da una carta coleccionable al día, la pelea por si la IA podría hacer un GTA y la app WAiNK en la vida real (hecha por fans). Sin spoilers. ¿La IA podría hacer un GTA?",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#ViceCity",
+      "#gaming",
+      "#noticiasgamer",
+      "#fabricadechelios"
+    ]
+  }
+}
