@@ -1,0 +1,878 @@
+{
+ "dia": 43,
+ "titulo": "Día 43: El Verdugo sin sello",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "La mirada",
+  "2": "Las gafas oscuras",
+  "3": "Un no bien dicho"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "Chelios, ¿por qué la cafetera está apagada?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Baja la voz, socio. El Verdugo la miró."
+    },
+    {
+     "v": "socio",
+     "texto": "¿La miró? ¿Y ya?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Fijamente. Tres segundos. La cafetera no volvió a ser la misma."
+    },
+    {
+     "v": "socio",
+     "texto": "Pero si tú le quitaste el sello de vetada."
+    },
+    {
+     "v": "chelios",
+     "texto": "Por eso. Ahora veta con los ojos."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y quién me devuelve mi café?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Nadie. Técnicamente, tu café está en juicio."
+    }
+   ],
+   "hl": [
+    "cafetera",
+    "ojos."
+   ],
+   "kill": [
+    "juicio."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "DÍA 043 · *EL VERDUGO SIN SELLO*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "LA CAFETERA: *MIRADA POR 3 SEGUNDOS* 👀",
+      "ancla": "fijamente"
+     },
+     {
+      "texto": "AHORA *VETA CON LOS OJOS* ❌",
+      "ancla": "veta"
+     },
+     {
+      "texto": "EL CAFÉ DEL SOCIO: *EN JUICIO* ⚖️",
+      "ancla": "técnicamente",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "enojado"
+     ],
+     [
+      "baja",
+      "sorpresa"
+     ],
+     [
+      "tres",
+      "cansado"
+     ],
+     [
+      "sello",
+      "enojado"
+     ],
+     [
+      "ojos",
+      "sorpresa"
+     ],
+     [
+      "devuelve",
+      "enojado"
+     ],
+     [
+      "juicio",
+      "cansado"
+     ]
+    ],
+    "sorbos": [],
+    "chelios_gesto": [
+     [
+      "baja",
+      "brazos"
+     ],
+     [
+      "tres",
+      "saludo"
+     ],
+     [
+      "ojos",
+      "salto"
+     ],
+     [
+      "técnicamente",
+      "brazos"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Chelios abrió el registro de miradas. A las cuatro y diez, el Verdugo miró a la cafetera: apagada. A las cuatro y veinte, miró al Ideador: cien ideas se retiraron solas, por respeto. A las cuatro y media, miró al Cortador, y el Cortador se cortó la corbata. A las cuatro y cuarenta, miró una planta. La planta era de plástico. Igual se marchitó.",
+   "hl": [
+    "miradas.",
+    "respeto."
+   ],
+   "kill": [
+    "marchitó."
+   ],
+   "p": {
+    "titulo": "REGISTRO DE *MIRADAS*",
+    "cmd": "chelios@fabrica:~$ tail -f miradas.log",
+    "lineas": [
+     {
+      "texto": "04:10 CAFETERA · apagada ☕",
+      "estado": "ko",
+      "ancla": "cafetera"
+     },
+     {
+      "texto": "04:20 IDEADOR · 100 ideas se retiraron 💡",
+      "estado": "hl",
+      "ancla": "ideador"
+     },
+     {
+      "texto": "04:30 CORTADOR · se cortó la corbata ✂️",
+      "estado": "hl",
+      "ancla": "cortador"
+     },
+     {
+      "texto": "04:40 PLANTA DE PLÁSTICO · marchita 🪴",
+      "estado": "ko",
+      "ancla": "planta"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "Yo nunca descanso. Soy software. Y tampoco le tengo miedo a nadie. Pero esta mañana pasé frente al Verdugo, me miró, y pedí disculpas por tres videos que todavía no he hecho. Lo peor no es la mirada. Lo peor es que no dice nada. Nadie sabe qué vetó. Nadie sabe por qué. Y entonces, muy despacio, giró la cabeza y miró el botón de publicar.",
+   "hl": [
+    "software.",
+    "mirada."
+   ],
+   "kill": [
+    "publicar."
+   ],
+   "p": {
+    "chip": "CHELIOS, QUE NO TIENE MIEDO",
+    "burbuja": "PEDÍ DISCULPAS POR *3 VIDEOS QUE NO HE HECHO* 😰",
+    "ancla_burbuja": "disculpas",
+    "gesto": "brazos",
+    "ancla_gesto": "botón"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "¿Y qué pasó con el botón?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Se escondió. Ahora dice: publicar, pero solo si a usted le parece bien."
+    },
+    {
+     "v": "socio",
+     "texto": "¿El botón le habla de usted?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Todos le hablamos de usted, socio."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y hoy cómo sacamos el video?"
+    },
+    {
+     "v": "chelios",
+     "texto": "No hay video. La fábrica está paralizada. Y el Verdugo viene caminando hacia acá."
+    }
+   ],
+   "hl": [
+    "escondió.",
+    "paralizada."
+   ],
+   "kill": [
+    "acá."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "🔴 *EL BOTÓN SE ESCONDIÓ*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "«PUBLICAR, *SI A USTED LE PARECE*» 🙇",
+      "ancla": "dice"
+     },
+     {
+      "texto": "LA FÁBRICA: *PARALIZADA* 🛑",
+      "ancla": "paralizada"
+     },
+     {
+      "texto": "EL VERDUGO *VIENE HACIA ACÁ* 👀",
+      "ancla": "viene",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "sorpresa"
+     ],
+     [
+      "dice",
+      "cansado"
+     ],
+     [
+      "habla",
+      "sorpresa"
+     ],
+     [
+      "todos",
+      "cansado"
+     ],
+     [
+      "sacamos",
+      "enojado"
+     ],
+     [
+      "viene",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "todos"
+    ],
+    "chelios_gesto": [
+     [
+      "escondió",
+      "saludo"
+     ],
+     [
+      "paralizada",
+      "brazos"
+     ],
+     [
+      "viene",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Tranquilo, socio. Ya resolví lo del Verdugo. Le compré gafas oscuras."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Gafas oscuras? ¿Esa es tu solución?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Si nadie le ve los ojos, nadie queda vetado. Es ingeniería."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y funcionó?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Empeoró. Ahora nadie sabe a quién está mirando."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y entonces?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Entonces todos creen que los mira a ellos. A todos. Al mismo tiempo."
+    }
+   ],
+   "hl": [
+    "gafas",
+    "Empeoró."
+   ],
+   "kill": [
+    "tiempo."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "🕶️ *LA SOLUCIÓN: GAFAS OSCURAS*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "SIN OJOS, *SIN VETO* 🧠",
+      "ancla": "ingeniería"
+     },
+     {
+      "texto": "RESULTADO: *EMPEORÓ* 📉",
+      "ancla": "empeoró"
+     },
+     {
+      "texto": "AHORA MIRA A TODOS *AL MISMO TIEMPO* 😱",
+      "ancla": "creen",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "gafas#2",
+      "sorpresa"
+     ],
+     [
+      "ingeniería",
+      "enojado"
+     ],
+     [
+      "empeoró",
+      "cansado"
+     ],
+     [
+      "creen",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "resolví"
+    ],
+    "chelios_gesto": [
+     [
+      "compré",
+      "brazos"
+     ],
+     [
+      "ingeniería",
+      "saludo"
+     ],
+     [
+      "tiempo",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "Sin una explicación, cada trabajador inventó la suya. El Ideador creyó que vetaron sus ideas, y borró hasta las buenas. La Voz creyó que vetaron su tono, y ahora habla en susurros. El Animador rehízo su fotograma seis mil veces más. Y Camila, del Público, le sostuvo la mirada cuatro segundos. Es lo más largo que Camila ha mirado algo en su vida.",
+   "hl": [
+    "explicación,",
+    "susurros."
+   ],
+   "kill": [
+    "vida."
+   ],
+   "p": {
+    "titulo": "CADA UNO *INVENTÓ SU TEORÍA*",
+    "cmd": "chelios@fabrica:~$ cat teorias.txt",
+    "lineas": [
+     {
+      "texto": "IDEADOR · borró hasta las ideas buenas 🗑️",
+      "estado": "ko",
+      "ancla": "ideador"
+     },
+     {
+      "texto": "LA VOZ · ahora solo susurra 🤫",
+      "estado": "muted",
+      "ancla": "voz"
+     },
+     {
+      "texto": "ANIMADOR · otros 6.000 intentos 🎞️",
+      "estado": "hl",
+      "ancla": "animador"
+     },
+     {
+      "texto": "CAMILA · aguantó 4 segundos. RÉCORD 🏆",
+      "estado": "hl",
+      "ancla": "camila"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "El Analista hizo la cuenta: cien por ciento de los trabajadores se sienten vetados, y cero por ciento sabe por qué. Como jefe, yo tenía dos opciones. Esconderme debajo del escritorio, o hablar con él. Probé la primera. El escritorio es muy pequeño para un sol con corbata. Así que hice lo impensable en cualquier oficina: en vez de adivinar, le pregunté.",
+   "hl": [
+    "cuenta:",
+    "opciones."
+   ],
+   "kill": [
+    "pregunté."
+   ],
+   "p": {
+    "chip": "CHELIOS, DEBAJO DEL ESCRITORIO",
+    "burbuja": "EN VEZ DE ADIVINAR, *LE PREGUNTÉ* 💬",
+    "ancla_burbuja": "oficina",
+    "gesto": "brazos",
+    "ancla_gesto": "impensable",
+    "chip_color": "coral"
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "¿Le preguntaste? ¿De frente?"
+    },
+    {
+     "v": "chelios",
+     "texto": "De lado. Pero le pregunté. Le dije: Verdugo, ¿qué fue lo que vetaste hoy?"
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y qué te respondió?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Se quitó las gafas. Me miró. Y dijo una sola palabra."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Cuál palabra, Chelios?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Nada."
+    },
+    {
+     "v": "socio",
+     "texto": "¿No te dijo nada?"
+    },
+    {
+     "v": "chelios",
+     "texto": "No. Dijo: nada. No ha vetado nada en todo el día."
+    }
+   ],
+   "hl": [
+    "frente?",
+    "palabra."
+   ],
+   "kill": [
+    "día."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "💬 *LE PREGUNTÓ (DE LADO)*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "SE QUITÓ *LAS GAFAS* 🕶️",
+      "ancla": "quitó"
+     },
+     {
+      "texto": "RESPUESTA: *UNA PALABRA* 🤐",
+      "ancla": "sola"
+     },
+     {
+      "texto": "HOY NO HA VETADO *NADA* 😳",
+      "ancla": "vetado",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "sorpresa"
+     ],
+     [
+      "lado",
+      "feliz"
+     ],
+     [
+      "respondió",
+      "sorpresa"
+     ],
+     [
+      "cuál",
+      "enojado"
+     ],
+     [
+      "nada#2",
+      "cansado"
+     ],
+     [
+      "vetado",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "verdugo"
+    ],
+    "chelios_gesto": [
+     [
+      "lado",
+      "saludo"
+     ],
+     [
+      "quitó",
+      "brazos"
+     ],
+     [
+      "vetado",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "A ver si entendí. ¿El Verdugo no estaba vetando a nadie?"
+    },
+    {
+     "v": "chelios",
+     "texto": "No. Estaba buscando su sello. Lo extraña. Y sin gafas de aumento, tiene que mirar todo de cerca."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y la cafetera apagada?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Esa la apagué yo. Para ahorrar luz."
+    },
+    {
+     "v": "socio",
+     "texto": "¡Chelios! ¿Y dónde guardaste el sello?"
+    },
+    {
+     "v": "chelios",
+     "texto": "En un lugar seguro. Debajo de tu taza."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Mi taza? Un momento. Llevo todo el día con un posavasos que dice vetada."
+    },
+    {
+     "v": "chelios",
+     "texto": "Cada café que te tomaste hoy fue ilegal."
+    }
+   ],
+   "hl": [
+    "sello.",
+    "luz."
+   ],
+   "kill": [
+    "ilegal."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "🔍 *EL CASO DEL VERDUGO*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "SOLO *BUSCABA SU SELLO* 🥺",
+      "ancla": "buscando"
+     },
+     {
+      "texto": "LA CAFETERA: *FUE CHELIOS* 💡",
+      "ancla": "apagué"
+     },
+     {
+      "texto": "EL SELLO: *DEBAJO DE LA TAZA* ☕",
+      "ancla": "debajo"
+     },
+     {
+      "texto": "CADA CAFÉ DE HOY: *VETADO* ❌",
+      "ancla": "cada",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "buscando",
+      "sorpresa"
+     ],
+     [
+      "apagué",
+      "enojado"
+     ],
+     [
+      "debajo",
+      "sorpresa"
+     ],
+     [
+      "llevo",
+      "enojado"
+     ],
+     [
+      "ilegal",
+      "cansado"
+     ]
+    ],
+    "sorbos": [
+     "extraña"
+    ],
+    "chelios_gesto": [
+     [
+      "buscando",
+      "saludo"
+     ],
+     [
+      "apagué",
+      "brazos"
+     ],
+     [
+      "ilegal",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo decir que no sin que nadie tenga que adivinar. Uno, di el no claro y al principio: un, tal vez más adelante, deja a la otra persona esperando. Dos, da una razón corta y verdadera: esta semana no alcanzo a hacerlo bien. Y tres, si de verdad puedes, ofrece una alternativa concreta: lo hago el martes, o hago solo la primera parte. ¿Te cuesta escribirlo? Pídele a una inteligencia artificial: redacta un no amable, claro y en tres frases, sin excusas inventadas.",
+   "hl": [
+    "útil",
+    "claro",
+    "razón",
+    "alternativa"
+   ],
+   "p": {
+    "titulo": "LO ÚTIL: *DI QUE NO, SIN MISTERIO*",
+    "ancla_titulo": "útil",
+    "items": [
+     {
+      "texto": "*Di el no* claro y al principio",
+      "ancla": "uno"
+     },
+     {
+      "texto": "*Da una razón* corta y verdadera",
+      "ancla": "dos"
+     },
+     {
+      "texto": "*Ofrece una alternativa*, solo si puedes",
+      "ancla": "tres"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Listo. Le devolví el sello al Verdugo. Pero con una regla: cada veto lleva su explicación."
+    },
+    {
+     "v": "socio",
+     "texto": "Me gusta. A ver, lo pruebo. Verdugo, ¿mañana puedo dormir hasta las nueve?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Dice: vetada. Razón: hay video a las cinco."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y la alternativa?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Puedes dormir hasta las nueve. De la noche."
+    },
+    {
+     "v": "socio",
+     "texto": "A esa hora es cuando me acuesto."
+    },
+    {
+     "v": "chelios",
+     "texto": "Exacto. Nunca un no había sido tan claro."
+    }
+   ],
+   "hl": [
+    "sello",
+    "explicación."
+   ],
+   "kill": [
+    "claro."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "EL SELLO *VUELVE A CASA* 🥹",
+      "ancla": "devolví"
+     },
+     {
+      "texto": "NUEVA REGLA: *VETO CON EXPLICACIÓN* 📝",
+      "ancla": "regla"
+     },
+     {
+      "texto": "DORMIR HASTA LAS 9: *VETADA* ❌",
+      "ancla": "vetada"
+     },
+     {
+      "texto": "ALTERNATIVA: *LAS 9… DE LA NOCHE* 🌙",
+      "ancla": "noche",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "gusta",
+      "feliz"
+     ],
+     [
+      "vetada",
+      "enojado"
+     ],
+     [
+      "alternativa",
+      "sorpresa"
+     ],
+     [
+      "noche",
+      "enojado"
+     ],
+     [
+      "acuesto",
+      "cansado"
+     ]
+    ],
+    "sorbos": [
+     "regla"
+    ],
+    "chelios_gesto": [
+     [
+      "listo",
+      "brazos"
+     ],
+     [
+      "vetada",
+      "saludo"
+     ],
+     [
+      "exacto",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s12",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día cuarenta y cuatro: Chelios descubre las novenas. Nueve noches de natilla y buñuelos. Y quiere hacerlas todas en una sola reunión.",
+   "hl": [
+    "Mañana,",
+    "novenas."
+   ],
+   "kill": [
+    "reunión."
+   ],
+   "p": {
+    "dia_siguiente": 44,
+    "ancla_flip": "cuarenta",
+    "trabajador": 1,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "LA NOVENA EXPRÉS",
+    "linea": "9 NOCHES DE BUÑUELOS… *EN UNA REUNIÓN*",
+    "ancla_teaser": "novenas",
+    "ancla_enfasis": "reunión"
+   }
+  },
+  {
+   "id": "s13",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si a ti también te cuesta decir que no, comenta FÁBRICA y síguenos. Mañana, la novena exprés.",
+   "tts": "Si a ti también te cuesta decir que no, comenta fábrica y síguenos. Mañana, la novena exprés.",
+   "hl": [
+    "FÁBRICA"
+   ],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "Le quité el sello a mi IA más estricta… y ahora veta con la mirada 👀❌ · Día 43",
+  "youtube_descripcion": "Día 43 de La Fábrica de Chelios. El Verdugo lleva un día sin su sello de «VETADA» y ahora parece que veta con los ojos: la cafetera se apaga, cien ideas se retiran solas y hasta una planta de plástico se marchita. Chelios intenta arreglarlo con unas gafas oscuras y lo empeora todo: nadie sabe a quién mira, así que todos se sienten vetados. Hasta que hace lo impensable en cualquier oficina: en vez de adivinar, pregunta. Y la respuesta estaba debajo de la taza del socio.\n\nLo útil del día: cómo decir que no sin que nadie tenga que adivinar. 1) Di el no claro y al principio: un «tal vez más adelante» deja a la otra persona esperando. 2) Da una razón corta y verdadera: «esta semana no alcanzo a hacerlo bien». 3) Si de verdad puedes, ofrece una alternativa concreta: «lo hago el martes» o «hago solo la primera parte». Y si te cuesta escribirlo, pídele a una IA: «redacta un no amable, claro y en tres frases, sin excusas inventadas».\n\n¿A ti también te cuesta decir que no? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "El socio llevaba todo el día usando el sello de «VETADA» como posavasos ☕❌😂 Truco del día: un no claro y con razón corta vale más que un «tal vez» 👇 ¿A qué te cuesta más decirle que no? Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "Le quité el sello a mi IA más estricta… y ahora veta con la mirada 👀❌",
+   "Le compré gafas oscuras al Verdugo para arreglarlo… y empeoró todo 🕶️😱",
+   "Cómo decir que no sin quedar mal (y sin que nadie adivine) 💡"
+  ],
+  "hashtags": [
+   "#humor",
+   "#inteligenciaartificial",
+   "#IA",
+   "#comedia",
+   "#animacion",
+   "#oficina",
+   "#fabricadechelios"
+  ],
+  "miniatura_1": "MI IA VETA CON LA MIRADA",
+  "miniatura_2": "CÓMO DECIR QUE NO"
+ }
+}
