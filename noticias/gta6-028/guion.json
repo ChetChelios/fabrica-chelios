@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-028",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 28",
+  "titulo": "GTA 6: baúl <i>gigante</i>",
+  "subtitulo": "(y cómo no pagar peaje)",
+  "portada": "baúl + peaje",
+  "intro": {
+    "texto": "En GTA seis puedes ponerle baúl de van a un supercarro. Cinco datos. Ojo con el tres.",
+    "tts": "En Yitiéi seis puedes ponerle baúl de van a un supercarro. Cinco datos. Ojo con el tres."
+  },
+  "items": [
+    {
+      "etiqueta": "baúl gigante",
+      "estilo": "synth",
+      "texto": "Uno: deja dos carros robados en tu casa. Para a Jason junto a una van, a Lucia junto a otra, y cambia rápido entre los dos. Un carro de la casa reemplaza una van y hereda sus diez espacios. Es un fallo: lo pueden quitar.",
+      "tts": "Uno: deja dos carros robados en tu casa. Para a Yéison junto a una van, a Lucía junto a otra, y cambia rápido entre los dos. Un carro de la casa reemplaza una van y hereda sus diez espacios. Es un fallo: lo pueden quitar.",
+      "card": {
+        "grande": "10 ESPACIOS",
+        "linea": "EN EL BAÚL DE CASI CUALQUIER CARRO",
+        "nota": "GameRant · 16 dic"
+      }
+    },
+    {
+      "etiqueta": "sin dormir",
+      "estilo": "neon",
+      "texto": "Dos: más de once millones de jugadores ya pasaron de cien horas, y el juego va por sesenta y un millones de copias. Son cálculos de la firma Alinea, no cifras oficiales.",
+      "tts": "Dos: más de once millones de jugadores ya pasaron de cien horas, y el juego va por sesenta y un millones de copias. Son cálculos de la firma Alinéa, no cifras oficiales.",
+      "card": {
+        "filas": [
+          {
+            "texto": "11 MILLONES",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "+100 HORAS",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "ESTIMADO",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Alinea vía VICE · 16 dic"
+      }
+    },
+    {
+      "etiqueta": "peaje gratis",
+      "estilo": "synth",
+      "texto": "Tres: el peaje de los Cayos de Leonida cobra cinco dólares, pero solo si el carro está a tu nombre. En un carro robado pasas gratis.",
+      "tts": "Tres: el peaje de los Cayos de Leonida cobra cinco dólares, pero solo si el carro está a tu nombre. En un carro robado pasas gratis.",
+      "card": {
+        "grande": "$5 → $0",
+        "linea": "PEAJE · CAYOS DE LEONIDA",
+        "nota": "Infobae · 14 dic"
+      }
+    },
+    {
+      "etiqueta": "jason, artista",
+      "estilo": "neon",
+      "texto": "Cuatro: Rockstar publicó en Apple Music una canción de Real Dimez, el dúo ficticio del juego. En los créditos aparece Jason como director creativo. Ojo: la letra es explícita.",
+      "tts": "Cuatro: Rókstar publicó en Ápol Miúsik una canción de Ríal Dáims, el dúo ficticio del juego. En los créditos aparece Yéison como director creativo. Ojo: la letra es explícita.",
+      "card": {
+        "filas": [
+          {
+            "texto": "REAL DIMEZ",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "DIRECTOR:",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "JASON",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Beebom · 16 dic"
+      }
+    },
+    {
+      "etiqueta": "más premios",
+      "estilo": "synth",
+      "texto": "Y cinco: GTA seis tiene ocho nominaciones a los New York Game Awards, incluida juego del año. Los ganadores se conocen el diecinueve de enero.",
+      "tts": "Y cinco: Yitiéi seis tiene ocho nominaciones a los Niú York Guéim Awords, incluida juego del año. Los ganadores se conocen el diecinueve de enero.",
+      "card": {
+        "grande": "8",
+        "linea": "NOMINACIONES · NUEVA YORK",
+        "nota": "Power Up Gaming · 15 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Pagas el peaje o robas un carro? Comenta GTA y sígueme.",
+    "tts": "¿Pagas el peaje o robas un carro? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "Fallo que pasa los 10 espacios de una van a casi cualquier carro (no se puede elegir a cuál; no garantizado con todos; Rockstar puede corregirlo): ComicBook.com (15 dic 2026), a partir de un video de schlayerr; GameRant (16 dic 2026), que lo probó con unos 10 cambios de personaje",
+    "Más de 11 millones de jugadores con más de 100 horas, unos 61,4 millones de copias y 5.400 millones de dólares al 14 dic 2026: estimación de Alinea Analytics, no oficial, vía VICE (16 dic 2026) e Instant Gaming News (15 dic 2026)",
+    "El peaje del norte de los Cayos de Leonida cobra 5 dólares solo si el vehículo está registrado a nombre del protagonista: Infobae Tecno (14 dic 2026)",
+    "Canción de Real Dimez publicada en Apple Music el 14 dic 2026, con Jason Duval acreditado como 'Creative Director': Beebom (16 dic 2026); IBTimes Singapur (17 dic 2026)",
+    "GTA 6 suma 8 nominaciones en 6 categorías de los New York Game Awards 2027; ceremonia el 19 de enero de 2027: Power Up Gaming (15 dic 2026); GamesIndustry.biz (16 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "GTA 6: un supercarro con BAÚL DE VAN 🚗 y cómo no pagar peaje (ojo con el 3) #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (16 dic 2026). Sin spoilers de la historia. 1) Un fallo le pasa los 10 espacios de una van a casi cualquier carro: dos carros robados sin rastreador en tu casa, una van registrada a nombre de Jason y otra de Lucia, cada uno junto a la suya, y cambias rápido de personaje (a GameRant le tomó unos 10 cambios). No eliges qué carro lo recibe y Rockstar lo puede corregir. 2) Alinea Analytics estima que más de 11 millones de jugadores pasan de 100 horas y que van unos 61,4 millones de copias; no son cifras oficiales. 3) El peaje de los Cayos de Leonida cobra 5 dólares solo si el carro está registrado a tu nombre. 4) Rockstar publicó en Apple Music una canción de Real Dimez, el dúo ficticio del juego, con Jason Duval acreditado como director creativo (letra explícita). 5) GTA 6 tiene 8 nominaciones a los New York Game Awards; la ceremonia es el 19 de enero de 2027.\n\n¿Pagas el peaje o robas un carro? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "🚗 En GTA 6, ¿pagas el peaje o robas un carro? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮☀️",
+    "tiktok": "En GTA 6 puedes ponerle baúl de van a un supercarro 🚗 (es un fallo, aprovéchalo antes de que lo quiten). Además: 11 millones de jugadores ya pasan de 100 horas (estimado), el truco para no pagar peaje, la canción de Real Dimez con Jason en los créditos y 8 nominaciones en Nueva York. Sin spoilers. ¿Pagas el peaje o robas un carro?",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#ViceCity",
+      "#gaming",
+      "#noticiasgamer",
+      "#fabricadechelios"
+    ]
+  }
+}
