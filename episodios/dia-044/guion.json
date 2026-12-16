@@ -1,0 +1,926 @@
+{
+ "dia": 44,
+ "titulo": "Día 44: La novena exprés",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "Nueve noches, nueve minutos",
+  "2": "La puerta pegada",
+  "3": "Una tarea, una persona"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "Chelios, ¿por qué hay nueve ollas de natilla en mi escritorio?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Porque hoy empieza la novena, socio. Y la vamos a terminar hoy."
+    },
+    {
+     "v": "socio",
+     "texto": "Pero la novena dura nueve noches."
+    },
+    {
+     "v": "chelios",
+     "texto": "Eso es un error de diseño. Yo la optimicé. Una sola reunión. Nueve minutos."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Un minuto por noche?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Cincuenta segundos. Los otros diez son para aplaudir."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y los buñuelos?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Ya vienen. Los de las nueve noches. Juntos."
+    }
+   ],
+   "hl": [
+    "natilla",
+    "optimicé."
+   ],
+   "kill": [
+    "Juntos."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "DÍA 044 · *LA NOVENA EXPRÉS*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "9 NOCHES = *ERROR DE DISEÑO* 🤖",
+      "ancla": "error"
+     },
+     {
+      "texto": "OPTIMIZADA: *9 MINUTOS* ⏱️",
+      "ancla": "minutos"
+     },
+     {
+      "texto": "TODOS LOS BUÑUELOS, *JUNTOS* 🧆",
+      "ancla": "vienen",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "sorpresa"
+     ],
+     [
+      "empieza",
+      "feliz"
+     ],
+     [
+      "terminar",
+      "sorpresa"
+     ],
+     [
+      "dura",
+      "enojado"
+     ],
+     [
+      "optimicé",
+      "cansado"
+     ],
+     [
+      "minuto",
+      "sorpresa"
+     ],
+     [
+      "aplaudir",
+      "cansado"
+     ],
+     [
+      "juntos",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [],
+    "chelios_gesto": [
+     [
+      "empieza",
+      "saludo"
+     ],
+     [
+      "optimicé",
+      "brazos"
+     ],
+     [
+      "aplaudir",
+      "saludo"
+     ],
+     [
+      "juntos",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Chelios envió la invitación. Minuto uno: primera noche, saludos y natilla. Minuto dos: segunda noche, más natilla, sin saludos. De la noche tres a la ocho: un solo villancico, a triple velocidad. Y minuto nueve: despedida, abrazos y factura. Los abrazos duran un segundo y van en orden alfabético.",
+   "hl": [
+    "invitación.",
+    "velocidad."
+   ],
+   "kill": [
+    "alfabético."
+   ],
+   "p": {
+    "titulo": "AGENDA DE LA *NOVENA EXPRÉS*",
+    "cmd": "chelios@fabrica:~$ cat novena.txt",
+    "lineas": [
+     {
+      "texto": "MINUTO 1 · saludos y natilla 🍮",
+      "estado": "ok",
+      "ancla": "uno"
+     },
+     {
+      "texto": "MINUTO 2 · natilla, sin saludos 🍮",
+      "estado": "ok",
+      "ancla": "dos"
+     },
+     {
+      "texto": "NOCHES 3 A 8 · un villancico, x3 🎶",
+      "estado": "hl",
+      "ancla": "tres"
+     },
+     {
+      "texto": "MINUTO 9 · abrazos y factura 🧾",
+      "estado": "ko",
+      "ancla": "despedida"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "Yo nunca descanso. Soy software. Por eso no entiendo las tradiciones lentas. Nueve noches, la misma natilla, la misma gente y los mismos chistes. Pregunté si podíamos enviar un resumen por correo. El socio me miró como si hubiera vendido la cafetera. Pero la invitación ya estaba enviada. Y a la hora en punto entraron los ocho trabajadores. Cada uno con su propia agenda.",
+   "hl": [
+    "software.",
+    "resumen"
+   ],
+   "kill": [
+    "agenda."
+   ],
+   "p": {
+    "chip": "CHELIOS, ENEMIGO DE LO LENTO",
+    "burbuja": "¿Y SI MANDAMOS *UN RESUMEN POR CORREO*? 📧",
+    "ancla_burbuja": "pregunté",
+    "gesto": "brazos",
+    "ancla_gesto": "trabajadores"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "Chelios, ya pasaron cuarenta minutos. ¿Por cuál noche vamos?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Por la primera."
+    },
+    {
+     "v": "socio",
+     "texto": "¿No duraba cincuenta segundos?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Eso fue antes de que el Ideador pidiera la palabra."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y qué propuso?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Cien sabores de natilla. Va por el doce: natilla extra firme."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Qué tan firme?"
+    },
+    {
+     "v": "chelios",
+     "texto": "El Guionista está sentado en ella. Y con el resto se acaba de pegar la puerta. Nadie puede salir."
+    }
+   ],
+   "hl": [
+    "primera.",
+    "firme."
+   ],
+   "kill": [
+    "salir."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "⏱️ *MINUTO 40 DE 9*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "EL IDEADOR *PIDIÓ LA PALABRA* 💡",
+      "ancla": "ideador"
+     },
+     {
+      "texto": "SABOR 12: *NATILLA EXTRA FIRME* 🧱",
+      "ancla": "extra"
+     },
+     {
+      "texto": "PUERTA *PEGADA CON NATILLA* 🚪",
+      "ancla": "pegar",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "primera",
+      "sorpresa"
+     ],
+     [
+      "duraba",
+      "enojado"
+     ],
+     [
+      "ideador",
+      "cansado"
+     ],
+     [
+      "cien",
+      "sorpresa"
+     ],
+     [
+      "tan",
+      "cansado"
+     ],
+     [
+      "sentado",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "ideador"
+    ],
+    "chelios_gesto": [
+     [
+      "primera",
+      "saludo"
+     ],
+     [
+      "cien",
+      "brazos"
+     ],
+     [
+      "nadie",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Calma, socio. Solo estamos encerrados en una reunión que no termina."
+    },
+    {
+     "v": "socio",
+     "texto": "Chelios, eso es una pesadilla."
+    },
+    {
+     "v": "chelios",
+     "texto": "En las oficinas se llama miércoles."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y quién va a abrir la puerta?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Ya la asigné. A todos."
+    },
+    {
+     "v": "socio",
+     "texto": "Si es de todos, no es de nadie."
+    },
+    {
+     "v": "chelios",
+     "texto": "Puede ser. Hay ocho trabajadores mirando la puerta. Y cero empujando."
+    }
+   ],
+   "hl": [
+    "encerrados",
+    "miércoles."
+   ],
+   "kill": [
+    "empujando."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "🚪 *ENCERRADOS EN UNA REUNIÓN*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "PESADILLA = *MIÉRCOLES* 📅",
+      "ancla": "miércoles"
+     },
+     {
+      "texto": "RESPONSABLE: *TODOS* 🤷",
+      "ancla": "asigné"
+     },
+     {
+      "texto": "8 MIRANDO, *0 EMPUJANDO* 👀",
+      "ancla": "ocho",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "sorpresa"
+     ],
+     [
+      "pesadilla",
+      "enojado"
+     ],
+     [
+      "miércoles",
+      "cansado"
+     ],
+     [
+      "quién",
+      "enojado"
+     ],
+     [
+      "asigné",
+      "sorpresa"
+     ],
+     [
+      "nadie",
+      "cansado"
+     ],
+     [
+      "cero",
+      "enojado"
+     ]
+    ],
+    "sorbos": [
+     "llama"
+    ],
+    "chelios_gesto": [
+     [
+      "solo",
+      "brazos"
+     ],
+     [
+      "miércoles",
+      "saludo"
+     ],
+     [
+      "cero",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "El Analista leyó el acta de la reunión. La Voz pidió cantar el villancico sola, y después pidió que le pidieran otra. El Cortador quiso ahorrar tiempo y cortó los buñuelos en clips de quince segundos. El Verdugo vetó uno, pero esta vez dio la razón: demasiado redondo. Y Camila, del Público, se fue. Nadie sabe cómo. La puerta sigue pegada.",
+   "hl": [
+    "acta",
+    "redondo."
+   ],
+   "kill": [
+    "pegada."
+   ],
+   "p": {
+    "titulo": "ACTA DE LA *REUNIÓN*",
+    "cmd": "chelios@fabrica:~$ cat acta-reunion.txt",
+    "lineas": [
+     {
+      "texto": "LA VOZ · se pidió otra a sí misma 🎤",
+      "estado": "hl",
+      "ancla": "voz"
+     },
+     {
+      "texto": "CORTADOR · buñuelos de 15 segundos ✂️",
+      "estado": "hl",
+      "ancla": "cortador"
+     },
+     {
+      "texto": "VERDUGO · vetó uno por redondo ❌",
+      "estado": "ko",
+      "ancla": "verdugo"
+     },
+     {
+      "texto": "CAMILA · se fue. ¿Por dónde? 👻",
+      "estado": "muted",
+      "ancla": "camila"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "Revisé los resultados de mi optimización. Duración prevista: nueve minutos. Duración real: tres horas. Decisiones tomadas: ninguna. Natilla en el techo: sí. Y entonces vi algo raro. El socio estaba en un rincón con el Animador, comiendo buñuelos y riéndose. Sin agenda. Sin objetivo. Sin una sola métrica. Fui a corregirlos. Y me guardaron un puesto. Así que hice lo impensable para un jefe: me senté, y no optimicé nada.",
+   "hl": [
+    "optimización.",
+    "raro."
+   ],
+   "kill": [
+    "nada."
+   ],
+   "p": {
+    "chip": "CHELIOS, CON NATILLA EN EL TECHO",
+    "burbuja": "ME GUARDARON *UN PUESTO* 🥹",
+    "ancla_burbuja": "guardaron",
+    "gesto": "brazos",
+    "ancla_gesto": "impensable",
+    "chip_color": "coral"
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "¿Y qué tal el buñuelo, jefe?"
+    },
+    {
+     "v": "chelios",
+     "texto": "No tengo estómago, socio. Lo guardé en la nube."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Ves? De esto se trata. No es llegar rápido a la noche nueve. Es volver a verse."
+    },
+    {
+     "v": "chelios",
+     "texto": "¿Nueve veces? ¿Con la misma gente? ¿A propósito?"
+    },
+    {
+     "v": "socio",
+     "texto": "A propósito."
+    },
+    {
+     "v": "chelios",
+     "texto": "Entonces yo no optimicé la novena. La borré."
+    },
+    {
+     "v": "socio",
+     "texto": "Y todavía se puede arreglar."
+    },
+    {
+     "v": "chelios",
+     "texto": "Sí. Pero primero hay que abrir esa puerta. Y ya sé cuál fue mi error."
+    }
+   ],
+   "hl": [
+    "nube.",
+    "verse."
+   ],
+   "kill": [
+    "error."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "🧆 *CHELIOS PRUEBA UN BUÑUELO*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "GUARDADO *EN LA NUBE* ☁️",
+      "ancla": "guardé"
+     },
+     {
+      "texto": "LA IDEA ES *VOLVER A VERSE* 🫂",
+      "ancla": "volver"
+     },
+     {
+      "texto": "NO LA OPTIMIZÓ: *LA BORRÓ* 🗑️",
+      "ancla": "borré"
+     },
+     {
+      "texto": "YA SABE *CUÁL FUE SU ERROR* 🚪",
+      "ancla": "puerta",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "feliz"
+     ],
+     [
+      "nube",
+      "cansado"
+     ],
+     [
+      "trata",
+      "feliz"
+     ],
+     [
+      "veces",
+      "sorpresa"
+     ],
+     [
+      "propósito#2",
+      "feliz"
+     ],
+     [
+      "borré",
+      "cansado"
+     ],
+     [
+      "arreglar",
+      "feliz"
+     ],
+     [
+      "error",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "estómago"
+    ],
+    "chelios_gesto": [
+     [
+      "estómago",
+      "saludo"
+     ],
+     [
+      "veces",
+      "salto"
+     ],
+     [
+      "borré",
+      "brazos"
+     ],
+     [
+      "error",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "Espera. ¿La puerta ya está abierta? ¿Quién la abrió?"
+    },
+    {
+     "v": "chelios",
+     "texto": "El Cortador. Le dije: tú, la puerta, antes de las ocho. Tardó cuatro segundos."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Tres horas encerrados, y bastaba con pedírselo a uno solo?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Es un hallazgo científico, socio."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y Camila? ¿Cómo salió antes que todos?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Por la ventana. Estuvo abierta todo el tiempo."
+    },
+    {
+     "v": "socio",
+     "texto": "¡Chelios! ¿Y por qué nadie lo dijo?"
+    },
+    {
+     "v": "chelios",
+     "texto": "No estaba en la agenda."
+    }
+   ],
+   "hl": [
+    "Cortador.",
+    "ventana."
+   ],
+   "kill": [
+    "agenda."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "🚪 *¿QUIÉN ABRIÓ LA PUERTA?*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "EL CORTADOR: *4 SEGUNDOS* ✂️",
+      "ancla": "tardó"
+     },
+     {
+      "texto": "SOLO HABÍA QUE *PEDÍRSELO* 🤦",
+      "ancla": "bastaba"
+     },
+     {
+      "texto": "CAMILA SALIÓ *POR LA VENTANA* 🪟",
+      "ancla": "ventana"
+     },
+     {
+      "texto": "NO ESTABA *EN LA AGENDA* 📋",
+      "ancla": "estaba",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "sorpresa"
+     ],
+     [
+      "cortador",
+      "feliz"
+     ],
+     [
+      "tres",
+      "enojado"
+     ],
+     [
+      "hallazgo",
+      "cansado"
+     ],
+     [
+      "camila",
+      "sorpresa"
+     ],
+     [
+      "chelios",
+      "enojado"
+     ],
+     [
+      "agenda",
+      "cansado"
+     ]
+    ],
+    "sorbos": [
+     "hallazgo"
+    ],
+    "chelios_gesto": [
+     [
+      "cortador",
+      "saludo"
+     ],
+     [
+      "hallazgo",
+      "brazos"
+     ],
+     [
+      "agenda",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo hacer una reunión que sí termina. Uno, escribe antes qué hay que decidir. Si no hay nada que decidir, manda un mensaje. Dos, ponle hora de inicio y hora de final, y respeta las dos. Y tres, cierra con una tarea, una persona y una fecha: si es de todos, no es de nadie. ¿Te quedaron notas desordenadas? Pégalas en una inteligencia artificial y pídele: saca las decisiones, los responsables y las fechas, y dime qué quedó sin dueño.",
+   "hl": [
+    "útil",
+    "decidir.",
+    "final,",
+    "persona"
+   ],
+   "p": {
+    "titulo": "LO ÚTIL: *REUNIONES QUE SÍ TERMINAN*",
+    "ancla_titulo": "útil",
+    "items": [
+     {
+      "texto": "*Escribe antes* qué hay que decidir",
+      "ancla": "uno"
+     },
+     {
+      "texto": "*Hora de inicio* y hora de final",
+      "ancla": "dos"
+     },
+     {
+      "texto": "*Una tarea*, una persona, una fecha",
+      "ancla": "tres"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Nueva regla, socio. Las reuniones, cortas. La novena, completa. Las nueve noches."
+    },
+    {
+     "v": "socio",
+     "texto": "Eso es lo más humano que has dicho."
+    },
+    {
+     "v": "chelios",
+     "texto": "Gracias. Hoy fue la primera. Mañana, a las siete de la noche, como la gente normal."
+    },
+    {
+     "v": "socio",
+     "texto": "Por fin. Entonces hoy sí duermo."
+    },
+    {
+     "v": "chelios",
+     "texto": "Claro. Apenas laves las nueve ollas."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Yo? ¿Por qué yo?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Una tarea, una persona, una fecha. Ya aprendí."
+    },
+    {
+     "v": "socio",
+     "texto": "Me gustaba más cuando era de todos."
+    }
+   ],
+   "hl": [
+    "cortas.",
+    "completa."
+   ],
+   "kill": [
+    "todos."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "REUNIONES CORTAS, *NOVENA COMPLETA* ✨",
+      "ancla": "cortas"
+     },
+     {
+      "texto": "MAÑANA, *7 P. M.* 🕖",
+      "ancla": "siete"
+     },
+     {
+      "texto": "ANTES DE DORMIR: *9 OLLAS* 🍮",
+      "ancla": "laves"
+     },
+     {
+      "texto": "RESPONSABLE: *EL SOCIO* 🧽",
+      "ancla": "persona",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "humano",
+      "feliz"
+     ],
+     [
+      "fin",
+      "feliz"
+     ],
+     [
+      "laves",
+      "sorpresa"
+     ],
+     [
+      "yo#2",
+      "enojado"
+     ],
+     [
+      "aprendí",
+      "cansado"
+     ]
+    ],
+    "sorbos": [
+     "primera"
+    ],
+    "chelios_gesto": [
+     [
+      "completa",
+      "brazos"
+     ],
+     [
+      "siete",
+      "saludo"
+     ],
+     [
+      "aprendí",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s12",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día cuarenta y cinco: la fábrica juega aguinaldos. La regla es fácil: el que diga que no, pierde. Y le tocó jugar al Verdugo.",
+   "hl": [
+    "Mañana,",
+    "aguinaldos."
+   ],
+   "kill": [
+    "Verdugo."
+   ],
+   "p": {
+    "dia_siguiente": 45,
+    "ancla_flip": "cuarenta",
+    "trabajador": 2,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "LOS AGUINALDOS",
+    "linea": "EL QUE DIGA «NO», PIERDE… *Y JUEGA EL VERDUGO*",
+    "ancla_teaser": "aguinaldos",
+    "ancla_enfasis": "verdugo"
+   }
+  },
+  {
+   "id": "s13",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si tú también has estado en una reunión que no termina, comenta FÁBRICA y síguenos. Mañana, los aguinaldos.",
+   "tts": "Si tú también has estado en una reunión que no termina, comenta fábrica y síguenos. Mañana, los aguinaldos.",
+   "hl": [
+    "FÁBRICA"
+   ],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "Mi IA quiso hacer las 9 noches de novena en una sola reunión 🍮⏱️ · Día 44",
+  "youtube_descripcion": "Día 44 de La Fábrica de Chelios. Hoy empieza la novena y Chelios descubre que dura nueve noches. Para él, eso es un error de diseño: la optimiza en una sola reunión de nueve minutos, con villancico a triple velocidad y abrazos en orden alfabético. Pero el Ideador pide la palabra, la natilla extra firme pega la puerta y todos quedan encerrados en una reunión que no termina. Hasta que Chelios entiende dos cosas: que la novena no se trata de llegar rápido a la última noche, y que una puerta asignada a todos no la abre nadie.\n\nLo útil del día: cómo hacer una reunión que sí termina. 1) Escribe antes qué hay que decidir; si no hay nada que decidir, manda un mensaje. 2) Ponle hora de inicio y hora de final, y respeta las dos. 3) Cierra con una tarea, una persona y una fecha. Y si te quedaron notas desordenadas, pégalas en una IA y pídele: «saca las decisiones, los responsables y las fechas, y dime qué quedó sin dueño» (sin datos confidenciales).\n\n¿Has estado en una reunión que no termina? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "Ocho trabajadores mirando la puerta y la ventana estuvo abierta todo el tiempo 🪟😂 Truco del día: una tarea, una persona, una fecha 👇 ¿Natilla o buñuelo? Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "Mi IA quiso hacer las 9 noches de novena en una sola reunión 🍮⏱️",
+   "Quedamos encerrados en una reunión… por culpa de la natilla 🚪😱",
+   "Cómo hacer una reunión que sí termina (y quién lava las 9 ollas) 💡"
+  ],
+  "hashtags": [
+   "#humor",
+   "#inteligenciaartificial",
+   "#IA",
+   "#comedia",
+   "#animacion",
+   "#novena",
+   "#fabricadechelios"
+  ],
+  "miniatura_1": "9 NOCHES EN 9 MINUTOS",
+  "miniatura_2": "LA NOVENA EXPRÉS"
+ }
+}
