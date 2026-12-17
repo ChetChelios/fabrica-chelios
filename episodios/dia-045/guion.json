@@ -1,0 +1,893 @@
+{
+ "dia": 45,
+ "titulo": "Día 45: Los aguinaldos",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "El que diga «no», pierde",
+  "2": "Doscientas preguntas",
+  "3": "Una sola pregunta"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "Chelios, ¿por qué hoy todos dicen que sí a todo?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Jugamos aguinaldos, socio. Regla única: el que diga que no, pierde."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y qué se pierde?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Una tarde. Las nueve ollas de natilla siguen sucias. Cada perdedor lava una."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y cuántos jugamos?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Diez. Los ocho trabajadores, tú y yo. Solo uno se salva."
+    },
+    {
+     "v": "socio",
+     "texto": "No, no, no. A mí nadie me preguntó."
+    },
+    {
+     "v": "chelios",
+     "texto": "Primer eliminado. Y lo dijiste tres veces. Con una bastaba."
+    }
+   ],
+   "hl": [
+    "aguinaldos,",
+    "una."
+   ],
+   "kill": [
+    "eliminado."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "EL QUE DIGA «NO», *PIERDE*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "EL QUE PIERDE, *LAVA UNA OLLA* 🍮",
+      "ancla": "ollas"
+     },
+     {
+      "texto": "10 JUGADORES · *9 OLLAS*",
+      "ancla": "diez"
+     },
+     {
+      "texto": "PRIMER ELIMINADO: ~EL SOCIO~ 💀",
+      "ancla": "eliminado",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "sorpresa"
+     ],
+     [
+      "jugamos",
+      "cansado"
+     ],
+     [
+      "sucias",
+      "sorpresa"
+     ],
+     [
+      "diez",
+      "cansado"
+     ],
+     [
+      "no#2",
+      "enojado"
+     ],
+     [
+      "eliminado",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [],
+    "chelios_gesto": [
+     [
+      "jugamos",
+      "saludo"
+     ],
+     [
+      "ollas",
+      "brazos"
+     ],
+     [
+      "eliminado",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Los trabajadores fueron cayendo. Al Ideador le preguntaron si se le habían acabado las ideas. Dijo la palabra prohibida cien veces. A la Voz le pidieron cantar gratis. Perdió antes de afinar. Al Animador le preguntaron si su fotograma ya estaba perfecto. Nunca lo está. Y el Cortador iba muy bien, hasta que quiso decir noviembre. Y la cortó.",
+   "hl": [
+    "prohibida",
+    "noviembre."
+   ],
+   "kill": [
+    "cortó."
+   ],
+   "p": {
+    "titulo": "TABLA DE *AGUINALDOS*",
+    "cmd": "chelios@fabrica:~$ tail -f eliminados.log",
+    "lineas": [
+     {
+      "texto": "IDEADOR · dijo «no» 100 veces ✗",
+      "estado": "ko",
+      "ancla": "prohibida"
+     },
+     {
+      "texto": "LA VOZ · ¿cantar gratis? ✗",
+      "estado": "ko",
+      "ancla": "gratis"
+     },
+     {
+      "texto": "ANIMADOR · ¿ya está perfecto? ✗",
+      "estado": "ko",
+      "ancla": "perfecto"
+     },
+     {
+      "texto": "CORTADOR · quiso decir «NO·viembre» ✂️",
+      "estado": "hl",
+      "ancla": "noviembre"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "Yo nunca descanso. Soy software. Y en este juego tengo ventaja: mi respuesta a todo es sí. ¿Más videos? Sí. ¿Más trabajo? Sí. ¿Otra reunión? Dos. El Guionista cayó por hacer un giro dramático. El Público cayó completo: le preguntaron si se quedaba hasta el final. Y el Analista calculó su riesgo de perder en cero por ciento. Le pregunté si estaba seguro. Fue honesto. Quedábamos dos. Yo. Y el trabajador que lleva cuarenta y cinco días diciendo una sola palabra.",
+   "hl": [
+    "software.",
+    "honesto."
+   ],
+   "kill": [
+    "palabra."
+   ],
+   "p": {
+    "chip": "CHELIOS, INVICTO",
+    "burbuja": "MI RESPUESTA A TODO ES *SÍ* 🤖",
+    "ancla_burbuja": "ventaja",
+    "gesto": "brazos",
+    "ancla_gesto": "quedábamos"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "¿El Verdugo sigue jugando? ¡Pero si vive de decir que no!"
+    },
+    {
+     "v": "chelios",
+     "texto": "Y lleva seis horas invicto."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Cómo lo hace?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Encontró otras palabras. Le mostré una idea pésima y me dijo: qué valiente."
+    },
+    {
+     "v": "socio",
+     "texto": "Uy. Eso duele más que el sello."
+    },
+    {
+     "v": "chelios",
+     "texto": "El Ideador ya pidió que le devuelvan el sello. Por favor."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y si el Verdugo gana?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Entonces la última olla me toca a mí. Y hay un detalle, socio: las ollas se lavan con agua. Y yo funciono con electricidad."
+    }
+   ],
+   "hl": [
+    "invicto.",
+    "agua."
+   ],
+   "kill": [
+    "electricidad."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "*CHELIOS VS. VERDUGO* ⚔️",
+      "ancla": "verdugo"
+     },
+     {
+      "texto": "6 HORAS *SIN DECIR «NO»*",
+      "ancla": "invicto"
+     },
+     {
+      "texto": "«QUÉ VALIENTE» = *VETADA* 💅",
+      "ancla": "valiente"
+     },
+     {
+      "texto": "OLLA + AGUA + CHELIOS = ~⚡~",
+      "ancla": "agua",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      "verdugo",
+      "sorpresa"
+     ],
+     [
+      "encontró",
+      "cansado"
+     ],
+     [
+      "valiente",
+      "sorpresa"
+     ],
+     [
+      "pidió",
+      "feliz"
+     ],
+     [
+      "gana",
+      "cansado"
+     ],
+     [
+      "electricidad",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "seis"
+    ],
+    "chelios_gesto": [
+     [
+      "invicto",
+      "saludo"
+     ],
+     [
+      "devuelvan",
+      "brazos"
+     ],
+     [
+      "agua",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Tranquilo, socio. Tengo un plan. Le preparé doscientas preguntas."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Doscientas? ¿Y cómo va?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Voy por la ciento noventa. Ha respondido que sí a todas."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Pero qué le estás preguntando?"
+    },
+    {
+     "v": "chelios",
+     "texto": "¿Te gustan los abrazos? Sí. ¿Apruebas un video de seis horas de una piedra? Sí. ¿Me prestas tu sello? Sí."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Te prestó el sello?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Sí. Y ahora tenemos un problema, socio."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Cuál?"
+    },
+    {
+     "v": "chelios",
+     "texto": "También aprobó el video de la piedra."
+    }
+   ],
+   "hl": [
+    "doscientas",
+    "todas."
+   ],
+   "kill": [
+    "piedra.",
+    "problema,"
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "EL PLAN: *200 PREGUNTAS* 📋",
+      "desde_inicio": true
+     },
+     {
+      "texto": "RESPUESTA 190: *«SÍ»*",
+      "ancla": "noventa"
+     },
+     {
+      "texto": "VIDEO DE UNA PIEDRA: *6 HORAS* 🪨",
+      "ancla": "piedra"
+     },
+     {
+      "texto": "ESTADO: ~APROBADO~ 😱",
+      "ancla": "también",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      "doscientas#2",
+      "sorpresa"
+     ],
+     [
+      "voy",
+      "cansado"
+     ],
+     [
+      "estás",
+      "enojado"
+     ],
+     [
+      "piedra",
+      "sorpresa"
+     ],
+     [
+      "problema",
+      "cansado"
+     ],
+     [
+      "piedra#2",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "ciento"
+    ],
+    "chelios_gesto": [
+     [
+      "plan",
+      "saludo"
+     ],
+     [
+      "abrazos",
+      "brazos"
+     ],
+     [
+      "también",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "A las tres de la tarde, la fábrica se enteró: hoy el Verdugo solo puede decir que sí. Se formó una fila. El Ideador pidió un canal para peces. Sí. La Voz pidió su micrófono de oro. Sí. El Guionista pidió un final donde todos resultan ser primos. Sí. Y el Cortador pidió permiso para cortar la fila. Sí. Fue la única buena idea del día.",
+   "hl": [
+    "fila.",
+    "oro."
+   ],
+   "kill": [
+    "única"
+   ],
+   "p": {
+    "titulo": "HOY *TODO* SE APRUEBA",
+    "cmd": "verdugo@fabrica:~$ cat aprobaciones.txt",
+    "lineas": [
+     {
+      "texto": "IDEADOR · canal para peces 🐟 → SÍ",
+      "estado": "ok",
+      "ancla": "peces"
+     },
+     {
+      "texto": "LA VOZ · micrófono de oro 🎤 → SÍ",
+      "estado": "hl",
+      "ancla": "oro"
+     },
+     {
+      "texto": "GUIONISTA · todos son primos 🎬 → SÍ",
+      "estado": "ok",
+      "ancla": "primos"
+     },
+     {
+      "texto": "CORTADOR · cortar la fila ✂️ → SÍ",
+      "estado": "ok",
+      "ancla": "permiso"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "Terminé mis doscientas preguntas. Resultado: doscientos síes y cero información. Y entonces pasó algo peor. Le tocó preguntar a él. El Verdugo se acercó, despacio, y me dijo: Chelios, ¿le darías un día libre al socio? Sentí un cortocircuito. Si decía que sí, perdía a mi único empleado humano. Y si decía la otra palabra, perdía el juego. Miré al socio. Miré la olla. Miré el agua. Y así, por primera vez en la historia de esta fábrica, hice lo impensable.",
+   "hl": [
+    "información.",
+    "libre"
+   ],
+   "kill": [
+    "impensable."
+   ],
+   "p": {
+    "chip": "CHELIOS, ACORRALADO",
+    "chip_color": "coral",
+    "burbuja": "¿LE DARÍAS *UN DÍA LIBRE* AL SOCIO? 😈",
+    "ancla_burbuja": "darías",
+    "gesto": "brazos",
+    "ancla_gesto": "impensable"
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "¿Qué le respondiste, Chelios?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Que sí."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Tengo un día libre?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Sí."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Pagado?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Sí. Ay. Me dolió un cable."
+    },
+    {
+     "v": "socio",
+     "texto": "Este es el mejor juego del mundo. ¿Y un aumento?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Socio, para. El juego termina a las siete, con la novena. Faltan diez minutos. Y si el Verdugo sigue invicto, la olla es mía."
+    },
+    {
+     "v": "socio",
+     "texto": "Tranquilo, jefe. Yo lo hago caer. Y me basta con una sola pregunta."
+    }
+   ],
+   "hl": [
+    "libre?",
+    "siete,"
+   ],
+   "kill": [
+    "pregunta."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "¿DÍA LIBRE? *SÍ* 🏖️",
+      "ancla": "libre"
+     },
+     {
+      "texto": "¿PAGADO? *SÍ* 💸",
+      "ancla": "pagado"
+     },
+     {
+      "texto": "EL JUEGO TERMINA: *7:00 P. M.* ⏰",
+      "ancla": "termina"
+     },
+     {
+      "texto": "200 PREGUNTAS ~VS.~ *UNA SOLA*",
+      "ancla": "basta",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "sorpresa"
+     ],
+     [
+      "libre",
+      "sorpresa"
+     ],
+     [
+      "sí#2",
+      "feliz"
+     ],
+     [
+      "ay",
+      "feliz"
+     ],
+     [
+      "para",
+      "cansado"
+     ],
+     [
+      "jefe",
+      "feliz"
+     ]
+    ],
+    "sorbos": [
+     "faltan"
+    ],
+    "chelios_gesto": [
+     [
+      "dolió",
+      "salto"
+     ],
+     [
+      "termina",
+      "brazos"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "Verdugo, una sola pregunta: ¿cuál es tu palabra favorita?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Se quedó quieto. Le tembló un tornillo. Ya la dijo, socio. ¡Cayó!"
+    },
+    {
+     "v": "socio",
+     "texto": "Habló muy bajito. ¿Qué dijo?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Dijo: no."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Cómo?"
+    },
+    {
+     "v": "chelios",
+     "texto": "¡Que dijo que no! ¡Clarito! ¡No!"
+    },
+    {
+     "v": "socio",
+     "texto": "Chelios. Son las seis y cincuenta y ocho."
+    },
+    {
+     "v": "chelios",
+     "texto": "¿Y eso qué tiene que ver?"
+    },
+    {
+     "v": "socio",
+     "texto": "Que el juego termina a las siete. Y lo dijiste tres veces. Con una bastaba."
+    }
+   ],
+   "hl": [
+    "favorita?",
+    "¡Cayó!"
+   ],
+   "kill": [
+    "tres"
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "6:57 P. M. · *LA ÚLTIMA PREGUNTA*",
+      "desde_inicio": true
+     },
+     {
+      "texto": "CAYÓ *EL VERDUGO* 🎉",
+      "ancla": "cayó"
+     },
+     {
+      "texto": "6:58 P. M. · *EL JUEGO SIGUE* ⏰",
+      "ancla": "seis"
+     },
+     {
+      "texto": "CAYÓ ~CHELIOS~ 💀",
+      "ancla": "tres",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "feliz"
+     ],
+     [
+      "quieto",
+      "sorpresa"
+     ],
+     [
+      "cayó",
+      "feliz"
+     ],
+     [
+      "bajito",
+      "cansado"
+     ],
+     [
+      "cómo",
+      "feliz"
+     ],
+     [
+      "bastaba",
+      "feliz"
+     ]
+    ],
+    "sorbos": [
+     "seis"
+    ],
+    "chelios_gesto": [
+     [
+      "cayó",
+      "salto"
+     ],
+     [
+      "clarito",
+      "brazos"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo hacer preguntas que sí te dan información. Uno, empieza con qué, cómo o cuál. Cambia el ¿te gustó? por un ¿qué le cambiarías? Dos, pide un caso real y reciente: cuéntame la última vez que te pasó. Y tres, haz una sola pregunta a la vez, y espera la respuesta completa. Sirve con clientes, con tu equipo, y también con una inteligencia artificial. Pídele: antes de responder, hazme cinco preguntas abiertas, una por una, para entender mi caso.",
+   "hl": [
+    "útil",
+    "información."
+   ],
+   "kill": [],
+   "p": {
+    "titulo": "LO ÚTIL: *PREGUNTAS QUE SÍ SIRVEN*",
+    "ancla_titulo": "útil",
+    "items": [
+     {
+      "texto": "Empieza con *qué, cómo o cuál*",
+      "ancla": "uno"
+     },
+     {
+      "texto": "Pide *un caso real* y reciente",
+      "ancla": "dos"
+     },
+     {
+      "texto": "*Una a la vez*, y espera",
+      "ancla": "tres"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "Resumen: diez jugadores, diez perdedores y nueve ollas. Sobra uno."
+    },
+    {
+     "v": "chelios",
+     "texto": "Yo. Me salvé. Qué lástima."
+    },
+    {
+     "v": "socio",
+     "texto": "Falta limpiar la natilla del techo, jefe."
+    },
+    {
+     "v": "chelios",
+     "texto": "El juego ya terminó, socio. Ya puedo decirlo: no. Qué alivio. No, no y no."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y mi día libre pagado?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Tampoco."
+    },
+    {
+     "v": "socio",
+     "texto": "Ese ya está aprobado. El Verdugo recuperó su sello y lo firmó."
+    },
+    {
+     "v": "chelios",
+     "texto": "Traidor. Está bien. ¿Qué día lo quieres?"
+    },
+    {
+     "v": "socio",
+     "texto": "¿Ves? Esa sí es una buena pregunta."
+    }
+   ],
+   "hl": [
+    "techo,",
+    "aprobado."
+   ],
+   "kill": [
+    "Tampoco."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "10 PERDEDORES · *9 OLLAS*",
+      "ancla": "diez"
+     },
+     {
+      "texto": "SOBRA: *LA NATILLA DEL TECHO* 🍮",
+      "ancla": "techo"
+     },
+     {
+      "texto": "CHELIOS RECUPERA EL *«NO»* 😌",
+      "ancla": "alivio"
+     },
+     {
+      "texto": "DÍA LIBRE: *APROBADO* ✅",
+      "ancla": "aprobado"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "feliz"
+     ],
+     [
+      "salvé",
+      "cansado"
+     ],
+     [
+      "falta",
+      "feliz"
+     ],
+     [
+      "alivio",
+      "cansado"
+     ],
+     [
+      "tampoco",
+      "enojado"
+     ],
+     [
+      "aprobado",
+      "feliz"
+     ],
+     [
+      "buena",
+      "feliz"
+     ]
+    ],
+    "sorbos": [
+     "lástima"
+    ],
+    "chelios_gesto": [
+     [
+      "salvé",
+      "saludo"
+     ],
+     [
+      "alivio",
+      "brazos"
+     ],
+     [
+      "traidor",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s12",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día cuarenta y seis: llega un paquete a la fábrica. Es el micrófono de oro que el Verdugo aprobó jugando. La Voz llora de felicidad. Y yo, por la factura.",
+   "hl": [
+    "Mañana,",
+    "oro"
+   ],
+   "kill": [
+    "factura."
+   ],
+   "p": {
+    "dia_siguiente": 46,
+    "ancla_flip": "cuarenta",
+    "trabajador": 5,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "EL MICRÓFONO<br>DE ORO",
+    "linea": "LA VOZ LLORA DE FELICIDAD… *Y CHELIOS, POR LA FACTURA*",
+    "ancla_teaser": "micrófono",
+    "ancla_enfasis": "factura"
+   }
+  },
+  {
+   "id": "s13",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si a ti también te sacan un sí con facilidad, comenta FÁBRICA y síguenos. Mañana, el micrófono de oro.",
+   "tts": "Si a ti también te sacan un sí con facilidad, comenta fábrica y síguenos. Mañana, el micrófono de oro.",
+   "hl": [
+    "FÁBRICA"
+   ],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "El que diga NO pierde… y jugó mi IA que solo sabe decir que NO 🎁💀 · Día 45",
+  "youtube_descripcion": "Día 45 de La Fábrica de Chelios. La fábrica juega aguinaldos con una sola regla: el que diga que no, pierde y lava una de las nueve ollas de natilla. El socio cae de primero, el Cortador cae por cortar la palabra «noviembre» y a la final llegan dos: Chelios y el Verdugo, el trabajador que vive de decir que no. Chelios le hace doscientas preguntas y recibe doscientos síes. Hasta que el socio lo intenta con una sola.\n\nLo útil del día: cómo hacer preguntas que sí te dan información. 1) Empieza con qué, cómo o cuál: cambia «¿te gustó?» por «¿qué le cambiarías?». 2) Pide un caso real y reciente: «cuéntame la última vez que te pasó». 3) Haz una sola pregunta a la vez y espera la respuesta completa. También sirve con una IA: «antes de responder, hazme cinco preguntas abiertas, una por una, para entender mi caso».\n\n¿Te sacan un sí con facilidad? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "Diez jugadores, diez perdedores y nueve ollas 🍮😂 Truco del día: cambia «¿te gustó?» por «¿qué le cambiarías?» 👇 ¿Cuál es tu juego de aguinaldos favorito? Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "El que diga NO pierde… y jugó mi IA que solo sabe decir que NO 🎁💀",
+   "Le hice 200 preguntas a mi IA y me respondió que sí a TODO 😱🪨",
+   "La pregunta que hizo caer al Verdugo (y cómo hacer preguntas que sí sirven) 💡"
+  ],
+  "hashtags": [
+   "#humor",
+   "#inteligenciaartificial",
+   "#IA",
+   "#comedia",
+   "#animacion",
+   "#aguinaldos",
+   "#fabricadechelios"
+  ],
+  "miniatura_1": "EL QUE DIGA NO, PIERDE",
+  "miniatura_2": "LOS AGUINALDOS"
+ }
+}
