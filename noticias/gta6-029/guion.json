@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-029",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 29",
+  "titulo": "GTA 6: policía <i>en todo</i>",
+  "subtitulo": "(hasta por botar basura)",
+  "portada": "35 delitos",
+  "intro": {
+    "texto": "En GTA seis, la policía reacciona hasta si botas basura. Cinco datos. Ojo con el tres.",
+    "tts": "En Yitiéi seis, la policía reacciona hasta si botas basura. Cinco datos. Ojo con el tres."
+  },
+  "items": [
+    {
+      "etiqueta": "35 delitos",
+      "estilo": "synth",
+      "texto": "Uno: el youtuber Any Austin contó al menos treinta y cinco cosas que hacen reaccionar a la policía. Trece son nuevas en la serie: botar basura, grabar a un policía o frenarle en seco a una patrulla.",
+      "tts": "Uno: el yutúber Eni Ostin contó al menos treinta y cinco cosas que hacen reaccionar a la policía. Trece son nuevas en la serie: botar basura, grabar a un policía o frenarle en seco a una patrulla.",
+      "card": {
+        "grande": "35 DELITOS",
+        "linea": "13 NUNCA VISTOS EN LA SERIE",
+        "nota": "Critical Hits · 15 dic"
+      }
+    },
+    {
+      "etiqueta": "ropa perdida",
+      "estilo": "neon",
+      "texto": "Dos: en Xbox, si te desaparece la ropa o los carros de la Ultimate Edition, cierra el juego del todo y ábrelo otra vez. A algunos les funciona. Rockstar no ha confirmado la causa.",
+      "tts": "Dos: en Equisbox, si te desaparece la ropa o los carros de la Óltimet Edíshon, cierra el juego del todo y ábrelo otra vez. A algunos les funciona. Rókstar no ha confirmado la causa.",
+      "card": {
+        "filas": [
+          {
+            "texto": "CIERRA TODO",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "Y REABRE",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "SIN PARCHE",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Notebookcheck · 16 dic"
+      }
+    },
+    {
+      "etiqueta": "tatuaje secreto",
+      "estilo": "synth",
+      "texto": "Tres: en la tienda de tatuajes Electric Fang, usa la máquina de arcade. El local se llena de neón y se desbloquea un tatuaje secreto. Ojo: necesitas la Ultimate Edition.",
+      "tts": "Tres: en la tienda de tatuajes Eléctric Fang, usa la máquina de arkéid. El local se llena de neón y se desbloquea un tatuaje secreto. Ojo: necesitas la Óltimet Edíshon.",
+      "card": {
+        "grande": "SECRETO",
+        "linea": "ELECTRIC FANG · VICE CITY",
+        "nota": "PlayStation LifeStyle · 15 dic"
+      }
+    },
+    {
+      "etiqueta": "casa navideña",
+      "estilo": "neon",
+      "texto": "Cuatro: en Key Lento, sobre Sunset Drive, hay una casa de Navidad con renos en el techo, y se enciende al atardecer. Rockstar no ha anunciado ningún evento navideño para GTA seis.",
+      "tts": "Cuatro: en Ki Lento, sobre Sánset Dráiv, hay una casa de Navidad con renos en el techo, y se enciende al atardecer. Rókstar no ha anunciado ningún evento navideño para Yitiéi seis.",
+      "card": {
+        "filas": [
+          {
+            "texto": "KEY LENTO",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "SUNSET DRIVE",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "AL ATARDECER",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "cut.pro · 17 dic · GameBrief"
+      }
+    },
+    {
+      "etiqueta": "carro gratis",
+      "estilo": "synth",
+      "texto": "Y cinco: donde sí hay Navidad es en GTA Online. Desde hoy y hasta el seis de enero, la camioneta MonstroCiti es gratis para todos.",
+      "tts": "Y cinco: donde sí hay Navidad es en Yitiéi Online. Desde hoy y hasta el seis de enero, la camioneta Monstrosíti es gratis para todos.",
+      "card": {
+        "grande": "$0",
+        "linea": "MONSTROCITI · HASTA EL 6 ENE",
+        "nota": "Rockstar Games · GTA Online"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Cuál fue tu delito más tonto? Comenta GTA y sígueme.",
+    "tts": "¿Cuál fue tu delito más tonto? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "Al menos 35 acciones que provocan reacción policial o nivel de búsqueda, 13 nuevas en la serie (botar basura, grabar a un policía, frenar de golpe frente a la policía, etc.): video de Any Austin, vía Critical Hits (15 dic 2026); GamesRadar (15 dic 2026)",
+    "Contenido de la Ultimate Edition que desaparece en Xbox al volver con Quick Resume; cerrar del todo y reabrir ayudó a algunos, no a todos; ni Rockstar ni Microsoft confirman la causa y en PS5 hay casos parecidos: Notebookcheck (16 dic 2026); Generación Xbox (16 dic 2026)",
+    "Máquina de arcade de Electric Fang Tattoo (Stockyard, Vice City; requiere Ultimate Edition; Lucia se tatúa desde el capítulo 2): PlayStation LifeStyle / ComingSoon (15 dic 2026)",
+    "Casa de Navidad en Sunset Drive, Key Lento; se enciende al atardecer: cut.pro (17 dic 2026), Magic Game World (act. 7 dic 2026). Sin evento navideño anunciado para GTA 6: GameBrief (revisión del 15 dic 2026)",
+    "MonstroCiti gratis en GTA Online del 17 dic 2026 al 6 ene 2027: Rockstar Newswire (3 dic 2026); The Click (17 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "GTA 6: te persiguen hasta por BOTAR BASURA 🗑️🚨 y 4 datos más (ojo con el 3) #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (17 dic 2026). Sin spoilers de la historia. 1) El youtuber Any Austin contó al menos 35 acciones que hacen reaccionar a la policía; 13 son nuevas en la serie, como botar basura, grabar a un policía o frenarle en seco a una patrulla (algunas solo causan una advertencia). 2) En Xbox hay jugadores que pierden ropa y carros de la Ultimate Edition al volver con Quick Resume: a algunos les sirvió cerrar el juego del todo y reabrirlo, o apagar Quick Resume para este juego. Rockstar no ha confirmado la causa y también hay casos parecidos en PS5. 3) En la tienda Electric Fang (barrio Stockyard, Vice City) la máquina de arcade llena el local de neón y desbloquea un tatuaje secreto; necesitas la Ultimate Edition. 4) En Key Lento, sobre Sunset Drive, hay una casa de Navidad que se enciende al atardecer. Rockstar no ha anunciado ningún evento navideño para GTA 6. 5) En GTA Online, la Maibatsu MonstroCiti es gratis para todos del 17 de diciembre al 6 de enero.\n\n¿Cuál fue tu delito más tonto? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "🚨 ¿Cuál fue tu delito más tonto en GTA 6? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮☀️",
+    "tiktok": "En GTA 6 la policía reacciona hasta si botas basura 🗑️🚨 (un youtuber contó 35 delitos, 13 nuevos). Además: qué hacer si Xbox te borra la ropa de la Ultimate Edition, un tatuaje secreto en Electric Fang, la casa de Navidad de Key Lento y un carro gratis en GTA Online hasta el 6 de enero. Sin spoilers. ¿Cuál fue tu delito más tonto?",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#ViceCity",
+      "#gaming",
+      "#noticiasgamer",
+      "#fabricadechelios"
+    ]
+  }
+}
