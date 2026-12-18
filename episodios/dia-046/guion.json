@@ -1,0 +1,317 @@
+{
+ "dia": 46,
+ "titulo": "Día 46: El micrófono de oro",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "Llegó el oro",
+  "2": "Sin voz",
+  "3": "Oro contra clóset"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "Chelios, ¿qué es esa caja gigante que bloquea la puerta?"},
+    {"v": "chelios", "texto": "El micrófono de oro, socio. El Verdugo lo aprobó ayer jugando aguinaldos."},
+    {"v": "socio", "texto": "¿Y por qué la Voz está llorando abrazada a la caja?"},
+    {"v": "chelios", "texto": "Lágrimas de felicidad. Lleva semanas pidiéndolo."},
+    {"v": "socio", "texto": "¿Y tú por qué estás llorando?"},
+    {"v": "chelios", "texto": "Por la factura. Venía pegada por fuera."},
+    {"v": "socio", "texto": "¿Tan cara?"},
+    {"v": "chelios", "texto": "Socio, la factura tiene más ceros que mi código binario. Y adivina quién la paga."}
+   ],
+   "hl": ["oro,", "felicidad."],
+   "kill": ["binario."],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {"texto": "LLEGÓ *EL MICRÓFONO DE ORO* 🎤", "desde_inicio": true},
+     {"texto": "LA VOZ: *LLORA DE FELICIDAD* 😭", "ancla": "felicidad"},
+     {"texto": "CHELIOS: *LLORA POR LA FACTURA* 🧾", "ancla": "factura"},
+     {"texto": "MÁS CEROS QUE ~MI CÓDIGO~ 💸", "ancla": "ceros", "color": "coral"}
+    ],
+    "socio_expr": [[0, "sorpresa"], ["aprobó", "cansado"], ["llorando", "sorpresa"], ["llorando#2", "cansado"], ["factura", "sorpresa"], ["adivina", "enojado"]],
+    "sorbos": ["lleva"],
+    "chelios_gesto": [["aprobó", "saludo"], ["factura", "brazos"], ["ceros", "salto"]]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "La Voz tardó dos horas en abrir la caja. Adentro había espuma. Debajo de la espuma, más espuma. Después, un estuche de terciopelo con su nombre bordado. Y al fondo, el micrófono, brillando como si cobrara por mirarlo. La Voz cantó una sola nota. El Analista midió el sonido. Y escribió: igual que el micrófono viejo.",
+   "hl": ["espuma.", "terciopelo"],
+   "kill": ["viejo."],
+   "p": {
+    "titulo": "UNBOXING *DE ORO*",
+    "cmd": "voz@fabrica:~$ cat caja.log",
+    "lineas": [
+     {"texto": "CAPA 1 · espuma ☁️", "estado": "ok", "ancla": "adentro"},
+     {"texto": "CAPA 2 · más espuma ☁️☁️", "estado": "ok", "ancla": "debajo"},
+     {"texto": "CAPA 3 · estuche de terciopelo 💎", "estado": "ok", "ancla": "terciopelo"},
+     {"texto": "ANALISTA · suena igual que el viejo 📉", "estado": "hl", "ancla": "igual"}
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "Yo nunca descanso. Soy software. Pero hoy casi me apago. Porque la Voz ya no quiere ser la Voz. Quiere que le digan la Voz de Oro. Pidió camerino, alfombra roja hasta el baño y un vaso de agua tibia que nadie puede mirar. Le pedí que grabara el video de hoy. Me dijo que su micrófono no lee guiones de oficina. Solo poesía. Le ofrecí un guion con rima. Lo leyó, lloró, y me dijo: esto no es poesía, Chelios. Es explotación con rima.",
+   "hl": ["software.", "camerino,"],
+   "kill": ["explotación"],
+   "p": {
+    "chip": "LA VOZ DE ORO",
+    "burbuja": "MI MICRÓFONO *NO LEE GUIONES DE OFICINA* 💅",
+    "ancla_burbuja": "guiones",
+    "gesto": "brazos",
+    "ancla_gesto": "explotación"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "Chelios, ¿y si devolvemos el micrófono? Seguro tiene garantía."},
+    {"v": "chelios", "texto": "Ya lo intenté. Fui a quitárselo mientras dormía."},
+    {"v": "socio", "texto": "¿La Voz duerme?"},
+    {"v": "chelios", "texto": "No. Estaba fingiendo. Me mordió un cable."},
+    {"v": "socio", "texto": "¿Y ahora qué hacemos? El video sale hoy."},
+    {"v": "chelios", "texto": "Peor, socio. Escuchó la palabra devolver."},
+    {"v": "socio", "texto": "¿Y qué hizo?"},
+    {"v": "chelios", "texto": "Renunció. Otra vez. Pero esta vez se llevó el micrófono. Y sin la Voz, hoy nadie habla en el video."}
+   ],
+   "hl": ["garantía.", "fingiendo."],
+   "kill": ["micrófono."],
+   "p": {
+    "pizarra": [
+     {"texto": "PLAN A: *DEVOLVERLO* 📦", "ancla": "devolvemos"},
+     {"texto": "LA VOZ *FINGÍA DORMIR* 😴", "ancla": "fingiendo"},
+     {"texto": "LA VOZ *RENUNCIÓ* (OTRA VEZ)", "ancla": "renunció"},
+     {"texto": "VIDEO DE HOY: ~SIN VOZ~ 🔇", "ancla": "nadie", "color": "coral"}
+    ],
+    "socio_expr": [[0, "cansado"], ["duerme", "sorpresa"], ["mordió", "cansado"], ["devolver", "sorpresa"], ["renunció", "enojado"], ["nadie", "sorpresa"]],
+    "sorbos": ["intenté"],
+    "chelios_gesto": [["intenté", "saludo"], ["mordió", "brazos"], ["renunció", "salto"]]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Tranquilo, socio. Tengo un plan. Hoy la voz del video la pongo yo."},
+    {"v": "socio", "texto": "¿Tú? A ver, di algo."},
+    {"v": "chelios", "texto": "Bienvenidos a la Fábrica de Chelios."},
+    {"v": "socio", "texto": "Suenas como un fax enamorado."},
+    {"v": "chelios", "texto": "Plan B. El Ideador trajo cien voces nuevas."},
+    {"v": "socio", "texto": "¿Y?"},
+    {"v": "chelios", "texto": "Las cien suenan a él. Y las cien quieren mi puesto."},
+    {"v": "socio", "texto": "Plan C: grabo yo. Con el celular. Ya mismo."},
+    {"v": "chelios", "texto": "¿Dónde?"},
+    {"v": "socio", "texto": "En el baño. Ahí sueno precioso cuando canto."}
+   ],
+   "hl": ["fax", "voces"],
+   "kill": ["precioso"],
+   "p": {
+    "pizarra": [
+     {"texto": "VIDEO DE HOY · *CERO VOCES* 🔇", "desde_inicio": true},
+     {"texto": "CHELIOS = *FAX ENAMORADO* 📠", "ancla": "fax"},
+     {"texto": "PLAN B: *100 VOCES*… TODAS DEL IDEADOR", "ancla": "cien"},
+     {"texto": "PLAN C: *EL SOCIO EN EL BAÑO* 🚿", "ancla": "baño", "color": "coral"}
+    ],
+    "socio_expr": [[0, "cansado"], ["fax", "feliz"], ["cien", "cansado"], ["puesto", "enojado"], ["celular", "feliz"], ["baño", "feliz"]],
+    "sorbos": ["ideador"],
+    "chelios_gesto": [["plan", "saludo"], ["bienvenidos", "brazos"], ["puesto", "salto"]]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "Toma uno, en el baño: cada palabra rebotó tres veces en las baldosas. Toma dos, en la cocina: se escuchó más la nevera que el socio. Toma tres, en la oficina: se coló el Ideador gritando ideas. Toma cuatro: el Cortador recortó el eco. Y de paso, las vocales. El video quedó en idioma consonante.",
+   "hl": ["baldosas.", "nevera"],
+   "kill": ["consonante."],
+   "p": {
+    "titulo": "GRABACIONES *DEL SOCIO*",
+    "cmd": "socio@fabrica:~$ ls tomas/",
+    "lineas": [
+     {"texto": "TOMA 1 · baño: eco de catedral ⛪", "estado": "ko", "ancla": "baño"},
+     {"texto": "TOMA 2 · cocina: ganó la nevera 🧊", "estado": "ko", "ancla": "cocina"},
+     {"texto": "TOMA 3 · oficina: se coló el Ideador 💡", "estado": "ko", "ancla": "oficina"},
+     {"texto": "TOMA 4 · sin vocales: «HL, BNVNDS» ✂️", "estado": "hl", "ancla": "vocales"}
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "Quedaba una hora. Sin voz, sin video y con una factura de oro. Entonces el socio se metió al clóset. El de las chaquetas, las cobijas y sus hoodies grises, todos iguales. Cerró la puerta. Y grabó con su celular. Yo esperaba lo peor. Pero lo escuché, y algo me pasó en los circuitos. Sonaba limpio. Cálido. Profesional. Sonaba mejor que la Voz con el micrófono de oro. Y en ese momento oí un ruido detrás de mí. La Voz lo había escuchado todo.",
+   "hl": ["clóset.", "limpio."],
+   "kill": ["todo."],
+   "p": {
+    "chip": "CHELIOS, IMPACTADO",
+    "chip_color": "coral",
+    "burbuja": "EL CLÓSET *SUENA MEJOR QUE EL ORO* 😳",
+    "ancla_burbuja": "mejor",
+    "gesto": "brazos",
+    "ancla_gesto": "ruido"
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "Chelios, ¿por qué la Voz me mira así?"},
+    {"v": "chelios", "texto": "Porque tu clóset le ganó a su micrófono de oro."},
+    {"v": "socio", "texto": "¡Yo no quería competir con nadie! Yo solo quería terminar e irme a dormir."},
+    {"v": "chelios", "texto": "Pues ahora la Voz quiere un duelo. Ella con su micrófono. Tú con tus hoodies."},
+    {"v": "socio", "texto": "¿Y quién decide?"},
+    {"v": "chelios", "texto": "El Público. Los cinco."},
+    {"v": "socio", "texto": "¿Camila también?"},
+    {"v": "chelios", "texto": "Camila ya se fue. Pero dijo que vuelve si hay drama. Y socio… va a haber drama."}
+   ],
+   "hl": ["oro.", "duelo."],
+   "kill": ["drama."],
+   "p": {
+    "pizarra": [
+     {"texto": "CLÓSET *1* · MICRÓFONO DE ORO *0*", "ancla": "ganó"},
+     {"texto": "*DUELO DE VOCES* ⚔️", "ancla": "duelo"},
+     {"texto": "JURADO: *EL PÚBLICO* 👥", "ancla": "público"},
+     {"texto": "CAMILA VUELVE ~SI HAY DRAMA~ 🍿", "ancla": "drama", "color": "coral"}
+    ],
+    "socio_expr": [[0, "sorpresa"], ["ganó", "sorpresa"], ["dormir", "cansado"], ["duelo", "sorpresa"], ["camila", "cansado"], ["drama#2", "sorpresa"]],
+    "sorbos": ["público"],
+    "chelios_gesto": [["ganó", "saludo"], ["duelo", "brazos"], ["drama#2", "salto"]]
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Primera ronda. La Voz, con el micrófono de oro, en medio de la oficina."},
+    {"v": "socio", "texto": "Suena con eco. Y se oye el aire acondicionado."},
+    {"v": "chelios", "texto": "Segunda ronda. Tú, con el celular, dentro del clóset."},
+    {"v": "socio", "texto": "Se oye bien. Se oye cerquita."},
+    {"v": "chelios", "texto": "Resultado del Público: cinco votos para el clóset."},
+    {"v": "socio", "texto": "¿Cinco? ¿Camila votó?"},
+    {"v": "chelios", "texto": "Votó y se fue. Récord personal: se quedó cuatro segundos."},
+    {"v": "socio", "texto": "Pobre Voz. ¿Dónde está?"},
+    {"v": "chelios", "texto": "Metida en tu clóset. Con el micrófono de oro. Dice que no sale hasta sonar como tú."}
+   ],
+   "hl": ["eco.", "cerquita."],
+   "kill": ["tú."],
+   "p": {
+    "pizarra": [
+     {"texto": "*EL DUELO*: ORO VS. CLÓSET 🎤👕", "desde_inicio": true},
+     {"texto": "ORO EN LA OFICINA: *ECO* 🔊", "ancla": "eco"},
+     {"texto": "CELULAR EN EL CLÓSET: *LIMPIO* ✅", "ancla": "cerquita"},
+     {"texto": "RESULTADO: *5 A 0* PARA EL CLÓSET", "ancla": "votos"}
+    ],
+    "socio_expr": [[0, "cansado"], ["eco", "cansado"], ["cerquita", "feliz"], ["votos", "sorpresa"], ["récord", "feliz"], ["metida", "sorpresa"]],
+    "sorbos": ["segunda"],
+    "chelios_gesto": [["primera", "saludo"], ["votos", "brazos"], ["metida", "salto"]]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: tu voz puede sonar profesional sin un micrófono de oro. Uno, graba en un lugar con cosas blandas: un clóset con ropa, cobijas o cojines. Absorben el eco. Dos, pon el celular a un palmo de la boca, un poco de lado, para que tu respiración y las letras pe no golpeen el micrófono. Y tres, antes de hablar, graba cinco segundos de silencio. Con ese silencio, muchas apps de edición aprenden cuál es el ruido de fondo y lo quitan. Primero arregla el cuarto. Después, si te sobra plata, compra micrófono.",
+   "hl": ["útil", "eco."],
+   "kill": [],
+   "p": {
+    "titulo": "LO ÚTIL: *VOZ PRO SIN MICRÓFONO CARO*",
+    "ancla_titulo": "útil",
+    "items": [
+     {"texto": "Graba entre *cosas blandas*", "ancla": "uno"},
+     {"texto": "Celular *a un palmo*, de lado", "ancla": "dos"},
+     {"texto": "*5 segundos de silencio* primero", "ancla": "tres"}
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "¿Y al final qué pasó con el micrófono de oro?"},
+    {"v": "chelios", "texto": "Lo devolví. La Voz misma me lo entregó. Dijo que el oro le pesaba en la garganta."},
+    {"v": "socio", "texto": "¿Y te devolvieron la plata?"},
+    {"v": "chelios", "texto": "Toda. Pagué la luz de diciembre. Estoy llorando otra vez. Pero de felicidad."},
+    {"v": "socio", "texto": "¿Y la Voz?"},
+    {"v": "chelios", "texto": "Se quedó con la caja. Está forrada de espuma. Ahora graba adentro y suena increíble."},
+    {"v": "socio", "texto": "O sea que lo valioso nunca fue el micrófono."},
+    {"v": "chelios", "texto": "Nunca. Era la caja. Y la espuma. Y el silencio."},
+    {"v": "socio", "texto": "¿Y mis hoodies?"},
+    {"v": "chelios", "texto": "Se quedan en el clóset, socio. Ahora son patrimonio acústico de la fábrica."}
+   ],
+   "hl": ["devolví.", "diciembre."],
+   "kill": ["acústico"],
+   "p": {
+    "pizarra": [
+     {"texto": "MICRÓFONO DE ORO: *DEVUELTO* 📦", "ancla": "devolví"},
+     {"texto": "LA PLATA: *PAGÓ LA LUZ* 💡", "ancla": "diciembre"},
+     {"texto": "LA VOZ SE QUEDA *LA CAJA* 🎁", "ancla": "caja"},
+     {"texto": "HOODIES: *PATRIMONIO ACÚSTICO* 👕", "ancla": "patrimonio"}
+    ],
+    "socio_expr": [[0, "cansado"], ["devolví", "sorpresa"], ["toda", "feliz"], ["caja", "sorpresa"], ["valioso", "feliz"], ["patrimonio", "enojado"]],
+    "sorbos": ["espuma"],
+    "chelios_gesto": [["devolví", "saludo"], ["felicidad", "brazos"], ["patrimonio", "salto"]]
+   }
+  },
+  {
+   "id": "s12",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día cuarenta y siete: el socio quiere usar su día libre pagado, el que el Verdugo firmó jugando aguinaldos. Y yo encontré la letra pequeña.",
+   "hl": ["Mañana,", "libre"],
+   "kill": ["pequeña."],
+   "p": {
+    "dia_siguiente": 47,
+    "ancla_flip": "cuarenta",
+    "trabajador": 2,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "EL DÍA<br>LIBRE",
+    "linea": "EL SOCIO QUIERE DESCANSAR… *Y CHELIOS TIENE LETRA PEQUEÑA*",
+    "ancla_teaser": "libre",
+    "ancla_enfasis": "pequeña"
+   }
+  },
+  {
+   "id": "s13",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si tú también grabas en el clóset, comenta FÁBRICA y síguenos. Mañana, el día libre del socio.",
+   "tts": "Si tú también grabas en el clóset, comenta fábrica y síguenos. Mañana, el día libre del socio.",
+   "hl": ["FÁBRICA"],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "Le llegó un micrófono de ORO a mi IA… y un clóset sonó mejor 🎤😭 · Día 46",
+  "youtube_descripcion": "Día 46 de La Fábrica de Chelios. Llega a la fábrica el micrófono de oro que el Verdugo aprobó jugando aguinaldos. La Voz llora de felicidad, Chelios llora por la factura y, cuando alguien dice «devolver», la Voz renuncia y se lleva el micrófono. Sin voz para el video, el socio graba en el baño (eco), en la cocina (gana la nevera) y en la oficina (se cuela el Ideador)… hasta que se mete al clóset de sus hoodies. Y suena mejor que el oro.\n\nLo útil del día: cómo sonar profesional sin un micrófono caro. 1) Graba en un lugar con cosas blandas (un clóset con ropa, cobijas o cojines): absorben el eco. 2) Pon el celular a un palmo de la boca y un poco de lado, para que la respiración y las letras «p» no golpeen el micrófono. 3) Antes de hablar, graba cinco segundos de silencio: muchas apps de edición los usan para aprender el ruido de fondo y quitarlo. Primero arregla el cuarto; después, si sobra plata, compra micrófono.\n\n¿Tú también grabas en el clóset? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "Clóset 5, micrófono de oro 0 🎤👕😂 Truco del día: antes de grabar, deja cinco segundos de silencio para quitar el ruido después 👇 ¿Dónde grabas tú tus audios? Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "Le llegó un micrófono de ORO a mi IA… y yo lloré por la factura 🎤🧾",
+   "Mi IA renunció y se llevó el micrófono de oro. Tocó grabar en el baño 😱🚿",
+   "Por qué un clóset suena mejor que un micrófono de oro (truco real) 💡👕"
+  ],
+  "hashtags": ["#humor", "#inteligenciaartificial", "#IA", "#comedia", "#animacion", "#microfono", "#fabricadechelios"],
+  "miniatura_1": "LLEGÓ EL MICRÓFONO DE ORO",
+  "miniatura_2": "ORO VS. CLÓSET"
+ }
+}
