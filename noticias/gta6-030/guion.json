@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-030",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 30",
+  "titulo": "GTA 6: <i>9 premios</i> en un día",
+  "subtitulo": "(y el truco del maquillaje)",
+  "portada": "9 platinos",
+  "intro": {
+    "texto": "GTA seis acaba de ganar nueve premios en una sola votación. Cinco datos. Ojo con el tres.",
+    "tts": "Yitiéi seis acaba de ganar nueve premios en una sola votación. Cinco datos. Ojo con el tres."
+  },
+  "items": [
+    {
+      "etiqueta": "9 platinos",
+      "estilo": "synth",
+      "texto": "Uno: en los premios del blog de PlayStation, votados por los jugadores, GTA seis se llevó nueve trofeos Platino. Entre ellos, mejor juego de PlayStation 5, mejor historia y mejor personaje nuevo para Lucia.",
+      "tts": "Uno: en los premios del blog de Pleisteishon, votados por los jugadores, Yitiéi seis se llevó nueve trofeos Platino. Entre ellos, mejor juego de Pleisteishon cinco, mejor historia y mejor personaje nuevo para Lucía.",
+      "card": {
+        "grande": "9 PLATINOS",
+        "linea": "MEJOR JUEGO DE PS5 · VOTO DEL PÚBLICO",
+        "nota": "PlayStation Blog · 18 dic"
+      }
+    },
+    {
+      "etiqueta": "récord en EE. UU.",
+      "estilo": "neon",
+      "texto": "Dos: según Circana, fue el lanzamiento más grande de la historia en Estados Unidos en dinero. Y ya es el juego que más ha vendido en PlayStation 5 y en Xbox Series allá.",
+      "tts": "Dos: según Sircana, fue el lanzamiento más grande de la historia en Estados Unidos en dinero. Y ya es el juego que más ha vendido en Pleisteishon cinco y en Equisbox Series allá.",
+      "card": {
+        "filas": [
+          {
+            "texto": "RÉCORD EE.UU.",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "Nº 1 EN PS5",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "Nº 1 EN XBOX",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Circana vía GamesBeat · 17 dic"
+      }
+    },
+    {
+      "etiqueta": "maquillaje",
+      "estilo": "synth",
+      "texto": "Tres: el maquillaje de Lucia se corre con el tiempo, y la lluvia o nadar lo dañan más. No pagues salón: en cualquier lavamanos, hasta el de una gasolinera, se arregla gratis y gana un poco de Focus.",
+      "tts": "Tres: el maquillaje de Lucía se corre con el tiempo, y la lluvia o nadar lo dañan más. No pagues salón: en cualquier lavamanos, hasta el de una gasolinera, se arregla gratis y gana un poco de Fócus.",
+      "card": {
+        "grande": "$0",
+        "linea": "LAVAMANOS EN VEZ DE SALÓN ($40+)",
+        "nota": "VGTimes · 16 dic"
+      }
+    },
+    {
+      "etiqueta": "figuras oficiales",
+      "estilo": "neon",
+      "texto": "Cuatro: Rockstar y Sideshow van a sacar figuras oficiales de GTA seis a escala uno a seis. Todavía no hay precio, fecha ni personajes confirmados.",
+      "tts": "Cuatro: Rókstar y Sáidshou van a sacar figuras oficiales de Yitiéi seis a escala uno a seis. Todavía no hay precio, fecha ni personajes confirmados.",
+      "card": {
+        "filas": [
+          {
+            "texto": "ESCALA 1:6",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "SIN PRECIO",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "SIN FECHA",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "RockstarINTEL · 18 dic"
+      }
+    },
+    {
+      "etiqueta": "pizza x5",
+      "estilo": "synth",
+      "texto": "Y cinco: en GTA Online cayó nieve, y hasta el veintidós de diciembre repartir pizza paga cinco veces más dinero y experiencia.",
+      "tts": "Y cinco: en Yitiéi Online cayó nieve, y hasta el veintidós de diciembre repartir pizza paga cinco veces más dinero y experiencia.",
+      "card": {
+        "grande": "PIZZA x5",
+        "linea": "GTA ONLINE · HASTA EL 22 DIC",
+        "nota": "GTA Boom · 18 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Merecía los nueve premios? Comenta GTA y sígueme.",
+    "tts": "¿Merecía los nueve premios? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "GTA VI ganó 9 Platinos en PS Blog Game of the Year 2026 (votación de jugadores): Best Story, Best Graphical Showcase, Best Art Direction, Best Audio Design, Best Soundtrack, Best Accessibility Features, Best Use of DualSense, Best PS5 Game y Best New Character (Lucia Caminos); además Rockstar ganó Studio of the Year: PlayStation Blog (18 dic 2026); Inven Global (18 dic 2026)",
+    "Circana: GTA VI fue el mayor lanzamiento de la historia en EE. UU. en ventas en dólares y es el juego más vendido de la vida (life-to-date) en PS5 y Xbox Series en EE. UU.; gasto de noviembre 2026: 7.135 millones de USD (+31%): GamesBeat (17 dic 2026)",
+    "El maquillaje de Lucia se corre con el tiempo; lluvia, nadar o ducharse lo empeoran o lo quitan; 'Freshen Up' en cualquier lavamanos lo limpia gratis y sube el Focus un rato; en salones cuesta desde 40 USD: VGTimes (16 dic 2026)",
+    "Sideshow y Rockstar anuncian figuras coleccionables oficiales de GTA VI a escala 1/6; sin precio, fecha ni personajes confirmados: RockstarINTEL (18 dic 2026); GTA Boom (dic 2026)",
+    "GTA Online, semana del 17 al 22 dic 2026: nieve en el mapa y entregas de pizza a 5x GTA$ y RP: GTA Boom (18 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "GTA 6 ganó 9 PREMIOS en un día 🏆 y el truco gratis del maquillaje de Lucia (ojo con el 3) #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (18 dic 2026). Sin spoilers de la historia. 1) En los premios PS Blog Game of the Year 2026, votados por los jugadores, GTA 6 ganó 9 trofeos Platino, entre ellos mejor juego de PS5, mejor historia y mejor personaje nuevo (Lucia). 2) Según Circana, fue el lanzamiento más grande de la historia en Estados Unidos en dinero y ya es el juego más vendido en PS5 y Xbox Series en ese país. 3) El maquillaje de Lucia se corre con el tiempo y la lluvia o nadar lo empeoran: en cualquier lavamanos (hasta en una gasolinera) se arregla gratis con «Freshen Up» y sube un poco el Focus; en los salones cuesta desde 40 dólares. 4) Rockstar y Sideshow anunciaron figuras oficiales de GTA 6 a escala 1:6; aún sin precio, fecha ni personajes confirmados. 5) En GTA Online hay nieve y, hasta el 22 de diciembre, las entregas de pizza pagan 5 veces más GTA$ y RP.\n\n¿Merecía los 9 premios? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "🏆 ¿GTA 6 merecía los 9 premios? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮☀️",
+    "tiktok": "GTA 6 ganó 9 premios Platino en la votación del blog de PlayStation 🏆 Además: el récord de ventas en EE. UU., el truco gratis para el maquillaje de Lucia, figuras oficiales a escala 1:6 y pizza x5 en GTA Online hasta el 22 de diciembre. Sin spoilers. ¿Merecía los 9?",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#ViceCity",
+      "#gaming",
+      "#noticiasgamer",
+      "#fabricadechelios"
+    ]
+  }
+}
