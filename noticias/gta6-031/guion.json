@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-031",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 31",
+  "titulo": "GTA 6 en <i>21 horas</i>",
+  "subtitulo": "(récord mundial verificado)",
+  "portada": "21:38:14",
+  "intro": {
+    "texto": "Alguien terminó la historia de GTA seis en menos de veintidós horas. Cinco datos. Ojo con el tres.",
+    "tts": "Alguien terminó la historia de Yitiéi seis en menos de veintidós horas. Cinco datos. Ojo con el tres."
+  },
+  "items": [
+    {
+      "etiqueta": "récord mundial",
+      "estilo": "synth",
+      "texto": "Uno: el streamer English Ben terminó GTA seis en veintiuna horas y treinta y ocho minutos, sin saltarse misiones. Es récord mundial verificado, tres horas mejor que el anterior.",
+      "tts": "Uno: el estrímer Ínglish Ben terminó Yitiéi seis en veintiuna horas y treinta y ocho minutos, sin saltarse misiones. Es récord mundial verificado, tres horas mejor que el anterior.",
+      "card": {
+        "grande": "21:38:14",
+        "linea": "ANY% · RÉCORD VERIFICADO",
+        "nota": "Beebom · GTA Boom · 17 dic"
+      }
+    },
+    {
+      "etiqueta": "mods en PC",
+      "estilo": "neon",
+      "texto": "Dos: Nexus Mods abrió su sección de GTA seis y prepara Vortex y un Modathon para la versión oficial de PC. Y pide no usar los ports no oficiales, hechos con archivos filtrados.",
+      "tts": "Dos: Néxus Mods abrió su sección de Yitiéi seis y prepara Vórtex y un Módatón para la versión oficial de pecé. Y pide no usar los ports no oficiales, hechos con archivos filtrados.",
+      "card": {
+        "filas": [
+          {
+            "texto": "SECCIÓN GTA 6",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "VORTEX + MODATHON",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "NO A PORTS PIRATA",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "GTA Boom · 17 dic"
+      }
+    },
+    {
+      "etiqueta": "la nota de Michael",
+      "estilo": "synth",
+      "texto": "Tres: Ned Luke, la voz de Michael en GTA cinco, le da un ocho de diez a la historia de GTA seis tras cinco horas, y cree que terminará en nueve y medio. Dice que es más al estilo de Red Dead.",
+      "tts": "Tres: Ned Luc, la voz de Máikol en Yitiéi cinco, le da un ocho de diez a la historia de Yitiéi seis tras cinco horas, y cree que terminará en nueve y medio. Dice que es más al estilo de Red Ded.",
+      "card": {
+        "grande": "8 → 9,5",
+        "linea": "LA NOTA DE NED LUKE (MICHAEL, GTA 5)",
+        "nota": "GameVicio vía GamesRadar · 17 dic"
+      }
+    },
+    {
+      "etiqueta": "parche en espera",
+      "estilo": "neon",
+      "texto": "Cuatro: el último parche salió el ocho de diciembre. El uno punto cero cero cuatro aún no tiene fecha oficial ni notas.",
+      "tts": "Cuatro: el último parche salió el ocho de diciembre. El uno punto cero cero cuatro aún no tiene fecha oficial ni notas.",
+      "card": {
+        "filas": [
+          {
+            "texto": "ÚLTIMO: 8 DIC",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "¿1.004?",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "SIN FECHA",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "GamePro · 18 dic"
+      }
+    },
+    {
+      "etiqueta": "meses antes",
+      "estilo": "synth",
+      "texto": "Y cinco: Anthony Mackie, el Capitán América, contó que el jefe de PlayStation Productions le mandó GTA seis meses antes del lanzamiento. Su compañero Simu Liu no le creía.",
+      "tts": "Y cinco: Ántoni Máki, el Capitán América, contó que el jefe de Pleisteishon Prodákshons le mandó Yitiéi seis meses antes del lanzamiento. Su compañero Simu Liu no le creía.",
+      "card": {
+        "grande": "MESES ANTES",
+        "linea": "LA COPIA ANTICIPADA DE ANTHONY MACKIE",
+        "nota": "PC Gamer · 16 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Cuántas horas llevas tú? Comenta GTA y sígueme.",
+    "tts": "¿Cuántas horas llevas tú? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "English_Ben estableció el récord mundial Any% (reglas sin saltar misiones) de GTA VI en 21:38:14, verificado en Speedrun.com: Beebom (17 dic 2026); unas tres horas más rápido que la marca anterior: GTA Boom (17 dic 2026), VGTimes (dic 2026)",
+    "Nexus Mods anunció en X (16 dic 2026) una sección de GTA 6, soporte de Vortex y un Modathon para el lanzamiento oficial en PC, y aconsejó no usar ports no oficiales basados en archivos de consola filtrados: GTA Boom (17 dic 2026)",
+    "Ned Luke (Michael en GTA V), en el canal Partychat: 8/10 a la historia de GTA 6 tras sus primeras cinco horas, predice 9,5; la describe como 'más al estilo de Red Dead': GameVicio citando a GamesRadar (17 dic 2026)",
+    "Último parche de GTA 6: 1.003.001 el 8 dic 2026; el 1.004 no tiene fecha oficial ni notas de parche: GamePro, liveticker (18 dic 2026)",
+    "Anthony Mackie dijo en una entrevista con IGN que Asad Qizilbash, jefe de PlayStation Productions, le consiguió GTA 6 meses antes del lanzamiento; Simu Liu reaccionó incrédulo: PC Gamer (16 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "Terminaron GTA 6 en 21 HORAS ⏱️ récord mundial verificado (y la nota de Michael de GTA 5) #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (19 dic 2026). Sin spoilers de la historia. 1) El streamer English_Ben terminó GTA 6 en 21:38:14 (Any%, sin saltar misiones), récord mundial verificado en Speedrun.com, unas tres horas mejor que la marca anterior. 2) Nexus Mods abrió su sección de GTA 6 y prepara Vortex y un Modathon para la versión oficial de PC; pide no usar los ports no oficiales hechos con archivos filtrados. 3) Ned Luke, la voz de Michael en GTA 5, le da un 8/10 a la historia de GTA 6 tras cinco horas, cree que terminará en 9,5 y dice que es más al estilo de Red Dead. 4) El último parche salió el 8 de diciembre; el 1.004 todavía no tiene fecha oficial ni notas. 5) Anthony Mackie contó que el jefe de PlayStation Productions le mandó GTA 6 meses antes del lanzamiento.\n\n¿Cuántas horas llevas tú? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "⏱️ ¿Cuántas horas llevas en GTA 6? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮☀️",
+    "tiktok": "Terminaron GTA 6 en 21 horas y 38 minutos ⏱️ récord mundial verificado. Además: Nexus Mods se prepara para el PC oficial, la nota que le da Michael de GTA 5 a la historia, el parche 1.004 sin fecha y el actor de Marvel que lo jugó meses antes. Sin spoilers. ¿Cuántas horas llevas tú?",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#ViceCity",
+      "#gaming",
+      "#noticiasgamer",
+      "#fabricadechelios"
+    ]
+  }
+}
