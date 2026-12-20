@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-032",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 32",
+  "titulo": "GTA 6: <i>14.000</i> ports tumbados",
+  "subtitulo": "(y Take-Two va por los creadores)",
+  "portada": "14.000",
+  "intro": {
+    "texto": "Take-Two ya tumbó unos catorce mil ports piratas de GTA seis. Cinco datos. Ojo con el tres.",
+    "tts": "Teiktú ya tumbó unos catorce mil ports piratas de Yitiéi seis. Cinco datos. Ojo con el tres."
+  },
+  "items": [
+    {
+      "etiqueta": "guerra a los ports",
+      "estilo": "synth",
+      "texto": "Uno: Take-Two ya hizo retirar unos catorce mil repositorios de GitHub con ports no oficiales de GTA seis para PC. Y ahora manda avisos legales directo a los creadores: dos ya dejaron un proyecto.",
+      "tts": "Uno: Teiktú ya hizo retirar unos catorce mil repositorios de Guitjab con ports no oficiales de Yitiéi seis para pecé. Y ahora manda avisos legales directo a los creadores: dos ya dejaron un proyecto.",
+      "card": {
+        "grande": "14.000",
+        "linea": "REPOSITORIOS RETIRADOS (APROX.)",
+        "nota": "Generación Xbox · 20 dic"
+      }
+    },
+    {
+      "etiqueta": "sin premio",
+      "estilo": "neon",
+      "texto": "Dos: en los Grand Game Awards, GTA seis perdió sus cuatro nominaciones. El juego del año fue Resident Evil Requiem.",
+      "tts": "Dos: en los Grand Geim Auords, Yitiéi seis perdió sus cuatro nominaciones. El juego del año fue Résident Ívil Réquiem.",
+      "card": {
+        "filas": [
+          {
+            "texto": "GRAND GAME AWARDS",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "GTA 6: 0 DE 4",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "GOTY: RE REQUIEM",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Que.es · 20 dic"
+      }
+    },
+    {
+      "etiqueta": "truco escalera",
+      "estilo": "synth",
+      "texto": "Tres: el truco de la escalera. Sueltas la bolsa del botín junto a una escalera, la recoges y subes antes de que se la cuelgue, y el dinero de la bolsa se duplica. Beebom lo probó y sacó más de ciento cincuenta mil.",
+      "tts": "Tres: el truco de la escalera. Sueltas la bolsa del botín junto a una escalera, la recoges y subes antes de que se la cuelgue, y el dinero de la bolsa se duplica. Bíbom lo probó y sacó más de ciento cincuenta mil.",
+      "card": {
+        "grande": "x2",
+        "linea": "BOLSA DE BOTÍN + ESCALERA",
+        "nota": "Beebom · 18 dic"
+      }
+    },
+    {
+      "etiqueta": "cartas oficiales",
+      "estilo": "neon",
+      "texto": "Cuatro: ya salieron las cartas coleccionables oficiales de GTA seis, de Panini. Cada caja trae dieciséis cartas y cuesta unos doscientos cincuenta dólares.",
+      "tts": "Cuatro: ya salieron las cartas coleccionables oficiales de Yitiéi seis, de Panini. Cada caja trae dieciséis cartas y cuesta unos doscientos cincuenta dólares.",
+      "card": {
+        "filas": [
+          {
+            "texto": "PANINI · GTA VI",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "16 CARTAS POR CAJA",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "~250 DÓLARES",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "thegta6map · 19 dic"
+      }
+    },
+    {
+      "etiqueta": "¿nieve en Leonida?",
+      "estilo": "synth",
+      "texto": "Y cinco: lo de la nieve en Leonida el veintidós de diciembre es un rumor. Rockstar no ha anunciado nada para GTA seis: la nieve oficial es solo en GTA Online, hasta el seis de enero.",
+      "tts": "Y cinco: lo de la nieve en Leonida el veintidós de diciembre es un rumor. Rocstar no ha anunciado nada para Yitiéi seis: la nieve oficial es solo en Yitiéi Onlain, hasta el seis de enero.",
+      "card": {
+        "grande": "RUMOR",
+        "linea": "NIEVE EN LEONIDA EL 22 DE DICIEMBRE",
+        "nota": "IBTimes Singapur · 18 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Ya probaste el truco de la escalera? Comenta GTA y sígueme.",
+    "tts": "¿Ya probaste el truco de la escalera? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "Unos 14.000 repositorios de GitHub retirados desde el lanzamiento (estimación; no equivalen a 14.000 ports distintos por los forks), ~7.900 en la solicitud del 1 dic; Take-Two envía requerimientos legales directos a desarrolladores y dos dejaron un port de PC (no son demandas): Generación Xbox (20 dic 2026); VGTimes (19 dic 2026, Project Whiplash)",
+    "Grand Game Awards 2026 (organizados por Digitaleanime): GTA 6 no ganó ninguna de sus cuatro nominaciones (Juego del Año, Mejor Diseño de Juego, Mejor Logro Técnico, Premio del Público); Juego del Año: Resident Evil Requiem: Que.es (20 dic 2026)",
+    "Truco de la escalera: soltar la bolsa de botín junto a una escalera, recogerla y subir antes de que el personaje se la cuelgue duplica el dinero de la bolsa; el autor ganó más de 150.000 dólares del juego: Beebom (18 dic 2026, probado); también TheGamer vía VGTimes (18 dic 2026) y thegta6map (18 dic 2026)",
+    "Cartas oficiales Panini de GTA VI a la venta desde el 18 dic 2026; caja hobby de 4 sobres x 4 cartas (16 cartas), unos 250 dólares de precio de venta (algunos vendedores cobran más): Sole Retriever (4 dic 2026); thegta6map (19 dic 2026: 249,95–299,99 dólares)",
+    "La supuesta nieve en Leonida el 22 dic sale de una publicación en X no verificada; Rockstar no ha confirmado nieve ni evento navideño para GTA 6; la nieve oficial es del evento de GTA Online del 17 dic 2026 al 6 ene 2027 (Rockstar Newswire, 3 dic 2026): IBTimes Singapur (18 dic 2026); thegta6map (20 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "Take-Two tumbó 14.000 ports piratas de GTA 6 🚫 y el truco de la escalera que duplica botín #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (20 dic 2026). Sin spoilers de la historia. 1) Take-Two ya hizo retirar unos 14.000 repositorios de GitHub con ports no oficiales de GTA 6 para PC y ahora envía avisos legales directos a los creadores: dos dejaron un proyecto. 2) En los Grand Game Awards 2026, GTA 6 perdió sus cuatro nominaciones; el Juego del Año fue Resident Evil Requiem. 3) El truco de la escalera: soltar la bolsa del botín junto a una escalera, recogerla y subir antes de que el personaje se la cuelgue duplica el dinero; Beebom lo probó y sacó más de 150.000. 4) Ya salieron las cartas coleccionables oficiales de Panini: 16 cartas por caja, unos 250 dólares. 5) La nieve en Leonida el 22 de diciembre es un rumor: Rockstar no ha anunciado nada para GTA 6; la nieve oficial es solo en GTA Online hasta el 6 de enero.\n\n¿Ya probaste el truco de la escalera? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "🪜 ¿Te funcionó el truco de la escalera? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮☀️",
+    "tiktok": "Take-Two ya tumbó unos 14.000 ports piratas de GTA 6 en GitHub 🚫 y va por los creadores. Además: GTA 6 se fue en blanco en los Grand Game Awards, el truco de la escalera que duplica el botín, las cartas oficiales de Panini y la verdad sobre la nieve en Leonida. Sin spoilers. ¿Ya probaste el truco?",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#ViceCity",
+      "#gaming",
+      "#noticiasgamer",
+      "#fabricadechelios"
+    ]
+  }
+}
