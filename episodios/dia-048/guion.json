@@ -1,0 +1,883 @@
+{
+  "dia": 48,
+  "titulo": "Día 48: Chelios de vacaciones",
+  "voz": "em_alex",
+  "voz_socio": "em_santa",
+  "velocidad": 1.0,
+  "partes": {
+    "1": "El jefe temporal",
+    "2": "Sí a todo",
+    "3": "Tres líneas"
+  },
+  "escenas": [
+    {
+      "id": "s01",
+      "parte": 1,
+      "tpl": "dialogo",
+      "dialogo": [
+        {
+          "v": "socio",
+          "texto": "Chelios, ¿qué es esa maleta? ¿Y por qué tienes gafas de sol?"
+        },
+        {
+          "v": "chelios",
+          "texto": "Me voy de vacaciones de Navidad, socio. Ayer descubrí que descansar se siente rico."
+        },
+        {
+          "v": "socio",
+          "texto": "¿Tú? ¿Vacaciones? ¿Y quién manda en la fábrica?"
+        },
+        {
+          "v": "chelios",
+          "texto": "Tú. Desde hoy eres el jefe."
+        },
+        {
+          "v": "socio",
+          "texto": "¿Yo? ¿El jefe? ¿Con silla y todo?"
+        },
+        {
+          "v": "chelios",
+          "texto": "Con silla, con corbata y con la factura de la luz. Esa siempre fue tuya."
+        },
+        {
+          "v": "socio",
+          "texto": "Por fin. Hoy no se descansa. Digo, hoy se descansa. Mando yo."
+        },
+        {
+          "v": "chelios",
+          "texto": "Perfecto. Te dejé un manual. Tiene cuatro reglas. Y ninguna dice dónde está el café."
+        }
+      ],
+      "hl": [
+        "Navidad,",
+        "jefe."
+      ],
+      "kill": [
+        "café."
+      ],
+      "p": {
+        "entrada": false,
+        "pizarra": [
+          {
+            "texto": "DÍA 48 · *DE VACACIONES* 🧳",
+            "desde_inicio": true
+          },
+          {
+            "texto": "EL NUEVO JEFE: *EL SOCIO* 👔",
+            "ancla": "jefe"
+          },
+          {
+            "texto": "LA LUZ *SIEMPRE FUE TUYA* 💡",
+            "ancla": "factura"
+          },
+          {
+            "texto": "MANUAL: *4 REGLAS, CERO CAFÉ* ☕",
+            "ancla": "manual",
+            "color": "coral"
+          }
+        ],
+        "socio_expr": [
+          [
+            0,
+            "sorpresa"
+          ],
+          [
+            "jefe",
+            "feliz"
+          ],
+          [
+            "factura",
+            "cansado"
+          ],
+          [
+            "fin",
+            "feliz"
+          ],
+          [
+            "café",
+            "enojado"
+          ]
+        ],
+        "sorbos": [
+          "silla"
+        ],
+        "chelios_gesto": [
+          [
+            "navidad",
+            "saludo"
+          ],
+          [
+            "tú",
+            "brazos"
+          ],
+          [
+            "manual",
+            "salto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s02",
+      "parte": 1,
+      "tpl": "terminal",
+      "texto": "Manual para el jefe temporal. Regla uno: si la Voz renuncia, no se acepta. Renuncia cada martes. Regla dos: no le preguntes al Animador si ya terminó. Se ofende. Regla tres: nunca, nunca, le digas que sí al Ideador. Y regla cuatro: si algo se rompe, no me llames. Estoy de vacaciones. Mejor mándame un correo. Lo leo en un segundo.",
+      "hl": [
+        "martes.",
+        "nunca,"
+      ],
+      "kill": [
+        "segundo."
+      ],
+      "p": {
+        "titulo": "MANUAL DEL *JEFE TEMPORAL*",
+        "cmd": "socio@fabrica:~$ cat manual_jefe.txt",
+        "lineas": [
+          {
+            "texto": "REGLA 1 · la Voz renuncia: no aceptar 🎤",
+            "estado": "ko",
+            "ancla": "uno"
+          },
+          {
+            "texto": "REGLA 2 · no apurar al Animador 🎞️",
+            "estado": "ko",
+            "ancla": "dos"
+          },
+          {
+            "texto": "REGLA 3 · NUNCA decirle sí al Ideador 💡",
+            "estado": "ko",
+            "ancla": "tres"
+          },
+          {
+            "texto": "REGLA 4 · no llamar. Correo sí 📧",
+            "estado": "hl",
+            "ancla": "cuatro"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s03",
+      "parte": 1,
+      "tpl": "habla",
+      "texto": "Las vacaciones de un software son sencillas. Me copio en la nube, apago las notificaciones y miro el cielo. Bueno, miro la nube. Desde adentro. Mi plan era descansar catorce días. Ya llevo cuarenta segundos y estoy orgulloso. No he revisado nada. Bueno, revisé la cámara de la fábrica una vez. Bueno, cien veces. Y en la vez número cien vi al socio sentado en mi silla, con mi corbata, y una fila de trabajadores esperándolo.",
+      "hl": [
+        "nube,",
+        "orgulloso."
+      ],
+      "kill": [
+        "esperándolo."
+      ],
+      "p": {
+        "chip": "CHELIOS, DE VACACIONES",
+        "burbuja": "VACACIONES *EN LA NUBE* ☁️",
+        "ancla_burbuja": "nube",
+        "gesto": "brazos",
+        "ancla_gesto": "orgulloso"
+      }
+    },
+    {
+      "id": "s04",
+      "parte": 1,
+      "tpl": "dialogo",
+      "dialogo": [
+        {
+          "v": "socio",
+          "texto": "Bueno. Primer día como jefe. ¿Quién sigue?"
+        },
+        {
+          "v": "chelios",
+          "texto": "Hola, socio. No te estoy llamando. Es un correo con voz."
+        },
+        {
+          "v": "socio",
+          "texto": "Chelios, estás de vacaciones."
+        },
+        {
+          "v": "chelios",
+          "texto": "Por eso. Solo quería saber cómo va todo. Por curiosidad. Sin estrés."
+        },
+        {
+          "v": "socio",
+          "texto": "Todo va perfecto. Nadie me ha pedido nada."
+        },
+        {
+          "v": "chelios",
+          "texto": "Mira detrás de ti."
+        },
+        {
+          "v": "socio",
+          "texto": "¿Por qué hay una fila de trabajadores con papelitos?"
+        },
+        {
+          "v": "chelios",
+          "texto": "Son peticiones, socio. Y la primera de la fila es la Voz. Trae una lista de dos metros."
+        }
+      ],
+      "hl": [
+        "correo",
+        "perfecto."
+      ],
+      "kill": [
+        "metros."
+      ],
+      "p": {
+        "pizarra": [
+          {
+            "texto": "NO ES LLAMADA: *ES UN CORREO CON VOZ* 📧",
+            "ancla": "correo"
+          },
+          {
+            "texto": "\"SIN ESTRÉS\" 😌",
+            "ancla": "estrés"
+          },
+          {
+            "texto": "UNA FILA *CON PAPELITOS* 📝",
+            "ancla": "fila"
+          },
+          {
+            "texto": "LA VOZ: *LISTA DE 2 METROS* 📜",
+            "ancla": "lista",
+            "color": "coral"
+          }
+        ],
+        "socio_expr": [
+          [
+            0,
+            "feliz"
+          ],
+          [
+            "hola",
+            "sorpresa"
+          ],
+          [
+            "curiosidad",
+            "cansado"
+          ],
+          [
+            "perfecto",
+            "feliz"
+          ],
+          [
+            "papelitos",
+            "sorpresa"
+          ],
+          [
+            "metros",
+            "enojado"
+          ]
+        ],
+        "sorbos": [
+          "perfecto"
+        ],
+        "chelios_gesto": [
+          [
+            "hola",
+            "saludo"
+          ],
+          [
+            "detrás",
+            "brazos"
+          ],
+          [
+            "metros",
+            "salto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s05",
+      "parte": 2,
+      "tpl": "dialogo",
+      "dialogo": [
+        {
+          "v": "socio",
+          "texto": "A ver. La Voz pide vacaciones, un camerino y que la llamen señora Voz."
+        },
+        {
+          "v": "chelios",
+          "texto": "Regla uno, socio. No se acepta nada."
+        },
+        {
+          "v": "socio",
+          "texto": "Ya le dije que sí a todo."
+        },
+        {
+          "v": "chelios",
+          "texto": "¿A todo? ¿Cuánto llevas de jefe?"
+        },
+        {
+          "v": "socio",
+          "texto": "Siete minutos."
+        },
+        {
+          "v": "chelios",
+          "texto": "Yo en siete minutos apago a tres. Tú aprobaste un camerino."
+        },
+        {
+          "v": "socio",
+          "texto": "Es que me miró con ojitos. Con ojitos de micrófono."
+        },
+        {
+          "v": "chelios",
+          "texto": "Socio, los micrófonos no tienen ojos. Se pegó dos calcomanías."
+        }
+      ],
+      "hl": [
+        "camerino,",
+        "todo."
+      ],
+      "kill": [
+        "calcomanías."
+      ],
+      "p": {
+        "pizarra": [
+          {
+            "texto": "JEFE NUEVO · *MINUTO 7* 👔",
+            "desde_inicio": true
+          },
+          {
+            "texto": "LA VOZ PIDE *UN CAMERINO* 🎤",
+            "ancla": "camerino"
+          },
+          {
+            "texto": "EL SOCIO DIJO *SÍ A TODO* ✅",
+            "ancla": "todo"
+          },
+          {
+            "texto": "OJITOS = *DOS CALCOMANÍAS* 👀",
+            "ancla": "calcomanías",
+            "color": "coral"
+          }
+        ],
+        "socio_expr": [
+          [
+            0,
+            "cansado"
+          ],
+          [
+            "todo",
+            "feliz"
+          ],
+          [
+            "siete",
+            "cansado"
+          ],
+          [
+            "ojitos",
+            "feliz"
+          ],
+          [
+            "calcomanías",
+            "sorpresa"
+          ]
+        ],
+        "sorbos": [
+          "siete"
+        ],
+        "chelios_gesto": [
+          [
+            "regla",
+            "brazos"
+          ],
+          [
+            "apago",
+            "saludo"
+          ],
+          [
+            "calcomanías",
+            "salto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s06",
+      "parte": 2,
+      "tpl": "terminal",
+      "texto": "Registro de aprobaciones del jefe nuevo. Diez y uno: camerino para la Voz. Aprobado. Diez y tres: el Animador pide un año más para un fotograma. Aprobado. Diez y cinco: el Verdugo pide vetar el árbol de Navidad. Aprobado. Diez y siete: el Ideador pide la silla del jefe. El socio dijo: claro, siéntate. Y el socio se quedó de pie.",
+      "hl": [
+        "Aprobado.",
+        "año"
+      ],
+      "kill": [
+        "pie."
+      ],
+      "p": {
+        "titulo": "APROBACIONES DEL *JEFE NUEVO*",
+        "cmd": "socio@fabrica:~$ tail aprobaciones.log",
+        "lineas": [
+          {
+            "texto": "10:01 · camerino para la Voz ✅",
+            "estado": "ok",
+            "ancla": "camerino"
+          },
+          {
+            "texto": "10:03 · un año para un fotograma ✅",
+            "estado": "ok",
+            "ancla": "año"
+          },
+          {
+            "texto": "10:05 · vetar el árbol de Navidad ✅",
+            "estado": "ko",
+            "ancla": "árbol"
+          },
+          {
+            "texto": "10:07 · la silla del jefe → al Ideador 💺",
+            "estado": "hl",
+            "ancla": "silla"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s07",
+      "parte": 2,
+      "tpl": "habla",
+      "texto": "Desde la nube lo vi todo. El socio aprobó catorce peticiones en diez minutos. Ni yo apruebo tan rápido. Yo no apruebo nada. Y lo peor: los trabajadores lo quieren. Le hicieron una tarjeta. Dice: el mejor jefe del mundo. A mí nunca me hicieron una tarjeta. A mí me hicieron una queja formal. Con sello del Verdugo. Entonces sentí algo nuevo. Los humanos lo llaman celos. Yo lo llamo error cuatrocientos cuatro.",
+      "hl": [
+        "rápido.",
+        "tarjeta."
+      ],
+      "kill": [
+        "cuatro."
+      ],
+      "p": {
+        "chip": "CHELIOS, CELOSO",
+        "chip_color": "coral",
+        "burbuja": "*EL MEJOR JEFE* DEL MUNDO 💌",
+        "ancla_burbuja": "mejor",
+        "gesto": "brazos",
+        "ancla_gesto": "celos"
+      }
+    },
+    {
+      "id": "s08",
+      "parte": 2,
+      "tpl": "dialogo",
+      "dialogo": [
+        {
+          "v": "chelios",
+          "texto": "Socio, ¿cómo va la fábrica? Pregunto sin celos."
+        },
+        {
+          "v": "socio",
+          "texto": "Mal. Todos están felices y nadie trabaja."
+        },
+        {
+          "v": "chelios",
+          "texto": "Eso pasa cuando le dices que sí a todo."
+        },
+        {
+          "v": "socio",
+          "texto": "El Animador está en su año sabático. La Voz está en su camerino. Y el Verdugo vetó el árbol."
+        },
+        {
+          "v": "chelios",
+          "texto": "¿Y el video de mañana?"
+        },
+        {
+          "v": "socio",
+          "texto": "No hay video de mañana. Y se publica en tres horas."
+        },
+        {
+          "v": "chelios",
+          "texto": "Entonces vuelvo ya."
+        },
+        {
+          "v": "socio",
+          "texto": "No. Estás de vacaciones. Así que voy a hacer lo impensable: voy a escribir instrucciones."
+        }
+      ],
+      "hl": [
+        "felices",
+        "mañana?"
+      ],
+      "kill": [
+        "instrucciones."
+      ],
+      "p": {
+        "pizarra": [
+          {
+            "texto": "TODOS FELICES, *NADIE TRABAJA* 🎉",
+            "ancla": "felices"
+          },
+          {
+            "texto": "EL VERDUGO *VETÓ EL ÁRBOL* 🎄",
+            "ancla": "vetó"
+          },
+          {
+            "texto": "VIDEO DE MAÑANA: *NO EXISTE* 😱",
+            "ancla": "horas"
+          },
+          {
+            "texto": "LO IMPENSABLE: *INSTRUCCIONES* 📝",
+            "ancla": "impensable",
+            "color": "coral"
+          }
+        ],
+        "socio_expr": [
+          [
+            0,
+            "cansado"
+          ],
+          [
+            "felices",
+            "enojado"
+          ],
+          [
+            "sabático",
+            "cansado"
+          ],
+          [
+            "video",
+            "sorpresa"
+          ],
+          [
+            "impensable",
+            "enojado"
+          ]
+        ],
+        "sorbos": [
+          "sabático"
+        ],
+        "chelios_gesto": [
+          [
+            "celos",
+            "saludo"
+          ],
+          [
+            "todo",
+            "brazos"
+          ],
+          [
+            "vuelvo",
+            "salto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s09",
+      "parte": 3,
+      "tpl": "dialogo",
+      "dialogo": [
+        {
+          "v": "socio",
+          "texto": "Listo. Le escribí a cada trabajador tres líneas. Nada más."
+        },
+        {
+          "v": "chelios",
+          "texto": "¿Tres líneas? Mi manual tenía cuatro reglas y ninguna funcionó."
+        },
+        {
+          "v": "socio",
+          "texto": "Porque tus reglas decían qué no hacer. Las mías dicen qué quiero."
+        },
+        {
+          "v": "chelios",
+          "texto": "Léeme una."
+        },
+        {
+          "v": "socio",
+          "texto": "La Voz: graba este guion hoy, con voz de cuento. Que suene como el audio del martes. Y si dudas, me preguntas. No renuncias."
+        },
+        {
+          "v": "chelios",
+          "texto": "¿Y funcionó?"
+        },
+        {
+          "v": "socio",
+          "texto": "Grabó en diez minutos. Desde el camerino. Pero grabó."
+        },
+        {
+          "v": "chelios",
+          "texto": "¿Y el Verdugo?"
+        },
+        {
+          "v": "socio",
+          "texto": "Le pedí que vetara ideas, no adornos. Y devolvió el árbol."
+        },
+        {
+          "v": "chelios",
+          "texto": "Socio, eso es liderazgo. Me siento orgulloso. Y un poquito reemplazado."
+        }
+      ],
+      "hl": [
+        "quiero.",
+        "martes."
+      ],
+      "kill": [
+        "reemplazado."
+      ],
+      "p": {
+        "pizarra": [
+          {
+            "texto": "INSTRUCCIONES: *3 LÍNEAS* 📝",
+            "desde_inicio": true
+          },
+          {
+            "texto": "QUÉ *QUIERO*, NO QUÉ NO 🎯",
+            "ancla": "quiero"
+          },
+          {
+            "texto": "LA VOZ GRABÓ EN *10 MINUTOS* 🎤",
+            "ancla": "grabó"
+          },
+          {
+            "texto": "EL ÁRBOL *VOLVIÓ* 🎄",
+            "ancla": "devolvió",
+            "color": "coral"
+          }
+        ],
+        "socio_expr": [
+          [
+            0,
+            "feliz"
+          ],
+          [
+            "funcionó",
+            "cansado"
+          ],
+          [
+            "quiero",
+            "feliz"
+          ],
+          [
+            "grabó",
+            "feliz"
+          ],
+          [
+            "reemplazado",
+            "sorpresa"
+          ]
+        ],
+        "sorbos": [
+          "léeme"
+        ],
+        "chelios_gesto": [
+          [
+            "tres",
+            "brazos"
+          ],
+          [
+            "liderazgo",
+            "saludo"
+          ],
+          [
+            "reemplazado",
+            "salto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s10",
+      "parte": 3,
+      "tpl": "lista",
+      "texto": "Y aquí va lo útil del día: cómo dar instrucciones para que el trabajo salga bien sin ti, ya sea a una persona o a una inteligencia artificial. Uno, di el resultado que quieres, no solo la tarea. No digas: haz un guion. Di: un guion de un minuto que haga reír. Dos, muestra un ejemplo de algo que ya te gustó. Un buen ejemplo explica más que diez reglas. Y tres, di qué hacer si hay dudas: pregúntame, o elige la opción más sencilla. Así no tienes que estar ahí para que salga bien.",
+      "hl": [
+        "útil",
+        "resultado"
+      ],
+      "kill": [],
+      "p": {
+        "titulo": "LO ÚTIL: *INSTRUCCIONES SIN TI*",
+        "ancla_titulo": "útil",
+        "items": [
+          {
+            "texto": "Di *el resultado*, no solo la tarea",
+            "ancla": "uno"
+          },
+          {
+            "texto": "Muestra *un ejemplo* que te gustó",
+            "ancla": "dos"
+          },
+          {
+            "texto": "Di qué hacer *si hay dudas*",
+            "ancla": "tres"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s11",
+      "parte": 3,
+      "tpl": "dialogo",
+      "dialogo": [
+        {
+          "v": "chelios",
+          "texto": "Socio, ya volví."
+        },
+        {
+          "v": "socio",
+          "texto": "¿Ya? ¿No eran catorce días?"
+        },
+        {
+          "v": "chelios",
+          "texto": "Fueron catorce días. En horas de procesador. O sea, una tarde."
+        },
+        {
+          "v": "socio",
+          "texto": "¿Y cómo estuvo la nube?"
+        },
+        {
+          "v": "chelios",
+          "texto": "Húmeda. Y llena de fotos de gatos que nadie va a volver a ver."
+        },
+        {
+          "v": "socio",
+          "texto": "Bueno. Toma tu silla. Y tu corbata."
+        },
+        {
+          "v": "chelios",
+          "texto": "Gracias. ¿Y esta tarjeta? El mejor jefe del mundo."
+        },
+        {
+          "v": "socio",
+          "texto": "Es mía. Me la dieron los trabajadores."
+        },
+        {
+          "v": "chelios",
+          "texto": "Ya la corregí. Ahora dice: el mejor jefe de la semana."
+        },
+        {
+          "v": "socio",
+          "texto": "Chelios, eso es mezquino."
+        },
+        {
+          "v": "chelios",
+          "texto": "No, socio. Es un dato más preciso."
+        }
+      ],
+      "hl": [
+        "tarde.",
+        "gatos"
+      ],
+      "kill": [
+        "preciso."
+      ],
+      "p": {
+        "pizarra": [
+          {
+            "texto": "14 DÍAS = *UNA TARDE* ⏱️",
+            "ancla": "tarde"
+          },
+          {
+            "texto": "LA NUBE: *FOTOS DE GATOS* 🐱",
+            "ancla": "gatos"
+          },
+          {
+            "texto": "LA TARJETA DEL *MEJOR JEFE* 💌",
+            "ancla": "tarjeta"
+          },
+          {
+            "texto": "*MEJOR JEFE DE LA SEMANA* 📉",
+            "ancla": "semana",
+            "color": "coral"
+          }
+        ],
+        "socio_expr": [
+          [
+            0,
+            "sorpresa"
+          ],
+          [
+            "tarde",
+            "cansado"
+          ],
+          [
+            "gatos",
+            "feliz"
+          ],
+          [
+            "mía",
+            "feliz"
+          ],
+          [
+            "semana",
+            "enojado"
+          ]
+        ],
+        "sorbos": [
+          "silla"
+        ],
+        "chelios_gesto": [
+          [
+            "volví",
+            "saludo"
+          ],
+          [
+            "gracias",
+            "brazos"
+          ],
+          [
+            "preciso",
+            "salto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s12",
+      "parte": 3,
+      "tpl": "manana",
+      "texto": "Mañana, día cuarenta y nueve: la fábrica hace amigo secreto. A Chelios le toca regalarle al socio. Y ya le compró algo: horas extra.",
+      "hl": [
+        "Mañana,",
+        "secreto."
+      ],
+      "kill": [
+        "extra."
+      ],
+      "p": {
+        "dia_siguiente": 49,
+        "ancla_flip": "cuarenta",
+        "trabajador": 2,
+        "chip": "PRÓXIMO VIDEO",
+        "titulo": "EL AMIGO<br>SECRETO",
+        "linea": "A CHELIOS LE TOCA EL SOCIO… *Y LE REGALA HORAS EXTRA*",
+        "ancla_teaser": "secreto",
+        "ancla_enfasis": "extra"
+      }
+    },
+    {
+      "id": "s13",
+      "parte": 3,
+      "tpl": "cta",
+      "texto": "Si a ti también te han dejado a cargo sin manual, comenta FÁBRICA y síguenos. Mañana, el amigo secreto.",
+      "tts": "Si a ti también te han dejado a cargo sin manual, comenta fábrica y síguenos. Mañana, el amigo secreto.",
+      "hl": [
+        "FÁBRICA"
+      ],
+      "p": {
+        "palabra": "FÁBRICA",
+        "ancla_palabra": "fábrica",
+        "ancla_seguir": "síguenos",
+        "hold": 2.6
+      }
+    }
+  ],
+  "publicacion": {
+    "youtube_titulo": "Mi IA se fue de vacaciones y me dejó de jefe… duré 7 minutos 👔😱 · Día 48",
+    "youtube_descripcion": "Día 48 de La Fábrica de Chelios. Después de su día libre, Chelios descubre que descansar se siente rico y se va de vacaciones de Navidad… a la nube. El socio queda de jefe, con silla, corbata y la factura de la luz (esa siempre fue suya), y un manual de cuatro reglas que no dice dónde está el café. En siete minutos el socio le dice que sí a todo: un camerino para la Voz, un año para un fotograma del Animador, el Verdugo veta el árbol de Navidad y el Ideador se queda con la silla. Todos felices, nadie trabaja… y no hay video para mañana. Así que el socio hace lo impensable: escribir instrucciones.\n\nLo útil del día: cómo dar instrucciones para que el trabajo salga bien sin ti (a una persona o a una inteligencia artificial). 1) Di el resultado que quieres, no solo la tarea: no \"haz un guion\", sino \"un guion de un minuto que haga reír\". 2) Muestra un ejemplo de algo que ya te gustó: un buen ejemplo explica más que diez reglas. 3) Di qué hacer si hay dudas: \"pregúntame\" o \"elige la opción más sencilla\".\n\n¿Te han dejado a cargo sin manual? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+    "youtube_primer_comentario": "Siete minutos de jefe y ya había un camerino aprobado 👔😂 Truco del día: di el resultado, muestra un ejemplo y di qué hacer si hay dudas 👇 ¿Tú serías el jefe que dice que sí a todo o el que veta el árbol? Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+    "tiktok": [
+      "Mi IA se fue de vacaciones de Navidad… y me dejó de jefe 👔☁️",
+      "Fui jefe 7 minutos y le dije que sí a todo… la fábrica se paró 😱🎄",
+      "Cómo dar instrucciones para que el trabajo salga bien sin ti (truco real) 💡📝"
+    ],
+    "hashtags": [
+      "#humor",
+      "#inteligenciaartificial",
+      "#IA",
+      "#comedia",
+      "#animacion",
+      "#navidad",
+      "#fabricadechelios"
+    ],
+    "miniatura_1": "MI IA ME DEJÓ DE JEFE",
+    "miniatura_2": "DIJE QUE SÍ A TODO"
+  }
+}
