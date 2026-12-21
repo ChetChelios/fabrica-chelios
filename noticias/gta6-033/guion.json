@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-033",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 33",
+  "titulo": "GTA 6: <i>otro país</i> lo prohíbe",
+  "subtitulo": "(y el truco del beso)",
+  "portada": "PROHIBIDO",
+  "intro": {
+    "texto": "Otro país acaba de prohibir GTA seis. Cinco datos. Ojo con el tres.",
+    "tts": "Otro país acaba de prohibir Yitiéi seis. Cinco datos. Ojo con el tres."
+  },
+  "items": [
+    {
+      "etiqueta": "prohibido",
+      "estilo": "synth",
+      "texto": "Uno: Irán prohibió vender y distribuir GTA seis, en tiendas y en páginas web. El regulador habla de violencia, desnudos y drogas. Irak ya lo había prohibido este mes.",
+      "tts": "Uno: Irán prohibió vender y distribuir Yitiéi seis, en tiendas y en páginas web. El regulador habla de violencia, desnudos y drogas. Irak ya lo había prohibido este mes.",
+      "card": {
+        "grande": "IRÁN",
+        "linea": "PROHIBIDA LA VENTA EN TIENDAS Y WEB",
+        "nota": "CNN vía KSL · 20 dic"
+      }
+    },
+    {
+      "etiqueta": "rey de Navidad",
+      "estilo": "neon",
+      "texto": "Dos: en Reino Unido, GTA seis sigue número uno en la última semana completa antes de Navidad. Le gana a FC veintisiete y a Zelda.",
+      "tts": "Dos: en Reino Unido, Yitiéi seis sigue número uno en la última semana completa antes de Navidad. Le gana a efecé veintisiete y a Zelda.",
+      "card": {
+        "filas": [
+          {
+            "texto": "1 · GTA 6",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "2 · EA FC 27",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "3 · ZELDA",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Nintendo Life · 21 dic"
+      }
+    },
+    {
+      "etiqueta": "truco del beso",
+      "estilo": "synth",
+      "texto": "Tres: el truco del beso. Con la relación en nivel tres o cuatro, escóndete de la policía y mantén el beso entre Jason y Lucia. Según varios jugadores, dejan de buscarte. Rockstar no lo ha confirmado, y podrían quitarlo.",
+      "tts": "Tres: el truco del beso. Con la relación en nivel tres o cuatro, escóndete de la policía y mantén el beso entre Yéison y Lucía. Según varios jugadores, dejan de buscarte. Rocstar no lo ha confirmado, y podrían quitarlo.",
+      "card": {
+        "grande": "BESO",
+        "linea": "SEGÚN JUGADORES, SIN CONFIRMAR",
+        "nota": "Power Up Gaming · 19 dic"
+      }
+    },
+    {
+      "etiqueta": "15 minutos",
+      "estilo": "neon",
+      "texto": "Cuatro: un jugador dejó su PlayStation 5 sin internet para no actualizar, y le salió un aviso: el juego vence en quince minutos. Si es digital, conéctate al menos una vez después de comprarlo.",
+      "tts": "Cuatro: un jugador dejó su Pleisteishon cinco sin internet para no actualizar, y le salió un aviso: el juego vence en quince minutos. Si es digital, conéctate al menos una vez después de comprarlo.",
+      "card": {
+        "filas": [
+          {
+            "texto": "SIN INTERNET",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "15 MINUTOS",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "CONÉCTATE",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Notebookcheck · 20 dic"
+      }
+    },
+    {
+      "etiqueta": "ni ella sabía",
+      "estilo": "synth",
+      "texto": "Y cinco: Josephine Phoenix, la voz de Valentina, contó que cuando grababa no tenía idea de si era para GTA cinco o para GTA seis. Y le encantaría volver a trabajar con Rockstar.",
+      "tts": "Y cinco: Yósefin Fínix, la voz de Valentina, contó que cuando grababa no tenía idea de si era para Yitiéi cinco o para Yitiéi seis. Y le encantaría volver a trabajar con Rocstar.",
+      "card": {
+        "grande": "¿5 O 6?",
+        "linea": "LA ACTRIZ DE VALENTINA NO LO SABÍA",
+        "nota": "TheGamer · 20 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Te funcionó el truco del beso? Comenta GTA y sígueme.",
+    "tts": "¿Te funcionó el truco del beso? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "Irán prohibió la venta y distribución de GTA VI en tiendas y sitios web; lo anunció Reza Ahmadi, de la Fundación Nacional de Juegos de Computador, citando violencia, desnudos, contenido sexual, drogas y alcohol; Irak lo prohibió antes en diciembre: CNN vía KSL (20 dic 2026); Screen Rant (21 dic 2026)",
+    "Lista de ventas de Reino Unido, última semana completa antes de Navidad: 1) GTA VI (también primero la semana anterior), 2) EA Sports FC 27, 3) Zelda: Ocarina of Time; seis juegos de Nintendo en el top 10: Nintendo Life (21 dic 2026)",
+    "Truco del beso (relación nivel 3 o 4, fuera de la vista de la policía): reportado por jugadores en foros; sin confirmar por Rockstar y podría ser corregido: Power Up Gaming (19 dic 2026); VGTimes (20 dic 2026)",
+    "Un usuario de Reddit que mantenía su PS5 sin conexión vio el aviso «this game or app will expire in 15 minutes» y verificó la licencia al conectarse; Sony aclaró en abril de 2026 que solo exige una verificación única tras la compra: Notebookcheck (19–20 dic 2026); ARY News (20 dic 2026)",
+    "Josephine Phoenix (Valentina), entrevistada por el creador Burak: no sabía si grababa para GTA 5 o GTA 6 y le encantaría volver a trabajar con Rockstar: TheGamer (20 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "OTRO PAÍS prohíbe GTA 6 🚫 y el truco del beso para perder a la policía (ojo con el 3) #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (21 dic 2026). Sin spoilers de la historia. 1) Irán prohibió vender y distribuir GTA 6 en tiendas y sitios web; Irak ya lo había hecho este mes. 2) En Reino Unido, GTA 6 sigue número uno en la última semana completa antes de Navidad, por delante de EA Sports FC 27 y Zelda: Ocarina of Time. 3) El truco del beso: con la relación en nivel 3 o 4, escondidos de la policía, mantener el beso entre Jason y Lucia haría que dejen de buscarte. Lo reportan jugadores; Rockstar no lo ha confirmado y podría corregirlo. 4) Un jugador con la PS5 sin internet vio el aviso de que GTA 6 vencía en 15 minutos; se conectó y verificó la licencia. Según Sony, solo hace falta una verificación después de comprar. 5) Josephine Phoenix, la voz de Valentina, contó que no sabía si grababa para GTA 5 o GTA 6.\n\n¿Te funcionó el truco del beso? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "💋 ¿Te funcionó el truco del beso? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮☀️",
+    "tiktok": "Otro país prohíbe GTA 6 🚫: ahora es Irán. Además: sigue número uno en Reino Unido antes de Navidad, el truco del beso que reportan los jugadores para perder a la policía, el aviso de los 15 minutos en PS5 y la actriz que no sabía para qué GTA grababa. Sin spoilers. ¿Ya probaste el truco?",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#ViceCity",
+      "#gaming",
+      "#noticiasgamer",
+      "#fabricadechelios"
+    ]
+  }
+}
