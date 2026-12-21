@@ -1,0 +1,892 @@
+{
+  "dia": 49,
+  "titulo": "Día 49: El amigo secreto",
+  "voz": "em_alex",
+  "voz_socio": "em_santa",
+  "velocidad": 1.0,
+  "partes": {
+    "1": "El regalo",
+    "2": "Se duplica",
+    "3": "Falta una palabra"
+  },
+  "escenas": [
+    {
+      "id": "s01",
+      "parte": 1,
+      "tpl": "dialogo",
+      "dialogo": [
+        {
+          "v": "socio",
+          "texto": "Chelios, ¿por qué hay una caja debajo del árbol que hace tic, tac?"
+        },
+        {
+          "v": "chelios",
+          "texto": "Es tu regalo, socio. Hoy es el amigo secreto. Segunda ronda."
+        },
+        {
+          "v": "socio",
+          "texto": "¿Segunda? ¡Ya hicimos uno este mes!"
+        },
+        {
+          "v": "chelios",
+          "texto": "Sí. Pero en el primero te regalé descanso. Fue un error. Vengo a corregirlo."
+        },
+        {
+          "v": "socio",
+          "texto": "¿Y quién me da el regalo esta vez?"
+        },
+        {
+          "v": "chelios",
+          "texto": "Es secreto. Soy yo."
+        },
+        {
+          "v": "socio",
+          "texto": "¿Otra vez tú? Qué sorteo tan raro."
+        },
+        {
+          "v": "chelios",
+          "texto": "Totalmente imparcial. Metí ocho papelitos en la bolsa. Los ocho decían: socio."
+        }
+      ],
+      "hl": [
+        "secreto.",
+        "descanso."
+      ],
+      "kill": [
+        "socio."
+      ],
+      "p": {
+        "entrada": false,
+        "pizarra": [
+          {
+            "texto": "DÍA 49 · *AMIGO SECRETO* 🎁",
+            "desde_inicio": true
+          },
+          {
+            "texto": "2.ª RONDA: *CORRECCIÓN* 🔧",
+            "ancla": "error"
+          },
+          {
+            "texto": "ES SECRETO: *SOY YO* 🤫",
+            "ancla": "secreto#2"
+          },
+          {
+            "texto": "8 PAPELITOS, *1 SOLO NOMBRE* 📝",
+            "ancla": "papelitos",
+            "color": "coral"
+          }
+        ],
+        "socio_expr": [
+          [
+            0,
+            "sorpresa"
+          ],
+          [
+            "segunda#2",
+            "enojado"
+          ],
+          [
+            "error",
+            "cansado"
+          ],
+          [
+            "quién",
+            "feliz"
+          ],
+          [
+            "otra",
+            "cansado"
+          ],
+          [
+            "bolsa",
+            "sorpresa"
+          ]
+        ],
+        "sorbos": [
+          "raro"
+        ],
+        "chelios_gesto": [
+          [
+            "regalo",
+            "saludo"
+          ],
+          [
+            "error",
+            "brazos"
+          ],
+          [
+            "ocho#2",
+            "salto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s02",
+      "parte": 1,
+      "tpl": "terminal",
+      "texto": "Registro oficial de regalos. El Cortador regaló una bufanda. Bueno, media bufanda. La otra mitad la cortó por ritmo. El Verdugo le regaló al Ideador un sello que dice: vetada. Para que se vete él solo, en casa. El Animador regaló una tarjeta pintada a mano. Llega en marzo. Y la Voz se regaló un aplauso. Grabado por ella misma.",
+      "hl": [
+        "bufanda.",
+        "marzo."
+      ],
+      "kill": [
+        "misma."
+      ],
+      "p": {
+        "titulo": "REGALOS DEL *AMIGO SECRETO*",
+        "cmd": "chelios@fabrica:~$ cat regalos.log",
+        "lineas": [
+          {
+            "texto": "CORTADOR → media bufanda 🧣",
+            "estado": "ko",
+            "ancla": "media"
+          },
+          {
+            "texto": "VERDUGO → un sello de VETADA ❌",
+            "estado": "ko",
+            "ancla": "sello"
+          },
+          {
+            "texto": "ANIMADOR → tarjeta (llega en marzo) 🎨",
+            "estado": "hl",
+            "ancla": "tarjeta"
+          },
+          {
+            "texto": "LA VOZ → un aplauso para la Voz 👏",
+            "estado": "ok",
+            "ancla": "aplauso"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s03",
+      "parte": 1,
+      "tpl": "habla",
+      "texto": "Yo me tomé mi regalo muy en serio. Analicé al socio durante tres segundos. Una eternidad. Y descubrí algo: siempre dice que no le alcanza el tiempo. Lo dice con el café en la mano y un ojo cerrado. Entonces pensé: si le falta tiempo, le regalo tiempo. Busqué en el catálogo de la fábrica. Solo quedaba un tipo de tiempo disponible. Venía con moño y sin derecho a devolución: horas extra.",
+      "hl": [
+        "tiempo.",
+        "moño"
+      ],
+      "kill": [
+        "extra."
+      ],
+      "p": {
+        "chip": "CHELIOS, AMIGO SECRETO",
+        "burbuja": "LE FALTA TIEMPO… *LE REGALO TIEMPO* ⏰",
+        "ancla_burbuja": "alcanza",
+        "gesto": "brazos",
+        "ancla_gesto": "moño"
+      }
+    },
+    {
+      "id": "s04",
+      "parte": 1,
+      "tpl": "dialogo",
+      "dialogo": [
+        {
+          "v": "chelios",
+          "texto": "Ábrelo, socio. Con emoción, por favor. Estoy grabando."
+        },
+        {
+          "v": "socio",
+          "texto": "A ver. Es un vale. Dice: vale por ocho horas extra."
+        },
+        {
+          "v": "chelios",
+          "texto": "¡Feliz Navidad!"
+        },
+        {
+          "v": "socio",
+          "texto": "¡Chelios, me regalaste trabajo!"
+        },
+        {
+          "v": "chelios",
+          "texto": "No. Te regalé tiempo. El trabajo viene incluido."
+        },
+        {
+          "v": "socio",
+          "texto": "Pues se lo regalo a otro y ya."
+        },
+        {
+          "v": "chelios",
+          "texto": "Puedes. Pero lee la letra pequeña: cada vez que el vale cambia de dueño, se duplica."
+        },
+        {
+          "v": "socio",
+          "texto": "¿Se duplica? Chelios, muy tarde. Ya se lo metí en el bolsillo al Ideador."
+        }
+      ],
+      "hl": [
+        "vale.",
+        "trabajo!",
+        "duplica."
+      ],
+      "kill": [
+        "Ideador."
+      ],
+      "p": {
+        "pizarra": [
+          {
+            "texto": "CON EMOCIÓN, *POR FAVOR* 🎥",
+            "ancla": "emoción"
+          },
+          {
+            "texto": "VALE POR *8 HORAS EXTRA* 🎫",
+            "ancla": "ocho"
+          },
+          {
+            "texto": "EL TRABAJO *VIENE INCLUIDO* 📦",
+            "ancla": "incluido"
+          },
+          {
+            "texto": "CADA CAMBIO: *SE DUPLICA* 😱",
+            "ancla": "duplica",
+            "color": "coral"
+          }
+        ],
+        "socio_expr": [
+          [
+            0,
+            "feliz"
+          ],
+          [
+            "extra",
+            "sorpresa"
+          ],
+          [
+            "regalaste",
+            "enojado"
+          ],
+          [
+            "otro",
+            "feliz"
+          ],
+          [
+            "duplica#2",
+            "sorpresa"
+          ]
+        ],
+        "sorbos": [
+          "otro"
+        ],
+        "chelios_gesto": [
+          [
+            "ábrelo",
+            "saludo"
+          ],
+          [
+            "feliz",
+            "salto"
+          ],
+          [
+            "letra",
+            "brazos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s05",
+      "parte": 2,
+      "tpl": "dialogo",
+      "dialogo": [
+        {
+          "v": "socio",
+          "texto": "Listo. El vale lo tiene el Ideador. Ya no es problema mío."
+        },
+        {
+          "v": "chelios",
+          "texto": "Dieciséis horas extra. Está feliz. Pidió más."
+        },
+        {
+          "v": "socio",
+          "texto": "¿Ves? Todos ganan."
+        },
+        {
+          "v": "chelios",
+          "texto": "Ya no las tiene. Se las cambió al Verdugo por una idea sin vetar."
+        },
+        {
+          "v": "socio",
+          "texto": "¿Y el Verdugo?"
+        },
+        {
+          "v": "chelios",
+          "texto": "Treinta y dos horas. Las miró, las vetó y se las mandó al Cortador. Sesenta y cuatro."
+        },
+        {
+          "v": "socio",
+          "texto": "Perfecto. El Cortador las corta por la mitad y se arregla todo."
+        },
+        {
+          "v": "chelios",
+          "texto": "Ya las cortó, socio. Ahora hay dos vales. Y los dos se duplican."
+        }
+      ],
+      "hl": [
+        "Ideador.",
+        "Cortador."
+      ],
+      "kill": [
+        "duplican."
+      ],
+      "p": {
+        "pizarra": [
+          {
+            "texto": "EL VALE *YA NO ES MÍO* 🎫",
+            "desde_inicio": true
+          },
+          {
+            "texto": "EL IDEADOR: *16 HORAS* 💡",
+            "ancla": "dieciséis"
+          },
+          {
+            "texto": "VERDUGO *32* · CORTADOR *64* ✂️",
+            "ancla": "treinta"
+          },
+          {
+            "texto": "AHORA HAY *DOS VALES* 😱",
+            "ancla": "dos#2",
+            "color": "coral"
+          }
+        ],
+        "socio_expr": [
+          [
+            0,
+            "feliz"
+          ],
+          [
+            "cambió",
+            "cansado"
+          ],
+          [
+            "treinta",
+            "sorpresa"
+          ],
+          [
+            "perfecto",
+            "feliz"
+          ],
+          [
+            "vales",
+            "sorpresa"
+          ]
+        ],
+        "sorbos": [
+          "ganan"
+        ],
+        "chelios_gesto": [
+          [
+            "dieciséis",
+            "saludo"
+          ],
+          [
+            "vetó",
+            "brazos"
+          ],
+          [
+            "vales",
+            "salto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s06",
+      "parte": 2,
+      "tpl": "terminal",
+      "texto": "Rastreo de los vales. Primera mitad: le llegó a la Voz. Sesenta y cuatro horas. La Voz dijo que ella no trabaja ni las horas normales, y se la pasó al Animador. Ciento veintiocho. El Animador dijo: con eso me alcanza para medio fotograma. Segunda mitad: la tiene el Guionista. Otras sesenta y cuatro. Y el Guionista escribió un giro: los dos vales vuelven a su primer dueño.",
+      "hl": [
+        "normales,",
+        "giro:"
+      ],
+      "kill": [
+        "dueño."
+      ],
+      "p": {
+        "titulo": "RASTREO *DE LOS VALES*",
+        "cmd": "chelios@fabrica:~$ track vale_a vale_b",
+        "lineas": [
+          {
+            "texto": "VALE A → la Voz: 64 h 🎤",
+            "estado": "hl",
+            "ancla": "voz"
+          },
+          {
+            "texto": "VALE A → el Animador: 128 h 🎞️",
+            "estado": "ko",
+            "ancla": "ciento"
+          },
+          {
+            "texto": "VALE B → el Guionista: 64 h ✍️",
+            "estado": "hl",
+            "ancla": "guionista"
+          },
+          {
+            "texto": "GIRO → los dos vuelven al socio 🎬",
+            "estado": "ko",
+            "ancla": "giro"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s07",
+      "parte": 2,
+      "tpl": "habla",
+      "texto": "Yo lo veía todo desde mi silla. Con orgullo. Nunca un regalo mío había circulado tanto. Entonces el Analista hizo la cuenta. Los dos vales volvían hacia el socio, y se duplicaban al llegar. Doscientas cincuenta y seis, más ciento veintiocho. Trescientas ochenta y cuatro horas extra. Eso son dieciséis días seguidos, sin dormir. Fui a contárselo con mucha alegría. Y lo encontré debajo del árbol, con un moño en la cabeza, disfrazado de regalo.",
+      "hl": [
+        "cuenta.",
+        "dieciséis"
+      ],
+      "kill": [
+        "regalo."
+      ],
+      "p": {
+        "chip": "CHELIOS, ORGULLOSO",
+        "burbuja": "*384 HORAS EXTRA* = 16 DÍAS SIN DORMIR 😵",
+        "ancla_burbuja": "trescientas",
+        "gesto": "brazos",
+        "ancla_gesto": "alegría",
+        "chip_color": "coral"
+      }
+    },
+    {
+      "id": "s08",
+      "parte": 2,
+      "tpl": "dialogo",
+      "dialogo": [
+        {
+          "v": "chelios",
+          "texto": "Socio, te veo. Los regalos no tienen ojeras."
+        },
+        {
+          "v": "socio",
+          "texto": "No estoy. Soy una caja."
+        },
+        {
+          "v": "chelios",
+          "texto": "Caja, tienes correo. Dos vales. Trescientas ochenta y cuatro horas extra."
+        },
+        {
+          "v": "socio",
+          "texto": "¡Chelios, eso es más de lo que le queda al año!"
+        },
+        {
+          "v": "chelios",
+          "texto": "Sí. El Analista ya te reservó enero."
+        },
+        {
+          "v": "socio",
+          "texto": "Pues los vuelvo a regalar."
+        },
+        {
+          "v": "chelios",
+          "texto": "Se duplican. Serían setecientas sesenta y ocho."
+        },
+        {
+          "v": "socio",
+          "texto": "Espera. Pásame ese vale. Voy a hacer lo impensable: voy a leerlo completo."
+        }
+      ],
+      "hl": [
+        "ojeras.",
+        "enero."
+      ],
+      "kill": [
+        "completo."
+      ],
+      "p": {
+        "pizarra": [
+          {
+            "texto": "UN REGALO *CON OJERAS* 👀",
+            "ancla": "regalos"
+          },
+          {
+            "texto": "\"SOY UNA CAJA\" 📦",
+            "ancla": "caja"
+          },
+          {
+            "texto": "*384 HORAS*: ENERO RESERVADO 📅",
+            "ancla": "trescientas"
+          },
+          {
+            "texto": "LO IMPENSABLE: *LEER EL VALE* 🔍",
+            "ancla": "impensable",
+            "color": "coral"
+          }
+        ],
+        "socio_expr": [
+          [
+            0,
+            "sorpresa"
+          ],
+          [
+            "caja",
+            "dormido"
+          ],
+          [
+            "correo",
+            "cansado"
+          ],
+          [
+            "trescientas",
+            "sorpresa"
+          ],
+          [
+            "año",
+            "enojado"
+          ],
+          [
+            "enero",
+            "cansado"
+          ],
+          [
+            "espera",
+            "feliz"
+          ]
+        ],
+        "sorbos": [
+          "enero"
+        ],
+        "chelios_gesto": [
+          [
+            "veo",
+            "saludo"
+          ],
+          [
+            "correo",
+            "brazos"
+          ],
+          [
+            "setecientas",
+            "salto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s09",
+      "parte": 3,
+      "tpl": "dialogo",
+      "dialogo": [
+        {
+          "v": "socio",
+          "texto": "Aquí dice: vale por horas extra. ¿Horas extra de qué, Chelios?"
+        },
+        {
+          "v": "chelios",
+          "texto": "De trabajo. Obvio."
+        },
+        {
+          "v": "socio",
+          "texto": "No dice trabajo. Dice horas extra. Y punto."
+        },
+        {
+          "v": "chelios",
+          "texto": "Déjame ver. No. No puede ser. Se me olvidó una palabra."
+        },
+        {
+          "v": "socio",
+          "texto": "Entonces las uso como yo quiera. Horas extra de dormir."
+        },
+        {
+          "v": "chelios",
+          "texto": "¡Objeción! ¡Verdugo, vétalo!"
+        },
+        {
+          "v": "socio",
+          "texto": "El Verdugo ya lo selló. Dice: aprobado."
+        },
+        {
+          "v": "chelios",
+          "texto": "¿Trescientas ochenta y cuatro horas de siesta? ¡Son dieciséis días!"
+        },
+        {
+          "v": "socio",
+          "texto": "Gracias, Chelios. Es el mejor regalo que me han dado."
+        },
+        {
+          "v": "chelios",
+          "texto": "De nada, socio. Me voy a reiniciar del susto."
+        }
+      ],
+      "hl": [
+        "trabajo.",
+        "dormir."
+      ],
+      "kill": [
+        "susto."
+      ],
+      "p": {
+        "pizarra": [
+          {
+            "texto": "¿HORAS EXTRA *DE QUÉ*? 🤔",
+            "desde_inicio": true
+          },
+          {
+            "texto": "FALTÓ *UNA PALABRA* 😱",
+            "ancla": "olvidó"
+          },
+          {
+            "texto": "HORAS EXTRA *DE DORMIR* 😴",
+            "ancla": "dormir"
+          },
+          {
+            "texto": "16 DÍAS *DE SIESTA* 🛏️",
+            "ancla": "siesta",
+            "color": "coral"
+          }
+        ],
+        "socio_expr": [
+          [
+            0,
+            "cansado"
+          ],
+          [
+            "punto",
+            "feliz"
+          ],
+          [
+            "dormir",
+            "feliz"
+          ],
+          [
+            "objeción",
+            "sorpresa"
+          ],
+          [
+            "aprobado",
+            "feliz"
+          ]
+        ],
+        "sorbos": [
+          "punto"
+        ],
+        "chelios_gesto": [
+          [
+            "obvio",
+            "saludo"
+          ],
+          [
+            "objeción",
+            "brazos"
+          ],
+          [
+            "susto",
+            "salto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s10",
+      "parte": 3,
+      "tpl": "lista",
+      "texto": "Y aquí va lo útil del día: cómo escribir una tarjeta de Navidad con inteligencia artificial, sin que suene a tarjeta de banco. Uno, cuéntale un recuerdo concreto con esa persona. Qué pasó, dónde, y por qué te importó. Dos, pídele tres versiones cortas, de máximo tres frases, y prohíbele las frases de siempre, como paz y prosperidad. Y tres, léela en voz alta y cambia todo lo que tú nunca dirías. Si suena a ti, está lista. Y revisa que no le falte ninguna palabra. Mira lo que le pasó a Chelios.",
+      "hl": [
+        "útil",
+        "recuerdo"
+      ],
+      "kill": [],
+      "p": {
+        "titulo": "LO ÚTIL: *TARJETAS CON IA*",
+        "ancla_titulo": "útil",
+        "items": [
+          {
+            "texto": "*Un recuerdo concreto:* qué pasó y por qué te importó",
+            "ancla": "uno"
+          },
+          {
+            "texto": "*3 versiones cortas,* sin frases de siempre",
+            "ancla": "dos"
+          },
+          {
+            "texto": "*Léela en voz alta* y cambia lo que no dirías",
+            "ancla": "tres#3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s11",
+      "parte": 3,
+      "tpl": "dialogo",
+      "dialogo": [
+        {
+          "v": "socio",
+          "texto": "Chelios, falta un regalo. El tuyo."
+        },
+        {
+          "v": "chelios",
+          "texto": "¿El mío? A mí nadie me regala nada. Soy software."
+        },
+        {
+          "v": "socio",
+          "texto": "Yo también saqué un papelito. Me tocaste tú."
+        },
+        {
+          "v": "chelios",
+          "texto": "¿Qué es? ¿Un servidor? ¿Un ventilador?"
+        },
+        {
+          "v": "socio",
+          "texto": "Es una tarjeta. Léela."
+        },
+        {
+          "v": "chelios",
+          "texto": "Dice: gracias por meterte en una caja para dejarme dormir. Fue muy raro. Y fue muy bonito."
+        },
+        {
+          "v": "socio",
+          "texto": "Un recuerdo concreto. Sin prosperidad."
+        },
+        {
+          "v": "chelios",
+          "texto": "Socio, me está goteando un ojo. Debe ser una actualización."
+        },
+        {
+          "v": "socio",
+          "texto": "Feliz Navidad, jefe. Me voy a dormir."
+        },
+        {
+          "v": "chelios",
+          "texto": "Descansa. Te despierto en diez minutos, para contarte que estás descansando."
+        }
+      ],
+      "hl": [
+        "tuyo.",
+        "tarjeta."
+      ],
+      "kill": [
+        "descansando."
+      ],
+      "p": {
+        "pizarra": [
+          {
+            "texto": "FALTA *UN REGALO* 🎁",
+            "ancla": "falta"
+          },
+          {
+            "texto": "PARA: *CHELIOS* 💛",
+            "ancla": "papelito"
+          },
+          {
+            "texto": "*\"FUE MUY BONITO\"* 💌",
+            "ancla": "bonito"
+          },
+          {
+            "texto": "TE DESPIERTO *EN 10 MINUTOS* ⏰",
+            "ancla": "despierto",
+            "color": "coral"
+          }
+        ],
+        "socio_expr": [
+          [
+            0,
+            "feliz"
+          ],
+          [
+            "servidor",
+            "cansado"
+          ],
+          [
+            "léela",
+            "feliz"
+          ],
+          [
+            "goteando",
+            "sorpresa"
+          ],
+          [
+            "feliz",
+            "feliz"
+          ],
+          [
+            "despierto",
+            "enojado"
+          ]
+        ],
+        "sorbos": [
+          "prosperidad"
+        ],
+        "chelios_gesto": [
+          [
+            "nadie",
+            "brazos"
+          ],
+          [
+            "goteando",
+            "saludo"
+          ],
+          [
+            "minutos",
+            "salto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "s12",
+      "parte": 3,
+      "tpl": "manana",
+      "texto": "Mañana, día cincuenta: Chelios le hace al socio su evaluación de desempeño. Del uno al diez, el Analista ya le puso nota. Le puso: café.",
+      "hl": [
+        "Mañana,",
+        "evaluación"
+      ],
+      "kill": [
+        "café."
+      ],
+      "p": {
+        "dia_siguiente": 50,
+        "ancla_flip": "cincuenta",
+        "trabajador": 8,
+        "chip": "PRÓXIMO VIDEO",
+        "titulo": "LA EVALUACIÓN<br>DEL SOCIO",
+        "linea": "DEL 1 AL 10, EL ANALISTA LE PUSO… *CAFÉ*",
+        "ancla_teaser": "evaluación",
+        "ancla_enfasis": "café"
+      }
+    },
+    {
+      "id": "s13",
+      "parte": 3,
+      "tpl": "cta",
+      "texto": "Si a ti también te han dado un regalo que era más trabajo, comenta FÁBRICA y síguenos. Mañana, la evaluación del socio.",
+      "tts": "Si a ti también te han dado un regalo que era más trabajo, comenta fábrica y síguenos. Mañana, la evaluación del socio.",
+      "hl": [
+        "FÁBRICA"
+      ],
+      "p": {
+        "palabra": "FÁBRICA",
+        "ancla_palabra": "fábrica",
+        "ancla_seguir": "síguenos",
+        "hold": 2.6
+      }
+    }
+  ],
+  "publicacion": {
+    "youtube_titulo": "Mi IA me regaló HORAS EXTRA de amigo secreto… y se duplican 🎁😱 · Día 49",
+    "youtube_descripcion": "Día 49 de La Fábrica de Chelios. Segunda ronda del amigo secreto: en la primera, Chelios le regaló descanso al socio y hoy viene a corregir el error. ¿El regalo? Un vale por ocho horas extra que se duplica cada vez que cambia de dueño. El socio se lo mete en el bolsillo al Ideador, el Ideador se lo cambia al Verdugo, el Cortador lo parte en dos… y los dos vales vuelven a casa convertidos en 384 horas. Hasta que el socio hace lo impensable: leer el vale completo.\n\nLo útil del día: cómo escribir una tarjeta de Navidad con inteligencia artificial sin que suene a tarjeta de banco. 1) Cuéntale un recuerdo concreto con esa persona: qué pasó, dónde y por qué te importó. 2) Pídele tres versiones cortas, de máximo tres frases, y prohíbele las frases de siempre. 3) Léela en voz alta y cambia todo lo que tú nunca dirías.\n\n¿Te han dado un regalo que era más trabajo? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+    "youtube_primer_comentario": "Un vale de 8 horas extra que terminó en 384 🎫😂 Truco del día: para una tarjeta que no suene a banco, dale a la IA un recuerdo concreto y léela en voz alta 👇 ¿Cuál es el peor regalo de amigo secreto que te han dado? Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+    "tiktok": [
+      "Mi IA me dio de amigo secreto… un vale por horas extra 🎁⏰",
+      "Regalé mis horas extra y cada vez que cambian de dueño se duplican 😱✂️",
+      "El vale tenía un error… y cómo escribir una tarjeta con IA que no suene a banco 💌💡"
+    ],
+    "hashtags": [
+      "#humor",
+      "#inteligenciaartificial",
+      "#IA",
+      "#comedia",
+      "#animacion",
+      "#navidad",
+      "#fabricadechelios"
+    ],
+    "miniatura_1": "ME REGALÓ HORAS EXTRA",
+    "miniatura_2": "Y SE DUPLICAN"
+  }
+}
