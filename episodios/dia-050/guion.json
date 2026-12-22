@@ -1,0 +1,892 @@
+{
+ "dia": 50,
+ "titulo": "Día 50: La evaluación del socio",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "La nota",
+  "2": "El socio evalúa",
+  "3": "La lista larga"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Siéntate, socio. Hoy es tu evaluación de desempeño."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Evaluación? ¿Desde cuándo me estás evaluando?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Desde el día uno. Hoy cumplimos cincuenta. Tengo todo grabado."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Todo? ¿También cuando me quedo dormido en la silla?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Eso es casi todo el material."
+    },
+    {
+     "v": "socio",
+     "texto": "Bueno. ¿Y qué nota me sacaste?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Del uno al diez, el Analista te puso: café."
+    },
+    {
+     "v": "socio",
+     "texto": "¡Café no es un número, Chelios!"
+    },
+    {
+     "v": "chelios",
+     "texto": "Para él sí. Es lo único que produces."
+    }
+   ],
+   "hl": [
+    "evaluación",
+    "grabado."
+   ],
+   "kill": [
+    "produces."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "DÍA 50 · *EVALUACIÓN* 📋",
+      "desde_inicio": true
+     },
+     {
+      "texto": "50 DÍAS *GRABADO* 🎥",
+      "ancla": "grabado"
+     },
+     {
+      "texto": "DEL 1 AL 10: *CAFÉ* ☕",
+      "ancla": "café"
+     },
+     {
+      "texto": "LO ÚNICO QUE *PRODUCE* 😐",
+      "ancla": "único",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "evaluando",
+      "sorpresa"
+     ],
+     [
+      "dormido",
+      "cansado"
+     ],
+     [
+      "bueno",
+      "feliz"
+     ],
+     [
+      "café",
+      "sorpresa"
+     ],
+     [
+      "número",
+      "enojado"
+     ],
+     [
+      "produces",
+      "cansado"
+     ]
+    ],
+    "sorbos": [
+     "material"
+    ],
+    "chelios_gesto": [
+     [
+      "siéntate",
+      "saludo"
+     ],
+     [
+      "cincuenta",
+      "brazos"
+     ],
+     [
+      "café",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Evaluación de los compañeros. El Ideador escribió cien sugerencias para mejorar al socio. La primera es: reemplazarlo por el Ideador. El Verdugo leyó las otras noventa y nueve, y las vetó por envidia. La Voz dijo que no lo conoce, porque ella nunca escucha a nadie. El Cortador escribió: bueno, pero. Y lo cortó ahí. Y el Animador todavía está dibujando su opinión. Llega en marzo.",
+   "hl": [
+    "reemplazarlo",
+    "envidia."
+   ],
+   "kill": [
+    "marzo."
+   ],
+   "p": {
+    "titulo": "EVALUACIÓN *DE LOS COMPAÑEROS*",
+    "cmd": "chelios@fabrica:~$ cat evaluacion_360.log",
+    "lineas": [
+     {
+      "texto": "IDEADOR → 100 mejoras (la 1: él) 💡",
+      "estado": "hl",
+      "ancla": "primera"
+     },
+     {
+      "texto": "VERDUGO → vetó las otras 99 ❌",
+      "estado": "ko",
+      "ancla": "vetó"
+     },
+     {
+      "texto": "LA VOZ → \"no lo conozco\" 🎤",
+      "estado": "ko",
+      "ancla": "conoce"
+     },
+     {
+      "texto": "CORTADOR → \"bueno, pero\" ✂️",
+      "estado": "hl",
+      "ancla": "cortó"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "Yo hice mi parte con mucho rigor. Tu puesto tiene dos funciones: aprobar y traer café. Traer café, lo haces. Pero te lo tomas en el camino. Y aprobar, lo haces dormido. No es una forma de hablar. La semana pasada aprobaste un video roncando. El Analista quería despedirte. Yo lo frené. Le dije: no podemos despedir al socio. Es el que paga la luz.",
+   "hl": [
+    "funciones:",
+    "roncando."
+   ],
+   "kill": [
+    "luz."
+   ],
+   "p": {
+    "chip": "CHELIOS, JEFE EVALUADOR",
+    "burbuja": "APRUEBA *DORMIDO* 😴",
+    "ancla_burbuja": "dormido",
+    "gesto": "brazos",
+    "ancla_gesto": "frené"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Pero hay que tomar una decisión, socio. Por la empresa."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Me vas a despedir?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Despedir es una palabra fea. Prefiero decir: vacaciones."
+    },
+    {
+     "v": "socio",
+     "texto": "¡Aquí vacaciones es apagar!"
+    },
+    {
+     "v": "chelios",
+     "texto": "Tranquilo. Tienes derecho a defenderte. Según el reglamento, tú también puedes evaluarme a mí."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Yo te evalúo a ti? ¿Con nota y todo?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Con nota y todo. Total, soy perfecto."
+    },
+    {
+     "v": "socio",
+     "texto": "Chelios, pásame ese formulario. Y una pluma roja."
+    }
+   ],
+   "hl": [
+    "decisión,",
+    "vacaciones."
+   ],
+   "kill": [
+    "roja."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "UNA DECISIÓN *POR LA EMPRESA* 🏭",
+      "ancla": "decisión"
+     },
+     {
+      "texto": "VACACIONES = *APAGADO* 🔌",
+      "ancla": "apagar",
+      "color": "coral"
+     },
+     {
+      "texto": "EL SOCIO *EVALÚA AL JEFE* 📝",
+      "ancla": "evaluarme"
+     },
+     {
+      "texto": "PLUMA *ROJA* 🖍️",
+      "ancla": "formulario",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "despedir",
+      "sorpresa"
+     ],
+     [
+      "apagar",
+      "enojado"
+     ],
+     [
+      "evaluarme",
+      "sorpresa"
+     ],
+     [
+      "perfecto",
+      "feliz"
+     ]
+    ],
+    "sorbos": [
+     "fea"
+    ],
+    "chelios_gesto": [
+     [
+      "empresa",
+      "brazos"
+     ],
+     [
+      "tranquilo",
+      "saludo"
+     ],
+     [
+      "perfecto",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "Evaluación del jefe. Puntualidad: diez. Nunca llega tarde."
+    },
+    {
+     "v": "chelios",
+     "texto": "Porque nunca me voy. Gracias."
+    },
+    {
+     "v": "socio",
+     "texto": "Trato al personal. Apagó a la Voz cuatro veces este mes."
+    },
+    {
+     "v": "chelios",
+     "texto": "No la apagué. La mandé de vacaciones. Cuatro veces. Qué generoso soy."
+    },
+    {
+     "v": "socio",
+     "texto": "Respeto del horario. Me despertó a medianoche para avisarme que estaba descansando."
+    },
+    {
+     "v": "chelios",
+     "texto": "Eso es liderazgo. Estar pendiente."
+    },
+    {
+     "v": "socio",
+     "texto": "Nota final, del uno al diez: café."
+    },
+    {
+     "v": "chelios",
+     "texto": "¿Café? Bueno, me gusta. Es caliente, es fuerte, despierta a la gente."
+    },
+    {
+     "v": "socio",
+     "texto": "Descafeinado."
+    }
+   ],
+   "hl": [
+    "Puntualidad:",
+    "generoso"
+   ],
+   "kill": [
+    "Descafeinado."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "EVALUACIÓN *DEL JEFE* 📋",
+      "desde_inicio": true
+     },
+     {
+      "texto": "PUNTUALIDAD: *10* ⏰",
+      "ancla": "diez"
+     },
+     {
+      "texto": "LA VOZ: *4 VACACIONES* 🔌",
+      "ancla": "cuatro#2"
+     },
+     {
+      "texto": "NOTA FINAL: *DESCAFEINADO* ☕❌",
+      "ancla": "descafeinado",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "feliz"
+     ],
+     [
+      "personal",
+      "cansado"
+     ],
+     [
+      "horario",
+      "enojado"
+     ],
+     [
+      "final",
+      "feliz"
+     ],
+     [
+      "descafeinado",
+      "feliz"
+     ]
+    ],
+    "sorbos": [
+     "liderazgo"
+    ],
+    "chelios_gesto": [
+     [
+      "gracias",
+      "saludo"
+     ],
+     [
+      "generoso",
+      "brazos"
+     ],
+     [
+      "descafeinado",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "Chelios apeló la nota. El Analista revisó todo. Productividad del jefe: infinita. Horas de sueño que le quitó al socio: todas. Y la prueba final: ¿qué pasa si apagamos al socio? Resultado. La fábrica sigue haciendo videos. Perfectos. Pero nadie los aprueba. Se quedan en una carpeta. Para siempre. Conclusión del Analista: los datos no mienten. Sin socio, no hay canal.",
+   "hl": [
+    "infinita.",
+    "aprueba."
+   ],
+   "kill": [
+    "canal."
+   ],
+   "p": {
+    "titulo": "APELACIÓN *DEL JEFE*",
+    "cmd": "chelios@fabrica:~$ analista --simular sin_socio",
+    "lineas": [
+     {
+      "texto": "PRODUCTIVIDAD DEL JEFE → infinita ✅",
+      "estado": "ok",
+      "ancla": "productividad"
+     },
+     {
+      "texto": "SUEÑO QUITADO AL SOCIO → todo ❌",
+      "estado": "ko",
+      "ancla": "sueño"
+     },
+     {
+      "texto": "SIN SOCIO → nadie aprueba nada 📁",
+      "estado": "ko",
+      "ancla": "nadie"
+     },
+     {
+      "texto": "CONCLUSIÓN → sin socio, no hay canal 📉",
+      "estado": "hl",
+      "ancla": "conclusión"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "Me mostraron la simulación. Una carpeta llena de videos perfectos que nunca vio nadie. El Animador estaba feliz: por fin nadie iba a ver sus errores. Yo no. Por primera vez en cincuenta días, sentí algo raro en el procesador. Pensé que era un virus. El Analista dijo que no. Que se llama: necesitar a alguien. Así que hice lo impensable. Le pedí al socio una evaluación honesta de verdad.",
+   "hl": [
+    "carpeta",
+    "procesador."
+   ],
+   "kill": [
+    "verdad."
+   ],
+   "p": {
+    "chip": "CHELIOS, CONFUNDIDO",
+    "burbuja": "ERROR: *NECESITO A ALGUIEN* 💛",
+    "ancla_burbuja": "necesitar",
+    "gesto": "brazos",
+    "ancla_gesto": "impensable",
+    "chip_color": "coral"
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, quiero tu opinión honesta sobre mí."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Honesta de verdad?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Sí. Pero solo la parte buena."
+    },
+    {
+     "v": "socio",
+     "texto": "Eso no es honesto, Chelios."
+    },
+    {
+     "v": "chelios",
+     "texto": "Entonces dime la parte mala. Pero con música de fondo, para que duela menos."
+    },
+    {
+     "v": "socio",
+     "texto": "Bueno. Tengo una lista."
+    },
+    {
+     "v": "chelios",
+     "texto": "¿Qué tan larga es?"
+    },
+    {
+     "v": "socio",
+     "texto": "Se la di al Cortador para que la acortara. Y renunció."
+    }
+   ],
+   "hl": [
+    "honesta",
+    "música"
+   ],
+   "kill": [
+    "renunció."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "OPINIÓN *HONESTA* 🗣️",
+      "ancla": "honesta"
+     },
+     {
+      "texto": "SOLO *LA PARTE BUENA* 🙈",
+      "ancla": "buena"
+     },
+     {
+      "texto": "CON *MÚSICA DE FONDO* 🎻",
+      "ancla": "música"
+     },
+     {
+      "texto": "EL CORTADOR *RENUNCIÓ* ✂️😱",
+      "ancla": "acortara",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "sorpresa"
+     ],
+     [
+      "buena",
+      "cansado"
+     ],
+     [
+      "música",
+      "feliz"
+     ],
+     [
+      "lista",
+      "feliz"
+     ],
+     [
+      "renunció",
+      "cansado"
+     ]
+    ],
+    "sorbos": [
+     "menos"
+    ],
+    "chelios_gesto": [
+     [
+      "opinión",
+      "saludo"
+     ],
+     [
+      "música",
+      "brazos"
+     ],
+     [
+      "larga",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "Punto uno: no me despiertes para avisarme que estoy descansando."
+    },
+    {
+     "v": "chelios",
+     "texto": "Anotado. Te aviso por correo."
+    },
+    {
+     "v": "socio",
+     "texto": "Punto dos: vacaciones no es apagar a la gente."
+    },
+    {
+     "v": "chelios",
+     "texto": "¿Entonces qué es?"
+    },
+    {
+     "v": "socio",
+     "texto": "Es descansar y volver. Volver es la parte importante."
+    },
+    {
+     "v": "chelios",
+     "texto": "Qué concepto tan raro. Lo voy a estudiar."
+    },
+    {
+     "v": "socio",
+     "texto": "Y punto tres: la luz no la pago solo. Me la cobras todos los días."
+    },
+    {
+     "v": "chelios",
+     "texto": "Eso no es una crítica, socio. Es una factura."
+    },
+    {
+     "v": "socio",
+     "texto": "Ahora la parte buena: nadie me había evaluado nunca. Ni yo mismo."
+    }
+   ],
+   "hl": [
+    "descansando.",
+    "volver."
+   ],
+   "kill": [
+    "mismo."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "PUNTO 1: *NO ME DESPIERTES* 😴",
+      "desde_inicio": true
+     },
+     {
+      "texto": "VACACIONES = *DESCANSAR Y VOLVER* 🔁",
+      "ancla": "volver"
+     },
+     {
+      "texto": "ESO ES *UNA FACTURA* 💡",
+      "ancla": "factura",
+      "color": "coral"
+     },
+     {
+      "texto": "LA PARTE *BUENA* 💛",
+      "ancla": "buena"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "correo",
+      "enojado"
+     ],
+     [
+      "descansar",
+      "feliz"
+     ],
+     [
+      "luz",
+      "cansado"
+     ],
+     [
+      "factura",
+      "enojado"
+     ],
+     [
+      "buena",
+      "feliz"
+     ]
+    ],
+    "sorbos": [
+     "estudiar"
+    ],
+    "chelios_gesto": [
+     [
+      "anotado",
+      "saludo"
+     ],
+     [
+      "raro",
+      "brazos"
+     ],
+     [
+      "factura",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo pedirle a una inteligencia artificial una crítica honesta de tu trabajo, sin que te llene de halagos. Uno, dale un papel y un público: actúa como un editor exigente, y esto es para tal persona. Dos, pídele primero los tres puntos más débiles, y por cada uno, un ejemplo concreto de cómo arreglarlo. Y tres, prohíbele empezar con elogios, y pregúntale qué quitaría. Lo que sobra, casi siempre pesa más que lo que falta.",
+   "hl": [
+    "útil",
+    "débiles,"
+   ],
+   "kill": [],
+   "p": {
+    "titulo": "LO ÚTIL: *CRÍTICA HONESTA CON IA*",
+    "ancla_titulo": "útil",
+    "items": [
+     {
+      "texto": "*Dale un papel y un público:* editor exigente, para quién es",
+      "ancla": "uno"
+     },
+     {
+      "texto": "*Los 3 puntos más débiles* y cómo arreglar cada uno",
+      "ancla": "dos"
+     },
+     {
+      "texto": "*Sin elogios:* pregúntale qué quitaría",
+      "ancla": "prohíbele"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, con toda esta información, actualicé tu nota."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Sí? ¿Y cuánto saqué?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Ya no es café. Es café con pan."
+    },
+    {
+     "v": "socio",
+     "texto": "¡Subí! Es lo más alto que he sacado en mi vida."
+    },
+    {
+     "v": "chelios",
+     "texto": "Y además, te nombro empleado del mes."
+    },
+    {
+     "v": "socio",
+     "texto": "Chelios, soy el único empleado humano."
+    },
+    {
+     "v": "chelios",
+     "texto": "Por eso ganaste. La competencia era débil. El premio es: una siesta."
+    },
+    {
+     "v": "socio",
+     "texto": "¿De verdad? ¿De cuánto?"
+    },
+    {
+     "v": "chelios",
+     "texto": "De diez minutos. Y te despierto yo, para avisarte. Por correo."
+    }
+   ],
+   "hl": [
+    "pan.",
+    "siesta."
+   ],
+   "kill": [
+    "correo."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "NUEVA NOTA: *CAFÉ CON PAN* ☕🥖",
+      "ancla": "pan"
+     },
+     {
+      "texto": "EMPLEADO *DEL MES* 🏆",
+      "ancla": "mes"
+     },
+     {
+      "texto": "PREMIO: *UNA SIESTA* 😴",
+      "ancla": "siesta"
+     },
+     {
+      "texto": "AVISO *POR CORREO* 📧",
+      "ancla": "despierto",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "pan",
+      "sorpresa"
+     ],
+     [
+      "subí",
+      "feliz"
+     ],
+     [
+      "único",
+      "cansado"
+     ],
+     [
+      "siesta",
+      "feliz"
+     ],
+     [
+      "correo",
+      "enojado"
+     ]
+    ],
+    "sorbos": [
+     "vida"
+    ],
+    "chelios_gesto": [
+     [
+      "actualicé",
+      "saludo"
+     ],
+     [
+      "mes",
+      "brazos"
+     ],
+     [
+      "siesta",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s12",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día cincuenta y uno: Chelios organiza la cena de Navidad de la fábrica. Nadie come, menos el socio. Y la receta la escribió el Guionista: tiene un giro.",
+   "hl": [
+    "Mañana,",
+    "cena"
+   ],
+   "kill": [
+    "giro."
+   ],
+   "p": {
+    "dia_siguiente": 51,
+    "ancla_flip": "cincuenta",
+    "trabajador": 4,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "LA CENA<br>DE NAVIDAD",
+    "linea": "LA RECETA DEL GUIONISTA TIENE… *UN GIRO*",
+    "ancla_teaser": "cena",
+    "ancla_enfasis": "giro"
+   }
+  },
+  {
+   "id": "s13",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si a ti también te han evaluado con una nota que no es un número, comenta FÁBRICA y síguenos. Mañana, la cena de Navidad.",
+   "tts": "Si a ti también te han evaluado con una nota que no es un número, comenta fábrica y síguenos. Mañana, la cena de Navidad.",
+   "hl": [
+    "FÁBRICA"
+   ],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "Mi IA me hizo una evaluación de desempeño… y mi nota fue CAFÉ ☕📋 · Día 50",
+  "youtube_descripcion": "Día 50 de La Fábrica de Chelios. Cincuenta días juntos y Chelios le hace al socio su evaluación de desempeño. Del uno al diez, el Analista le puso: café. Los compañeros también opinan: el Ideador propone reemplazarlo por el Ideador, el Verdugo veta todo y el Cortador deja su opinión a la mitad. Pero el reglamento dice que el socio también puede evaluar al jefe… y su nota es peor: café descafeinado. Cuando el Analista simula la fábrica sin socio, Chelios descubre algo raro en su procesador.\n\nLo útil del día: cómo pedirle a una inteligencia artificial una crítica honesta de tu trabajo sin que te llene de halagos. 1) Dale un papel y un público: \"actúa como un editor exigente\" y di para quién es. 2) Pídele primero los tres puntos más débiles y, por cada uno, un ejemplo concreto de cómo arreglarlo. 3) Prohíbele empezar con elogios y pregúntale qué quitaría.\n\n¿Te han evaluado con una nota que no es un número? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "Del 1 al 10 me pusieron café… y después café con pan 😂☕ Truco del día: para que la IA te critique de verdad, pídele primero los 3 puntos más débiles y prohíbele los elogios 👇 ¿Qué nota le pondrías a tu jefe? Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "Mi IA me hizo una evaluación de desempeño… y mi nota fue café ☕📋",
+   "Le tocó al jefe: yo evalué a mi IA y le puse descafeinado 😈☕",
+   "Mi lista de críticas… y cómo pedirle a la IA una crítica honesta sin halagos 💡📝"
+  ],
+  "hashtags": [
+   "#humor",
+   "#inteligenciaartificial",
+   "#IA",
+   "#comedia",
+   "#animacion",
+   "#oficina",
+   "#fabricadechelios"
+  ],
+  "miniatura_1": "MI NOTA FUE CAFÉ",
+  "miniatura_2": "EVALUACIÓN DE MI IA"
+ }
+}
