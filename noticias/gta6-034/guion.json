@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-034",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 34",
+  "titulo": "GTA 6 <i>no abría</i> en Xbox",
+  "subtitulo": "(y el ajuste para que no te pase)",
+  "portada": "CAÍDO",
+  "intro": {
+    "texto": "Hoy GTA seis no abría en muchas Xbox. Cinco datos. Ojo con el dos.",
+    "tts": "Hoy Yitiéi seis no abría en muchas Equisbox. Cinco datos. Ojo con el dos."
+  },
+  "items": [
+    {
+      "etiqueta": "Xbox caído",
+      "estilo": "synth",
+      "texto": "Uno: hoy se cayó el inicio de sesión de Xbox Live durante horas, y muchos no podían abrir su GTA seis digital. Microsoft dice que fue un error de sincronización en sus servidores, y ya está resuelto.",
+      "tts": "Uno: hoy se cayó el inicio de sesión de Equisbox Laiv durante horas, y muchos no podían abrir su Yitiéi seis digital. Maicrosoft dice que fue un error de sincronización en sus servidores, y ya está resuelto.",
+      "card": {
+        "grande": "XBOX",
+        "linea": "CAÍDA DE HORAS · YA RESUELTA",
+        "nota": "Windows Central · 22 dic"
+      }
+    },
+    {
+      "etiqueta": "el ajuste",
+      "estilo": "neon",
+      "texto": "Dos: los más afectados fueron los que no tenían su consola marcada como Xbox de inicio. Para que no te pase: Configuración, General, Personalización, Mi Xbox de inicio.",
+      "tts": "Dos: los más afectados fueron los que no tenían su consola marcada como Equisbox de inicio. Para que no te pase: Configuración, General, Personalización, Mi Equisbox de inicio.",
+      "card": {
+        "filas": [
+          {
+            "texto": "CONFIGURACIÓN",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "GENERAL",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "XBOX DE INICIO",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Windows Central · 22 dic"
+      }
+    },
+    {
+      "etiqueta": "61,8 millones",
+      "estilo": "synth",
+      "texto": "Tres: Alinea Analytics estima sesenta y un punto ocho millones de copias. Sería el juego nuevo más vendido del año, con el triple que el segundo. Es una estimación, no una cifra oficial.",
+      "tts": "Tres: Alinea Analítics estima sesenta y un punto ocho millones de copias. Sería el juego nuevo más vendido del año, con el triple que el segundo. Es una estimación, no una cifra oficial.",
+      "card": {
+        "grande": "61,8 M",
+        "linea": "COPIAS ESTIMADAS",
+        "nota": "Alinea · 19 dic"
+      }
+    },
+    {
+      "etiqueta": "14 días sin parche",
+      "estilo": "neon",
+      "texto": "Cuatro: ya van catorce días sin parche, desde el ocho de diciembre. Lo que más piden: la policía, los trajes guardados que desaparecen y las carreras. Ojo: ponerte un chaleco puede dañar tu traje armado.",
+      "tts": "Cuatro: ya van catorce días sin parche, desde el ocho de diciembre. Lo que más piden: la policía, los trajes guardados que desaparecen y las carreras. Ojo: ponerte un chaleco puede dañar tu traje armado.",
+      "card": {
+        "filas": [
+          {
+            "texto": "POLICÍA",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "TRAJES",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "CARRERAS",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "PlayFront · 21 dic"
+      }
+    },
+    {
+      "etiqueta": "bolas de nieve",
+      "estilo": "synth",
+      "texto": "Y cinco: en GTA Online, del veintitrés al veintinueve de diciembre, gana cinco partidas de bolas de nieve y te dan doscientos mil dólares del juego.",
+      "tts": "Y cinco: en Yitiéi Onlain, del veintitrés al veintinueve de diciembre, gana cinco partidas de bolas de nieve y te dan doscientos mil dólares del juego.",
+      "card": {
+        "grande": "200.000",
+        "linea": "GTA$ POR 5 VICTORIAS",
+        "nota": "GTA Boom · 18 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Pudiste jugar hoy? Comenta GTA y sígueme.",
+    "tts": "¿Pudiste jugar hoy? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "Caída del inicio de sesión de Xbox Live el 22 dic 2026 durante varias horas; quienes no tenían su Xbox Series X|S como consola de inicio no podían abrir juegos digitales como GTA 6; Xbox Support: «Today's issue was caused by a syncing error in our servers», resuelto según Xbox Support en X (11:42 a. m. EST): Windows Central (22 dic 2026); Beebom (22 dic 2026)",
+    "Ajuste «Mi Xbox de inicio» en Configuración > General > Personalización de Xbox Series X|S; afectados los que no tenían la consola como home console: Windows Central (22 dic 2026)",
+    "Alinea Analytics (Rhys Elliott, en X) estima 61,8 millones de copias de GTA VI del 1 ene al 16 dic 2026 (Steam, PlayStation y Xbox); segundo Meccha Chameleon con 20 millones, tercero EA Sports FC 27 con 15,1 millones; estimación de terceros, no oficial: Twisted Voxel (19 dic 2026)",
+    "Sin parche de GTA 6 desde el 8 dic 2026 (antes: 23 nov y 30 nov); arreglos más pedidos: IA de la policía, trajes guardados que desaparecen o que se sobrescriben al equiparse chaleco, rubberbanding en carreras; Rockstar no ha dado fecha: PlayFront (21 dic 2026); gta6.house (19 dic 2026)",
+    "GTA Online, reto semanal del 23 al 29 dic 2026: ganar cinco Snowball Deathmatches = 200.000 GTA$: GTA Boom (18 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "GTA 6 NO ABRÍA en Xbox hoy 😱 y el ajuste para que no te pase (ojo con el 2) #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (22 dic 2026). Sin spoilers de la historia. 1) Hoy se cayó durante horas el inicio de sesión de Xbox Live y muchos no podían abrir su GTA 6 digital; Microsoft dice que fue un error de sincronización en sus servidores y ya está resuelto. 2) Los más afectados no tenían su consola como Xbox de inicio: Configuración > General > Personalización > Mi Xbox de inicio. 3) Alinea Analytics estima 61,8 millones de copias: sería el juego nuevo más vendido de 2026, con el triple que el segundo (estimación, no cifra oficial). 4) Van 14 días sin parche, desde el 8 de diciembre; lo más pedido: la policía, los trajes guardados que desaparecen y las carreras. 5) En GTA Online, del 23 al 29 de diciembre, ganar cinco Snowball Deathmatches da 200.000 GTA$.\n\n¿Pudiste jugar hoy? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "🎮 ¿Pudiste jugar hoy o te tocó la caída de Xbox? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 ☀️",
+    "tiktok": "GTA 6 no abría hoy en muchas Xbox 😱: se cayó el inicio de sesión. Te digo el ajuste para que no te pase, los 61,8 millones de copias estimadas, los 14 días sin parche y los 200.000 GTA$ con bolas de nieve en GTA Online. Sin spoilers. ¿Pudiste jugar?",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#Xbox",
+      "#gaming",
+      "#noticiasgamer",
+      "#fabricadechelios"
+    ]
+  }
+}
