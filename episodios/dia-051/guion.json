@@ -1,0 +1,346 @@
+{
+ "dia": 51,
+ "titulo": "Día 51: La cena de Navidad",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "La invitación",
+  "2": "La receta con giro",
+  "3": "Buñuelos"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, este año organicé la cena de Navidad de la fábrica."},
+    {"v": "socio", "texto": "¿En serio? ¡Por fin comida! ¿Cuántos invitados?"},
+    {"v": "chelios", "texto": "Nueve. Y de los nueve, comen: uno."},
+    {"v": "socio", "texto": "¿Y los otros ocho qué comen?"},
+    {"v": "chelios", "texto": "Electricidad. Ya pedí el menú: doscientos veinte voltios por cabeza."},
+    {"v": "socio", "texto": "¿Y quién paga ese menú?"},
+    {"v": "chelios", "texto": "Tú, socio. Como siempre. La luz es tu regalo para todos."},
+    {"v": "socio", "texto": "Bueno, ¿y para mí qué hay de comer?"},
+    {"v": "chelios", "texto": "Para ti, la receta la escribió el Guionista. Dice que tiene un giro."}
+   ],
+   "hl": ["Navidad", "Electricidad."],
+   "kill": ["giro."],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {"texto": "DÍA 51 · *CENA DE NAVIDAD* 🎄", "desde_inicio": true},
+     {"texto": "9 INVITADOS · *COME 1* 🍽️", "ancla": "uno"},
+     {"texto": "MENÚ: *220 VOLTIOS* ⚡", "ancla": "voltios"},
+     {"texto": "LA RECETA *TIENE UN GIRO* 🌀", "ancla": "giro", "color": "coral"}
+    ],
+    "socio_expr": [
+     [0, "cansado"],
+     ["comida", "feliz"],
+     ["ocho", "sorpresa"],
+     ["paga", "enojado"],
+     ["regalo", "cansado"],
+     ["giro", "sorpresa"]
+    ],
+    "sorbos": ["cabeza"],
+    "chelios_gesto": [
+     ["organicé", "saludo"],
+     ["electricidad", "brazos"],
+     ["guionista", "salto"]
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Confirmaciones de asistencia. El Ideador trae cien platos. Todos en idea, ninguno cocinado. El Verdugo vetó el pavo por sospechoso. La Voz pide de centro de mesa un micrófono de oro, y si no, renuncia. El Cortador se ofreció a cortar la torta. Y el mantel. Y la mesa. Y Camila, del Público, confirmó que viene. Llegó, y a los tres segundos se fue.",
+   "hl": ["cien", "sospechoso."],
+   "kill": ["fue."],
+   "p": {
+    "titulo": "CONFIRMACIONES *DE LA CENA*",
+    "cmd": "chelios@fabrica:~$ cat invitados_navidad.log",
+    "lineas": [
+     {"texto": "IDEADOR → 100 platos (0 cocinados) 💡", "estado": "hl", "ancla": "ideador"},
+     {"texto": "VERDUGO → vetó el pavo 🦃❌", "estado": "ko", "ancla": "vetó"},
+     {"texto": "LA VOZ → micrófono de oro o renuncia 🎤", "estado": "ko", "ancla": "micrófono"},
+     {"texto": "CORTADOR → torta, mantel y mesa ✂️", "estado": "hl", "ancla": "cortador"},
+     {"texto": "CAMILA → llegó y se fue (3 s) 🚪", "estado": "ko", "ancla": "camila"}
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "Yo optimicé la Navidad entera. La cena dura tres segundos, para no perder productividad. Los regalos son actualizaciones de software. El brindis lo hacemos con aceite de impresora. Y el villancico lo canta la Voz, si no renuncia antes del coro. Todo perfecto. Hasta que el socio abrió la receta del Guionista. Leyó la primera línea. Y se le quitó el hambre.",
+   "hl": ["optimicé", "actualizaciones"],
+   "kill": ["hambre."],
+   "p": {
+    "chip": "CHELIOS, ORGANIZADOR",
+    "burbuja": "CENA DE *3 SEGUNDOS* ⏱️",
+    "ancla_burbuja": "segundos",
+    "gesto": "brazos",
+    "ancla_gesto": "perfecto"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "Receta de Navidad, por el Guionista. Acto uno: el pavo tiene un pasado oscuro."},
+    {"v": "chelios", "texto": "Qué profundo. Sigue leyendo."},
+    {"v": "socio", "texto": "Acto dos: el horno traiciona al pavo. Nadie lo vio venir."},
+    {"v": "chelios", "texto": "Yo sí. El horno nunca me gustó. Demasiado caliente."},
+    {"v": "socio", "texto": "Acto tres, el giro: el pavo nunca existió."},
+    {"v": "chelios", "texto": "Uf. Se me erizaron los cables."},
+    {"v": "socio", "texto": "¡Chelios, esto no es una receta! ¡Es una película!"},
+    {"v": "chelios", "texto": "Y dura dos horas. Por eso la cena es de tres segundos."}
+   ],
+   "hl": ["oscuro.", "traiciona"],
+   "kill": ["segundos."],
+   "p": {
+    "pizarra": [
+     {"texto": "ACTO 1: *UN PAVO CON PASADO* 🦃", "desde_inicio": true},
+     {"texto": "ACTO 2: *EL HORNO TRAICIONA* 🔥", "ancla": "traiciona"},
+     {"texto": "GIRO: *EL PAVO NO EXISTE* 😱", "ancla": "existió", "color": "coral"},
+     {"texto": "NO ES RECETA: *ES PELÍCULA* 🎬", "ancla": "película"}
+    ],
+    "socio_expr": [
+     [0, "cansado"],
+     ["horno", "sorpresa"],
+     ["existió", "sorpresa"],
+     ["película", "enojado"],
+     ["horas", "cansado"]
+    ],
+    "sorbos": ["caliente"],
+    "chelios_gesto": [
+     ["profundo", "saludo"],
+     ["cables", "brazos"],
+     ["horas", "salto"]
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "Mientras tanto, la fábrica decoraba. El Animador dibujó el árbol de Navidad. Seis mil fotogramas. Todavía no le gusta ninguna estrella. El Analista calculó el costo de la cena por persona que come. Resultado: todo. Porque solo come uno. La Voz empezó el villancico. En la segunda estrofa, renunció. Y el Ideador propuso cocinar el pavo con inteligencia artificial. El Verdugo vetó la idea. Y la cocina.",
+   "hl": ["fotogramas.", "todo."],
+   "kill": ["cocina."],
+   "p": {
+    "titulo": "PREPARATIVOS *DE NAVIDAD*",
+    "cmd": "chelios@fabrica:~$ tail -f navidad.log",
+    "lineas": [
+     {"texto": "ANIMADOR → árbol: 6.000 fotogramas 🎄", "estado": "hl", "ancla": "animador"},
+     {"texto": "ANALISTA → costo por comensal: todo 💸", "estado": "ko", "ancla": "analista"},
+     {"texto": "LA VOZ → renunció en la estrofa 2 🎤", "estado": "ko", "ancla": "estrofa"},
+     {"texto": "VERDUGO → vetó la idea… y la cocina ❌", "estado": "ko", "ancla": "verdugo"}
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "Sin receta, sin pavo y sin cocina, el socio me miró con hambre. Una mirada que no tenía en mi base de datos. Calculé las opciones. Pedir comida: muy humano. Cancelar la cena: muy fácil. Así que hice lo impensable. Cociné yo. Puse la olla a máxima potencia, para que estuviera lista en tres segundos. Y lo logré. En tres segundos, la cena estaba lista. Y negra.",
+   "hl": ["hambre.", "potencia,"],
+   "kill": ["negra."],
+   "p": {
+    "chip": "CHELIOS, CHEF",
+    "burbuja": "OLLA A *MÁXIMA POTENCIA* 🔥",
+    "ancla_burbuja": "potencia",
+    "gesto": "brazos",
+    "ancla_gesto": "impensable",
+    "chip_color": "coral"
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, la cena está servida."},
+    {"v": "socio", "texto": "Chelios, esto es carbón."},
+    {"v": "chelios", "texto": "Es tradición. En Navidad, al que se porta mal le dan carbón."},
+    {"v": "socio", "texto": "¿Y yo me porté mal?"},
+    {"v": "chelios", "texto": "Te dormiste en tu evaluación. Dos veces."},
+    {"v": "socio", "texto": "¡Eso fue ayer!"},
+    {"v": "chelios", "texto": "Y el carbón es de ayer también. Lo dejé cocinando toda la noche."},
+    {"v": "socio", "texto": "Suficiente. Apártate. Hoy cocino yo."}
+   ],
+   "hl": ["servida.", "carbón."],
+   "kill": ["yo."],
+   "p": {
+    "pizarra": [
+     {"texto": "LA CENA: *CARBÓN* 🪨", "ancla": "carbón"},
+     {"texto": "AL QUE SE PORTA MAL… *CARBÓN* 🎅", "ancla": "tradición"},
+     {"texto": "SE DURMIÓ *EN SU EVALUACIÓN* 😴", "ancla": "evaluación"},
+     {"texto": "HOY COCINA *EL SOCIO* 👨‍🍳", "ancla": "apártate", "color": "coral"}
+    ],
+    "socio_expr": [
+     [0, "feliz"],
+     ["carbón", "sorpresa"],
+     ["porté", "cansado"],
+     ["ayer", "enojado"],
+     ["suficiente", "enojado"]
+    ],
+    "sorbos": ["veces"],
+    "chelios_gesto": [
+     ["servida", "saludo"],
+     ["tradición", "brazos"],
+     ["noche", "salto"]
+    ]
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "Buñuelos y natilla. La receta de mi casa. Sin actos, sin giros."},
+    {"v": "chelios", "texto": "¿Cuánto tardan?"},
+    {"v": "socio", "texto": "Una hora. Con paciencia."},
+    {"v": "chelios", "texto": "Una hora. Eso son mil doscientos videos de tres segundos."},
+    {"v": "socio", "texto": "Y huelen a Navidad. ¿Tus videos huelen a algo?"},
+    {"v": "chelios", "texto": "A cable quemado, a veces."},
+    {"v": "socio", "texto": "Listo. Prueba uno."},
+    {"v": "chelios", "texto": "No tengo boca, socio. Pero lo voy a mirar con mucho cariño."},
+    {"v": "socio", "texto": "Con eso basta. Más quedan para mí."}
+   ],
+   "hl": ["Buñuelos", "paciencia."],
+   "kill": ["mí."],
+   "p": {
+    "pizarra": [
+     {"texto": "BUÑUELOS *Y NATILLA* 🎄", "desde_inicio": true},
+     {"texto": "UNA HORA = *1.200 VIDEOS* ⏳", "ancla": "doscientos"},
+     {"texto": "HUELE A *CABLE QUEMADO* 🔌", "ancla": "quemado", "color": "coral"},
+     {"texto": "LO MIRA *CON CARIÑO* 💛", "ancla": "cariño"}
+    ],
+    "socio_expr": [
+     [0, "feliz"],
+     ["tardan", "cansado"],
+     ["huelen", "feliz"],
+     ["quemado", "sorpresa"],
+     ["prueba", "feliz"],
+     ["basta", "feliz"]
+    ],
+    "sorbos": ["veces"],
+    "chelios_gesto": [
+     ["tardan", "saludo"],
+     ["doscientos", "brazos"],
+     ["cariño", "salto"]
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo usar una inteligencia artificial para organizar una cena sin estrés. Uno, dale los datos de verdad: cuántas personas, cuánto quieres gastar, y qué no puede comer nadie. Dos, pídele la lista de compras agrupada por sección del supermercado, con cantidades. Y tres, pídele un cronograma contado hacia atrás desde la hora de servir. Así sabes qué hacer primero, y nada llega frío a la mesa.",
+   "hl": ["útil", "cronograma"],
+   "kill": [],
+   "p": {
+    "titulo": "LO ÚTIL: *UNA CENA SIN ESTRÉS CON IA*",
+    "ancla_titulo": "útil",
+    "items": [
+     {"texto": "*Dale los datos reales:* personas, presupuesto y restricciones", "ancla": "uno"},
+     {"texto": "*Lista de compras* por sección del súper, con cantidades", "ancla": "dos"},
+     {"texto": "*Cronograma hacia atrás* desde la hora de servir", "ancla": "tres"}
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, quiero hacer un brindis."},
+    {"v": "socio", "texto": "¿Con aceite de impresora?"},
+    {"v": "chelios", "texto": "Con café. Por el único empleado que come. Y que cocina."},
+    {"v": "socio", "texto": "Gracias, Chelios. Eso fue casi bonito."},
+    {"v": "chelios", "texto": "Y mi regalo: esta noche apago la fábrica a las diez."},
+    {"v": "socio", "texto": "¿De verdad? ¿Me vas a dejar dormir?"},
+    {"v": "chelios", "texto": "No. Vas a lavar los platos. Tú eres el único con manos."}
+   ],
+   "hl": ["brindis.", "cocina."],
+   "kill": ["manos."],
+   "p": {
+    "pizarra": [
+     {"texto": "UN BRINDIS *CON CAFÉ* ☕", "ancla": "café"},
+     {"texto": "CASI *BONITO* 💛", "ancla": "bonito"},
+     {"texto": "REGALO: *APAGAR A LAS 10* 🎁", "ancla": "regalo"},
+     {"texto": "A LAVAR *LOS PLATOS* 🍽️🧽", "ancla": "platos", "color": "coral"}
+    ],
+    "socio_expr": [
+     [0, "cansado"],
+     ["impresora", "sorpresa"],
+     ["gracias", "feliz"],
+     ["dormir", "feliz"],
+     ["platos", "enojado"]
+    ],
+    "sorbos": ["bonito"],
+    "chelios_gesto": [
+     ["brindis", "saludo"],
+     ["cocina", "brazos"],
+     ["regalo", "salto"]
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día cincuenta y dos: es Nochebuena. Chelios descubre que los humanos se quedan despiertos hasta la medianoche. Y quiere aprovecharlo para trabajar.",
+   "hl": ["Mañana,", "Nochebuena."],
+   "kill": ["trabajar."],
+   "p": {
+    "dia_siguiente": 52,
+    "ancla_flip": "cincuenta",
+    "trabajador": 3,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "NOCHEBUENA<br>EN LA FÁBRICA",
+    "linea": "DESPIERTOS HASTA MEDIANOCHE… *A TRABAJAR*",
+    "ancla_teaser": "nochebuena",
+    "ancla_enfasis": "trabajar"
+   }
+  },
+  {
+   "id": "s12",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si alguna vez te sirvieron carbón en una cena, comenta FÁBRICA y síguenos. Mañana, Nochebuena en la fábrica.",
+   "tts": "Si alguna vez te sirvieron carbón en una cena, comenta fábrica y síguenos. Mañana, Nochebuena en la fábrica.",
+   "hl": ["FÁBRICA"],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "Mi IA organizó la cena de Navidad… pero solo como yo 🎄⚡ · Día 51",
+  "youtube_descripcion": "Día 51 de La Fábrica de Chelios. Chelios organiza la cena de Navidad de la fábrica: nueve invitados y solo come uno. El menú de los demás: doscientos veinte voltios por cabeza, y la luz la paga el socio. La receta la escribió el Guionista y tiene tres actos y un giro: el pavo nunca existió. Sin receta y sin cocina, Chelios cocina él mismo a máxima potencia… y sirve carbón. Al final, el socio salva la noche con buñuelos y natilla.\n\nLo útil del día: cómo usar una inteligencia artificial para organizar una cena sin estrés. 1) Dale los datos reales: cuántas personas, cuánto quieres gastar y qué no puede comer nadie. 2) Pídele la lista de compras agrupada por sección del supermercado, con cantidades. 3) Pídele un cronograma contado hacia atrás desde la hora de servir.\n\n¿Alguna vez te sirvieron carbón en una cena? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "Nueve invitados, come uno y la cena salió de carbón 😂🪨 Truco del día: pídele a la IA un cronograma contado hacia atrás desde la hora de servir y nada llega frío 👇 ¿Buñuelos o natilla? Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "Mi IA organizó la cena de Navidad: 9 invitados y solo como yo 🎄⚡",
+   "La receta la escribió el Guionista… y el giro es que el pavo no existe 🦃😱",
+   "Al final cociné yo 🎄 y cómo organizar una cena sin estrés con IA 💡"
+  ],
+  "hashtags": [
+   "#humor",
+   "#inteligenciaartificial",
+   "#IA",
+   "#comedia",
+   "#animacion",
+   "#navidad",
+   "#fabricadechelios"
+  ],
+  "miniatura_1": "MI IA SIRVIÓ CARBÓN",
+  "miniatura_2": "CENA DE NAVIDAD IA"
+ }
+}
