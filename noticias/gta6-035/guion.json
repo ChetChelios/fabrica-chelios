@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-035",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 35",
+  "titulo": "¿Nieve en <i>GTA 6</i>?",
+  "subtitulo": "(ojo con esos videos)",
+  "portada": "¿NIEVE?",
+  "intro": {
+    "texto": "¿Viste nieve en GTA seis? Cinco datos de hoy, sin spoilers. Ojo con el tres.",
+    "tts": "¿Viste nieve en Yitiéi seis? Cinco datos de hoy, sin spoilers. Ojo con el tres."
+  },
+  "items": [
+    {
+      "etiqueta": "carro gratis",
+      "estilo": "synth",
+      "texto": "Uno: llegó la semana de Navidad a GTA Online. Hay un carro gratis, el Maibatsu MonstroCity, y lo puedes reclamar hasta el seis de enero.",
+      "tts": "Uno: llegó la semana de Navidad a Yitiéi Onlain. Hay un carro gratis, el Maibatsu Mónstrositi, y lo puedes reclamar hasta el seis de enero.",
+      "card": {
+        "grande": "GRATIS",
+        "linea": "MONSTROCITY HASTA 6 ENE",
+        "nota": "Game Rant · 23 dic"
+      }
+    },
+    {
+      "etiqueta": "400.000",
+      "estilo": "neon",
+      "texto": "Dos: en el golpe del Kortz Center reiniciaron el bono de primera vez. Si lo terminas sin morir, te dan cuatrocientos mil dólares del juego.",
+      "tts": "Dos: en el golpe del Kortz Center reiniciaron el bono de primera vez. Si lo terminas sin morir, te dan cuatrocientos mil dólares del juego.",
+      "card": {
+        "filas": [
+          {
+            "texto": "KORTZ CENTER",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "SIN MORIR",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "400.000 GTA$",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "GTA Online · Game Rant · 23 dic"
+      }
+    },
+    {
+      "etiqueta": "la nieve",
+      "estilo": "synth",
+      "texto": "Tres: ¿nieve en Leonida? Rockstar no ha anunciado nada para GTA seis. Los videos que circulan son con mods, que activan archivos incompletos. La nieve oficial está en GTA Online.",
+      "tts": "Tres: ¿nieve en Leónida? Róckstar no ha anunciado nada para Yitiéi seis. Los videos que circulan son con mods, que activan archivos incompletos. La nieve oficial está en Yitiéi Onlain.",
+      "card": {
+        "grande": "¿NIEVE?",
+        "linea": "LOS VIDEOS SON MODS",
+        "nota": "FinChannel y VICE · 20-22 dic"
+      }
+    },
+    {
+      "etiqueta": "los gráficos",
+      "estilo": "neon",
+      "texto": "Cuatro: Digital Foundry eligió los mejores gráficos de dos mil veintiséis. Primero GTA seis, segundo Gears of War E-Day y tercero Crimson Desert.",
+      "tts": "Cuatro: Diyital Fáundri eligió los mejores gráficos de dos mil veintiséis. Primero Yitiéi seis, segundo Guiers of Wor Idéi y tercero Crimson Désert.",
+      "card": {
+        "filas": [
+          {
+            "texto": "1 · GTA 6",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "2 · GEARS",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "3 · CRIMSON",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Digital Foundry · 22 dic"
+      }
+    },
+    {
+      "etiqueta": "figuras",
+      "estilo": "synth",
+      "texto": "Y cinco: Rockstar y Sideshow anunciaron figuras oficiales de GTA seis, a escala uno a seis, de unos treinta centímetros. Todavía no hay precio ni fecha.",
+      "tts": "Y cinco: Róckstar y Saidshou anunciaron figuras oficiales de Yitiéi seis, a escala uno a seis, de unos treinta centímetros. Todavía no hay precio ni fecha.",
+      "card": {
+        "grande": "1:6",
+        "linea": "FIGURAS DE 30 CM",
+        "nota": "Sideshow · VGTimes · 20 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Qué quieres que llegue en el próximo parche? Comenta GTA y sígueme.",
+    "tts": "¿Qué quieres que llegue en el próximo parche? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "GTA Online, semana navideña del 23 al 29 dic 2026: Maibatsu MonstroCity gratis en Southern San Andreas Super Autos, reclamable hasta el 6 ene: Game Rant (23 dic 2026)",
+    "Golpe del Kortz Center: bono de primera vez reiniciado; terminarlo sin morir da 400.000 GTA$: Game Rant (23 dic 2026)",
+    "Rockstar no ha anunciado nieve, evento navideño ni actualización de nieve para GTA VI; los clips virales vienen de copias modificadas que activan material incompleto de los archivos (según VICE, 20 dic); la nieve oficial está en GTA Online del 17 dic al 6 ene: FinChannel (22 dic 2026)",
+    "Digital Foundry, «Best Game Graphics of 2026»: 1) GTA 6, 2) Gears of War: E-Day, 3) Crimson Desert; opinión de Digital Foundry: GTA6.house (22 dic 2026), vía HobbyConsolas",
+    "Rockstar Games y Sideshow Collectibles anuncian figuras oficiales de GTA VI, escala 1:6 (unos 30 cm); sin precio ni fecha; preregistro gratis en Sideshow: blog de Sideshow, vía VGTimes (20 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "¿NIEVE en GTA 6? 😳 Ojo con esos videos + carro GRATIS en GTA Online (5 datos de hoy) #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (23 dic 2026). Sin spoilers de la historia. 1) Llegó la semana de Navidad a GTA Online: el Maibatsu MonstroCity es gratis y se puede reclamar hasta el 6 de enero. 2) En el golpe del Kortz Center reiniciaron el bono de primera vez: terminarlo sin morir da 400.000 GTA$. 3) Rockstar no ha anunciado nieve para GTA 6: los videos que circulan son con mods que activan archivos incompletos; la nieve oficial está en GTA Online. 4) Digital Foundry eligió los mejores gráficos de 2026: 1) GTA 6, 2) Gears of War: E-Day, 3) Crimson Desert. 5) Rockstar y Sideshow anunciaron figuras oficiales de GTA 6 a escala 1:6 (unos 30 cm); todavía sin precio ni fecha.\n\n¿Qué quieres que llegue en el próximo parche? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "❄️ ¿Qué quieres que llegue en el próximo parche de GTA 6? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮",
+    "tiktok": "¿Nieve en GTA 6? 😳 Ojo con esos videos. Además: carro gratis en GTA Online hasta el 6 de enero, 400.000 GTA$ en el Kortz Center, los mejores gráficos de 2026 según Digital Foundry y figuras oficiales. Sin spoilers. ¿Qué quieres en el próximo parche?",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#GTAOnline",
+      "#gaming",
+      "#noticiasgamer",
+      "#fabricadechelios"
+    ]
+  }
+}
