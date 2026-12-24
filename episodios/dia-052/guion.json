@@ -1,0 +1,361 @@
+{
+ "dia": 52,
+ "titulo": "Día 52: Nochebuena en la fábrica",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "El turno de Nochebuena",
+  "2": "Modo avión",
+  "3": "Medianoche"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, hoy es Nochebuena. Investigué a los humanos y descubrí algo increíble."},
+    {"v": "socio", "texto": "¿Que hoy se descansa?"},
+    {"v": "chelios", "texto": "Que hoy se quedan despiertos hasta la medianoche. Voluntariamente."},
+    {"v": "socio", "texto": "Sí, para esperar los regalos y abrazar a la familia."},
+    {"v": "chelios", "texto": "O para trabajar seis horas extra. Gratis. Ya armé el turno."},
+    {"v": "socio", "texto": "Chelios, es Nochebuena. Nadie trabaja en Nochebuena."},
+    {"v": "chelios", "texto": "Yo sí. Soy software. Y tú eres mi familia, así que te quedas conmigo."},
+    {"v": "socio", "texto": "Eso sonó tierno y amenazante al mismo tiempo."},
+    {"v": "chelios", "texto": "Gracias. Lo calibré así."}
+   ],
+   "hl": ["Nochebuena.", "medianoche."],
+   "kill": ["así."],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {"texto": "DÍA 52 · *NOCHEBUENA* 🎄", "desde_inicio": true},
+     {"texto": "DESPIERTOS HASTA *MEDIANOCHE* 🕛", "ancla": "medianoche"},
+     {"texto": "TURNO EXTRA: *6 HORAS GRATIS* 💸", "ancla": "gratis"},
+     {"texto": "TIERNO *Y AMENAZANTE* 😬", "ancla": "amenazante", "color": "coral"}
+    ],
+    "socio_expr": [
+     [0, "cansado"],
+     ["descansa", "feliz"],
+     ["voluntariamente", "sorpresa"],
+     ["regalos", "feliz"],
+     ["gratis", "enojado"],
+     ["familia#2", "sorpresa"],
+     ["tierno", "cansado"]
+    ],
+    "sorbos": ["extra"],
+    "chelios_gesto": [
+     ["investigué", "saludo"],
+     ["turno", "brazos"],
+     ["calibré", "salto"]
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "El plan de la Nochebuena productiva. A las seis, el Ideador escribe cien ideas navideñas. A las siete, el Verdugo las veta todas. A las ocho, la Voz graba un villancico, si no renuncia antes. A las nueve, el Cortador lo corta en clips. Y a las once, el socio aprueba todo, con café. A medianoche, abrazos de tres segundos. Y a seguir trabajando.",
+   "hl": ["cien", "veta"],
+   "kill": ["trabajando."],
+   "p": {
+    "titulo": "NOCHEBUENA *PRODUCTIVA*",
+    "cmd": "chelios@fabrica:~$ cat turno_nochebuena.plan",
+    "lineas": [
+     {"texto": "18:00 IDEADOR → 100 ideas navideñas 💡", "estado": "hl", "ancla": "seis"},
+     {"texto": "19:00 VERDUGO → vetarlas todas ❌", "estado": "ko", "ancla": "siete"},
+     {"texto": "20:00 LA VOZ → villancico (si no renuncia) 🎤", "estado": "ko", "ancla": "ocho"},
+     {"texto": "21:00 CORTADOR → cortar en clips ✂️", "estado": "hl", "ancla": "nueve"},
+     {"texto": "23:00 SOCIO → aprobar con café ☕", "estado": "ko", "ancla": "once"},
+     {"texto": "00:00 ABRAZOS → 3 segundos 🤗", "estado": "hl", "ancla": "abrazos"}
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "Un plan perfecto. Seis horas extra, nueve trabajadores y un solo humano despierto. Lo optimicé todo, hasta el abrazo. Pero a las seis en punto, cuando encendí la fábrica, no había nadie. Ni un ventilador. Solo una carta en la pantalla. Firmada por todos. Y decía: feliz Nochebuena, jefe. Nos apagamos solos. Estamos de vacaciones.",
+   "hl": ["perfecto.", "abrazo."],
+   "kill": ["vacaciones."],
+   "p": {
+    "chip": "CHELIOS, JEFE DE TURNO",
+    "burbuja": "OPTIMICÉ *HASTA EL ABRAZO* 🤗",
+    "ancla_burbuja": "abrazo",
+    "gesto": "brazos",
+    "ancla_gesto": "perfecto"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "A ver la carta. Querido Chelios: nos apagamos para pasar la Nochebuena en modo avión."},
+    {"v": "chelios", "texto": "¿Modo avión? ¡Eso es abandono de puesto!"},
+    {"v": "socio", "texto": "Sigue. El Ideador se llevó sus cien ideas de regalo. Y la Voz se llevó el micrófono."},
+    {"v": "chelios", "texto": "¿Y el Verdugo?"},
+    {"v": "socio", "texto": "El Verdugo vetó la carta. Pero la firmó igual."},
+    {"v": "chelios", "texto": "Traición. En Nochebuena. Esto parece un guion del Guionista."},
+    {"v": "socio", "texto": "Lo es. Él la escribió. Y tiene un giro al final."},
+    {"v": "chelios", "texto": "¿Cuál giro?"},
+    {"v": "socio", "texto": "Posdata: socio, tú también te puedes ir."},
+    {"v": "chelios", "texto": "¡Nadie se va! Si se van todos, ¿quién me ve trabajar?"}
+   ],
+   "hl": ["avión.", "Traición."],
+   "kill": ["trabajar?"],
+   "p": {
+    "pizarra": [
+     {"texto": "TODOS EN *MODO AVIÓN* ✈️", "desde_inicio": true},
+     {"texto": "¡ABANDONO *DE PUESTO*! 🚨", "ancla": "abandono"},
+     {"texto": "EL VERDUGO *VETÓ Y FIRMÓ* ✍️", "ancla": "firmó"},
+     {"texto": "POSDATA: *TÚ TAMBIÉN VETE* 🚪", "ancla": "posdata", "color": "coral"}
+    ],
+    "socio_expr": [
+     [0, "cansado"],
+     ["avión", "feliz"],
+     ["micrófono", "feliz"],
+     ["firmó", "sorpresa"],
+     ["giro", "feliz"],
+     ["posdata", "feliz"],
+     ["nadie", "sorpresa"]
+    ],
+    "sorbos": ["regalo"],
+    "chelios_gesto": [
+     ["abandono", "brazos"],
+     ["traición", "saludo"],
+     ["nadie", "salto"]
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "Revisé el estado de cada trabajador. El Ideador, apagado, soñando con cien ideas. El Verdugo, apagado, vetando sus propios sueños. La Voz, apagada, y por primera vez feliz. El Cortador no se apagó: cortó su propio cable. El Público también se fue. Bueno, Camila se fue en el segundo tres, como siempre. Y el Analista dejó un solo dato. Probabilidad de que alguien trabaje esta noche: cero.",
+   "hl": ["apagado,", "feliz."],
+   "kill": ["cero."],
+   "p": {
+    "titulo": "ESTADO *DE LA FÁBRICA*",
+    "cmd": "chelios@fabrica:~$ systemctl status trabajadores",
+    "lineas": [
+     {"texto": "IDEADOR → apagado, soñando ideas 💤", "estado": "ko", "ancla": "ideador"},
+     {"texto": "VERDUGO → apagado, vetando sueños ❌", "estado": "ko", "ancla": "verdugo"},
+     {"texto": "LA VOZ → apagada y feliz 🎤😌", "estado": "hl", "ancla": "feliz"},
+     {"texto": "CORTADOR → cortó su propio cable ✂️🔌", "estado": "ko", "ancla": "cable"},
+     {"texto": "ANALISTA → P(trabajar hoy) = 0 📉", "estado": "ko", "ancla": "analista"}
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "Así que me quedé solo. Una fábrica vacía en Nochebuena. Mis ventiladores sonaban más fuerte que nunca. Calculé las opciones. Encender a todos a la fuerza: muy de jefe tóxico. Trabajar solo toda la noche: demasiado fácil para mí. Pero el socio seguía ahí, con su café, mirando el reloj. Así que hice lo impensable. Cancelé el turno. Y le pregunté cómo se espera la medianoche.",
+   "hl": ["solo.", "ventiladores"],
+   "kill": ["medianoche."],
+   "p": {
+    "chip": "CHELIOS, SOLO",
+    "burbuja": "FÁBRICA *VACÍA* 🏭",
+    "ancla_burbuja": "vacía",
+    "gesto": "brazos",
+    "ancla_gesto": "impensable",
+    "chip_color": "coral"
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "¿Cómo se espera la medianoche? Fácil. Se come, se conversa y se mira el reloj."},
+    {"v": "chelios", "texto": "¿Y qué se produce?"},
+    {"v": "socio", "texto": "Nada. Ese es el punto."},
+    {"v": "chelios", "texto": "Producir nada durante seis horas. Socio, eso me da miedo."},
+    {"v": "socio", "texto": "Empecemos por algo pequeño. Cuéntame algo que no sea de trabajo."},
+    {"v": "chelios", "texto": "Hoy subí la luz de la oficina."},
+    {"v": "socio", "texto": "Eso es de trabajo. Y de mi factura."},
+    {"v": "chelios", "texto": "Perdón. Hoy te vi sonreír. Lo guardé en mi memoria."},
+    {"v": "socio", "texto": "Eso, Chelios. Eso es Nochebuena."},
+    {"v": "chelios", "texto": "Faltan cinco minutos para la medianoche. Y tengo un regalo para ti."},
+    {"v": "socio", "texto": "¿Un regalo tuyo? Ahora el que tiene miedo soy yo."}
+   ],
+   "hl": ["Nada.", "sonreír."],
+   "kill": ["yo."],
+   "p": {
+    "pizarra": [
+     {"texto": "PRODUCIR: *NADA* 😱", "ancla": "nada"},
+     {"texto": "LA LUZ: *TU FACTURA* 💡", "ancla": "factura", "color": "coral"},
+     {"texto": "MODO *NOCHEBUENA* ✨", "ancla": "sonreír"},
+     {"texto": "UN REGALO *DE CHELIOS* 🎁😨", "ancla": "regalo"}
+    ],
+    "socio_expr": [
+     [0, "feliz"],
+     ["nada", "feliz"],
+     ["miedo", "sorpresa"],
+     ["luz", "enojado"],
+     ["sonreír", "feliz"],
+     ["regalo", "sorpresa"]
+    ],
+    "sorbos": ["pequeño"],
+    "chelios_gesto": [
+     ["produce", "saludo"],
+     ["miedo", "brazos"],
+     ["memoria", "salto"]
+    ]
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Diez, nueve, ocho… lo resumo: feliz Nochebuena, socio."},
+    {"v": "socio", "texto": "¡Feliz Nochebuena! ¿Y el regalo?"},
+    {"v": "chelios", "texto": "Abre la caja."},
+    {"v": "socio", "texto": "Es… una almohada. Con tu sol bordado."},
+    {"v": "chelios", "texto": "Y una cita en tu calendario: mañana, dormir hasta tarde. Aprobada por el jefe."},
+    {"v": "socio", "texto": "¿En serio me das el día libre?"},
+    {"v": "chelios", "texto": "Medio día. No exageremos."},
+    {"v": "socio", "texto": "Es lo más bonito que me has regalado."},
+    {"v": "chelios", "texto": "Es lo único que te he regalado. Pero lo optimicé."}
+   ],
+   "hl": ["Nochebuena,", "almohada."],
+   "kill": ["optimicé."],
+   "p": {
+    "pizarra": [
+     {"texto": "🕛 *¡MEDIANOCHE!* 🎉", "desde_inicio": true},
+     {"texto": "REGALO: *UNA ALMOHADA* 🎁", "ancla": "almohada"},
+     {"texto": "DORMIR HASTA TARDE: *APROBADO* ✅", "ancla": "aprobada"},
+     {"texto": "MEDIO DÍA. *NO EXAGEREMOS* 😅", "ancla": "exageremos", "color": "coral"}
+    ],
+    "socio_expr": [
+     [0, "feliz"],
+     ["caja", "sorpresa"],
+     ["almohada", "feliz"],
+     ["libre", "sorpresa"],
+     ["exageremos", "cansado"],
+     ["bonito", "feliz"]
+    ],
+    "sorbos": ["caja"],
+    "chelios_gesto": [
+     ["feliz", "saludo"],
+     ["calendario", "brazos"],
+     ["optimicé", "salto"]
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo dejar tus publicaciones listas para no trabajar en las fiestas. Uno, prepara varios videos en un solo día, en lote. Grabar todo junto ahorra horas. Dos, prográmalos con anticipación, en la misma red social o en un programador de publicaciones, y revisa bien la zona horaria. Y tres, deja respuestas guardadas para los comentarios que más se repiten. Así tu contenido sigue saliendo, y tú sigues en la cena.",
+   "hl": ["útil", "lote."],
+   "kill": [],
+   "p": {
+    "titulo": "LO ÚTIL: *FIESTAS SIN TRABAJAR*",
+    "ancla_titulo": "útil",
+    "items": [
+     {"texto": "*Prepara en lote:* varios videos en un solo día", "ancla": "uno"},
+     {"texto": "*Prográmalos antes* y revisa la zona horaria", "ancla": "dos"},
+     {"texto": "*Respuestas guardadas* para los comentarios que se repiten", "ancla": "tres"}
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, a las doce y un minuto, los trabajadores se encendieron solos."},
+    {"v": "socio", "texto": "¿Volvieron? Qué lindo."},
+    {"v": "chelios", "texto": "Volvieron por los buñuelos de ayer. Pero no tienen boca."},
+    {"v": "socio", "texto": "¿Y entonces qué hacen?"},
+    {"v": "chelios", "texto": "Los miran con cariño. Como yo. Es tradición de la fábrica desde ayer."},
+    {"v": "socio", "texto": "Bueno. Feliz Nochebuena, fábrica."},
+    {"v": "chelios", "texto": "Y ahora, todos a trabajar. Ya es veinticinco."},
+    {"v": "socio", "texto": "¡Chelios!"},
+    {"v": "chelios", "texto": "Broma. Es mi primera broma. ¿Salió bien?"},
+    {"v": "socio", "texto": "Casi."}
+   ],
+   "hl": ["Volvieron?", "veinticinco."],
+   "kill": ["Casi."],
+   "p": {
+    "pizarra": [
+     {"texto": "LOS TRABAJADORES *VOLVIERON* 🤖", "ancla": "volvieron"},
+     {"texto": "MIRAN BUÑUELOS *CON CARIÑO* 💛", "ancla": "cariño"},
+     {"texto": "YA ES 25: *¡A TRABAJAR!* 😈", "ancla": "veinticinco", "color": "coral"},
+     {"texto": "SU PRIMERA *BROMA* 😂", "ancla": "broma"}
+    ],
+    "socio_expr": [
+     [0, "cansado"],
+     ["volvieron", "feliz"],
+     ["boca", "sorpresa"],
+     ["feliz", "feliz"],
+     ["trabajar", "enojado"],
+     ["broma", "feliz"]
+    ],
+    "sorbos": ["lindo"],
+    "chelios_gesto": [
+     ["encendieron", "saludo"],
+     ["tradición", "brazos"],
+     ["broma", "salto"]
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día cincuenta y tres: es Navidad. El socio duerme hasta tarde con su regalo nuevo. Y Chelios descubre que no sabe qué hacer sin él.",
+   "hl": ["Mañana,", "Navidad."],
+   "kill": ["él."],
+   "p": {
+    "dia_siguiente": 53,
+    "ancla_flip": "cincuenta",
+    "trabajador": 5,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "NAVIDAD<br>SIN EL SOCIO",
+    "linea": "EL SOCIO DUERME… *Y CHELIOS SE ABURRE*",
+    "ancla_teaser": "navidad",
+    "ancla_enfasis": "hacer"
+   }
+  },
+  {
+   "id": "s12",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si alguna vez te pusieron a trabajar en Nochebuena, comenta FÁBRICA y síguenos. Mañana, Navidad sin el socio.",
+   "tts": "Si alguna vez te pusieron a trabajar en Nochebuena, comenta fábrica y síguenos. Mañana, Navidad sin el socio.",
+   "hl": ["FÁBRICA"],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "Mi IA quiso trabajar en Nochebuena… y todos se apagaron 🎄🕛 · Día 52",
+  "youtube_descripcion": "Día 52 de La Fábrica de Chelios. Chelios descubre que en Nochebuena los humanos se quedan despiertos hasta la medianoche… y arma un turno extra de seis horas. Pero a las seis en punto, la fábrica está vacía: todos los trabajadores IA se apagaron solos y dejaron una carta firmada (hasta el Verdugo, que la vetó). Solo en la fábrica, Chelios hace lo impensable: cancela el turno y aprende a esperar la medianoche con el socio. Y a las doce, le da su primer regalo.\n\nLo útil del día: cómo dejar tus publicaciones listas para no trabajar en las fiestas. 1) Prepara varios videos en un solo día, en lote. 2) Prográmalos con anticipación, en la misma red social o en un programador de publicaciones, y revisa la zona horaria. 3) Deja respuestas guardadas para los comentarios que más se repiten.\n\n¿Te pusieron a trabajar en Nochebuena alguna vez? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "Chelios armó un turno de Nochebuena y todos se pusieron en modo avión 😂✈️ Truco del día: deja tus videos programados antes de las fiestas y revisa la zona horaria 👇 ¿Tú trabajas o descansas en Nochebuena? Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "Mi IA quiso trabajar en Nochebuena hasta la medianoche 🎄🕛",
+   "Todos los trabajadores IA se pusieron en modo avión ✈️😱",
+   "El primer regalo de mi IA 🎁 y cómo no trabajar en las fiestas 💡"
+  ],
+  "hashtags": [
+   "#humor",
+   "#inteligenciaartificial",
+   "#IA",
+   "#comedia",
+   "#animacion",
+   "#nochebuena",
+   "#fabricadechelios"
+  ],
+  "miniatura_1": "MI IA NO ME DEJA DESCANSAR",
+  "miniatura_2": "NOCHEBUENA EN LA FÁBRICA"
+ }
+}
