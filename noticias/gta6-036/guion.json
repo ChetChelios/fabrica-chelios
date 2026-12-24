@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-036",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 36",
+  "titulo": "La casa de <i>Navidad</i>",
+  "subtitulo": "(en GTA 6, todo el año)",
+  "portada": "NAVIDAD",
+  "intro": {
+    "texto": "¿Sabías que GTA seis tiene una casa de Navidad? Cinco datos de hoy, sin spoilers. Ojo con el dos.",
+    "tts": "¿Sabías que Yitiéi seis tiene una casa de Navidad? Cinco datos de hoy, sin spoilers. Ojo con el dos."
+  },
+  "items": [
+    {
+      "etiqueta": "la casa",
+      "estilo": "synth",
+      "texto": "Uno: en Key Lento hay una casa decorada de Navidad todo el año. Es una de las treinta y cinco curiosidades que escaneas con la app WAiNK.",
+      "tts": "Uno: en Ki Lento hay una casa decorada de Navidad todo el año. Es una de las treinta y cinco curiosidades que escaneas con la app Uéink.",
+      "card": {
+        "grande": "KEY LENTO",
+        "linea": "1 DE 35 CURIOSIDADES",
+        "nota": "EndgameTools · 23 dic"
+      }
+    },
+    {
+      "etiqueta": "2.441",
+      "estilo": "neon",
+      "texto": "Dos: Take-Two tumbó en GitHub el port no oficial para PC llamado VODKA y una red de dos mil cuatrocientos cuarenta y un repositorios. Es la quinta ola. Y ojo: no hay versión oficial para PC.",
+      "tts": "Dos: Téiktu tumbó en Guitjab el port no oficial para pecé llamado Vodka y una red de dos mil cuatrocientos cuarenta y un repositorios. Es la quinta ola. Y ojo: no hay versión oficial para pecé.",
+      "card": {
+        "filas": [
+          {
+            "texto": "2.441",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "QUINTA OLA",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "SIN PC",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "HeistAtlas · 23 dic"
+      }
+    },
+    {
+      "etiqueta": "el video",
+      "estilo": "synth",
+      "texto": "Tres: Travis Scott estrenó en YouTube el video de su canción del álbum de GTA seis, con Manni Perez, la actriz de Lucía. Dura cinco minutos y veintidós segundos.",
+      "tts": "Tres: Trávis Scot estrenó en YouTube el video de su canción del álbum de Yitiéi seis, con Mani Pérez, la actriz de Lucía. Dura cinco minutos y veintidós segundos.",
+      "card": {
+        "grande": "5:22",
+        "linea": "TRAVIS SCOTT + LUCÍA",
+        "nota": "Inven Global · 23 dic"
+      }
+    },
+    {
+      "etiqueta": "next-gen",
+      "estilo": "neon",
+      "texto": "Cuatro: Ken Levine, el creador de BioShock, dijo a IGN que a esta generación le costaba sentirse nueva, y que GTA seis es el juego que de verdad se siente de nueva generación.",
+      "tts": "Cuatro: Ken Lívain, el creador de Bayoshok, dijo a Aiyién que a esta generación le costaba sentirse nueva, y que Yitiéi seis es el juego que de verdad se siente de nueva generación.",
+      "card": {
+        "filas": [
+          {
+            "texto": "KEN LEVINE",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "BIOSHOCK",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "NEXT-GEN",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "IGN vía PC Gamer · 21 dic"
+      }
+    },
+    {
+      "etiqueta": "el parche",
+      "estilo": "synth",
+      "texto": "Y cinco: ¿hay parche nuevo? No. El último salió el ocho de diciembre. Ya van dieciséis días, y Rockstar no ha dicho cuándo llega el siguiente.",
+      "tts": "Y cinco: ¿hay parche nuevo? No. El último salió el ocho de diciembre. Ya van dieciséis días, y Róckstar no ha dicho cuándo llega el siguiente.",
+      "card": {
+        "grande": "16 DÍAS",
+        "linea": "SIN PARCHE NUEVO",
+        "nota": "GamerHeadlines · 23 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Qué curiosidad de Leonida te sorprendió más? Comenta GTA y sígueme. ¡Feliz Navidad!",
+    "tts": "¿Qué curiosidad de Leónida te sorprendió más? Comenta yitiéi y sígueme. ¡Feliz Navidad!",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "Casa de Navidad en Key Lento, decorada todo el año; una de las 35 Curiosidades escaneables con la app WAiNK, cuenta para el 100%; Rockstar no ha anunciado evento navideño para GTA VI: EndgameTools (23 dic 2026)",
+    "Take-Two retira de GitHub el port no oficial VODKA y su red de 2.441 repositorios (aviso DMCA publicado el 22 dic); quinta ola desde el 24 nov; GTA VI solo está en PS5 y Xbox Series, sin versión oficial de PC anunciada: HeistAtlas (23 dic 2026); VGTimes (23 dic 2026)",
+    "Travis Scott estrena en su canal de YouTube el video de su canción del álbum de GTA VI, con Manni L. Perez (Lucía); duración 5:22; estreno el 23 dic a las 12 p. m. PT: Inven Global (23 dic 2026); Gaming Route vía Kotaku (23 dic 2026)",
+    "Ken Levine (BioShock) a IGN: «this generation has struggled to feel next-gen… this is the game that really, to me, landed as something truly next-gen»: PC Gamer (21 dic 2026), recogido por Unboxholics (24 dic 2026)",
+    "Sin update 1.004 al 23 dic; el último parche es 1.003.001, del 8 dic 2026; Rockstar no ha anunciado el siguiente: GamerHeadlines (23 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "La CASA DE NAVIDAD de GTA 6 🎄 + Take-Two tumba 2.441 repos del port de PC (5 datos de hoy) #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (24 dic 2026). Sin spoilers de la historia. 1) En Key Lento hay una casa decorada de Navidad todo el año: es una de las 35 curiosidades que se escanean con la app WAiNK y cuenta para el 100%. 2) Take-Two tumbó en GitHub el port no oficial VODKA y una red de 2.441 repositorios; es la quinta ola y no hay versión oficial para PC. 3) Travis Scott estrenó en YouTube el video de su canción del álbum de GTA 6 con Manni Perez, la actriz de Lucía (5:22). 4) Ken Levine, creador de BioShock, dijo a IGN que GTA 6 es el juego que de verdad se siente de nueva generación. 5) Sigue sin parche nuevo: el último es el 1.003.001, del 8 de diciembre, y Rockstar no ha dicho cuándo llega el siguiente.\n\n¿Qué curiosidad de Leonida te sorprendió más? Comenta GTA. ¡Feliz Navidad!\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "🎄 ¿Qué curiosidad de Leonida te sorprendió más? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮",
+    "tiktok": "¿Sabías que GTA 6 tiene una casa de Navidad todo el año? 🎄 Además: Take-Two tumbó 2.441 repos del port de PC, el video de Travis Scott con la actriz de Lucía, Ken Levine y su elogio, y el parche que no llega. Sin spoilers. ¡Feliz Navidad!",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#Navidad",
+      "#gaming",
+      "#noticiasgamer",
+      "#fabricadechelios"
+    ]
+  }
+}
