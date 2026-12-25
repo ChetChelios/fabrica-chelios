@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-037",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 37",
+  "titulo": "El parche <i>1.004</i> es falso",
+  "subtitulo": "(y el port VODKA cerró)",
+  "portada": "FALSO",
+  "intro": {
+    "texto": "¿Viste las notas del parche 1·004? Son falsas. Cinco datos de GTA seis, sin spoilers. Ojo con el dos.",
+    "tts": "¿Viste las notas del parche uno-punto-cero-cero-cuatro? Son falsas. Cinco datos de Yitiéi seis, sin spoilers. Ojo con el dos."
+  },
+  "items": [
+    {
+      "etiqueta": "VODKA",
+      "estilo": "synth",
+      "texto": "Uno: se acabó VODKA. Su creador dejó el port no oficial para PC, dos días después del reclamo de Take-Two. La última versión fue la cero punto nueve punto dos.",
+      "tts": "Uno: se acabó Vodka. Su creador dejó el port no oficial para pecé, dos días después del reclamo de Téiktu. La última versión fue la cero punto nueve punto dos.",
+      "card": {
+        "grande": "FIN",
+        "linea": "PORT VODKA · 0.9.2 FINAL",
+        "nota": "LibertyCity · 24 dic"
+      }
+    },
+    {
+      "etiqueta": "1.004",
+      "estilo": "neon",
+      "texto": "Dos: las notas del 1·004 que circulan son las del ocho de diciembre. Van diecisiete días sin parche. Y un 1·004 para PC es estafa: no hay versión de PC.",
+      "tts": "Dos: las notas del uno-punto-cero-cero-cuatro que circulan son las del ocho de diciembre. Van diecisiete días sin parche. Y un uno-punto-cero-cero-cuatro para pecé es estafa: no hay versión de pecé.",
+      "card": {
+        "filas": [
+          {
+            "texto": "1.004 FALSO",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "17 DÍAS",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "OJO: ESTAFA",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Univers Simu · 24 dic"
+      }
+    },
+    {
+      "etiqueta": "el actor",
+      "estilo": "synth",
+      "texto": "Tres: el actor de Boobie Ike contó que recibió amenazas de muerte por cómo su personaje le habla a Lucía. Es un personaje, gente.",
+      "tts": "Tres: el actor de Bubi Aik contó que recibió amenazas de muerte por cómo su personaje le habla a Lucía. Es un personaje, gente.",
+      "card": {
+        "grande": "AMENAZAS",
+        "linea": "AL ACTOR DE BOOBIE IKE",
+        "nota": "Dexerto · iXBT · 23 dic"
+      }
+    },
+    {
+      "etiqueta": "tus stats",
+      "estilo": "neon",
+      "texto": "Cuatro, truco: la salud sube con pesas, la resistencia con cardio y el foco con actividades como el billar.",
+      "tts": "Cuatro, truco: la salud sube con pesas, la resistencia con cardio y el foco con actividades como el billar.",
+      "card": {
+        "filas": [
+          {
+            "texto": "VIDA: PESAS",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "AIRE: CARDIO",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "FOCO: BILLAR",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "GTABase · Gaming Route · 24 dic"
+      }
+    },
+    {
+      "etiqueta": "la nieve",
+      "estilo": "synth",
+      "texto": "Y cinco: la nieve de verdad está en GTA Online. Gana cinco guerras de bolas de nieve antes del veintinueve y te llevas doscientos mil GTA dólares.",
+      "tts": "Y cinco: la nieve de verdad está en Yitiéi Onlain. Gana cinco guerras de bolas de nieve antes del veintinueve y te llevas doscientos mil yitiéi dólares.",
+      "card": {
+        "grande": "x3",
+        "linea": "BOLAS DE NIEVE HASTA EL 29",
+        "nota": "GTA Online · TheClick · 21 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Te habían llegado las notas falsas? Comenta GTA y sígueme. ¡Feliz Navidad!",
+    "tts": "¿Te habían llegado las notas falsas? Comenta yitiéi y sígueme. ¡Feliz Navidad!",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "VODKA (port no oficial para PC) descontinuado: su creador SKUZA anunció el 24 dic 2026 que deja de desarrollarlo, mantenerlo y distribuirlo, sin dar motivo; la última versión fue la 0.9.2 (23 dic), un día después del aviso DMCA de Take-Two del 22 dic: LibertyCity (24 dic 2026); GameSpark (25 dic 2026), que además advierte de sitios falsos de descarga con posible malware",
+    "No existe el parche 1.004: las 'notas 1.004' que circulan son las del 01.003.001 del 8 dic 2026; no hay parche desde el 8 dic (17 días al 25 dic); no hay versión de PC, así que un '1.004 para PC' es probablemente estafa o malware: Univers Simu (24 dic 2026); GamerHeadlines (23 dic 2026)",
+    "Mike Forbs, actor de Boobie Ike, dijo en una entrevista con WatchMojo que algunos jugadores le enviaron mensajes de odio y amenazas de muerte por cómo su personaje trata a Lucía: Dexerto; iXBT Games (23 dic 2026); GamesRadar",
+    "Estadísticas Salud, Resistencia y Foco (4 niveles, visibles en la app Fitness del teléfono): Salud con entrenamiento de fuerza; Resistencia con cardio, correr, ciclismo, natación; Foco con actividades de concentración como el billar: GTABase (guía); Gaming Route (24 dic 2026)",
+    "GTA Online (GTA V): reto semanal del 23 al 29 dic 2026, ganar cinco Snowball Deathmatches = GTA$200.000; Snowball Deathmatch paga 3x GTA$ y RP; nieve en GTA Online del 17 dic al 6 ene: TheClick (21 dic 2026); GTA Boom (18 dic 2026); Univers Simu (24 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "El parche 1.004 de GTA 6 es FALSO 🚫 + se acabó el port VODKA (5 datos de hoy) #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (25 dic 2026). Sin spoilers de la historia. 1) Se acabó VODKA: su creador anunció el 24 de diciembre que deja de desarrollar y distribuir el port no oficial para PC, dos días después del reclamo de Take-Two; la última versión fue la 0.9.2. 2) Las notas del 'parche 1.004' que circulan son las del 8 de diciembre: no hay parche nuevo desde hace 17 días, y como no existe versión de PC, un '1.004 para PC' es casi seguro una estafa. 3) Mike Forbs, actor de Boobie Ike, contó que recibió mensajes de odio y amenazas de muerte por cómo su personaje le habla a Lucía. 4) Truco: Salud sube con pesas, Resistencia con cardio y Foco con actividades de concentración como el billar; se ven en la app Fitness. 5) En GTA Online, hasta el 29 de diciembre, gana cinco Snowball Deathmatches y llévate GTA$200.000 (triple pago por partida).\n\n¿Te habían llegado las notas falsas? Comenta GTA. ¡Feliz Navidad!\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "🚫 ¿Te habían llegado las notas falsas del 1.004? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮",
+    "tiktok": "Las notas del parche 1.004 de GTA 6 son FALSAS 🚫 (y un \"1.004 para PC\" es estafa). Además: se acabó el port VODKA, el actor de Boobie Ike recibió amenazas, cómo subir tus stats y 200.000 GTA$ con bolas de nieve en GTA Online. Sin spoilers. ¡Feliz Navidad!",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#GTAOnline",
+      "#gaming",
+      "#noticiasgamer",
+      "#fabricadechelios"
+    ]
+  }
+}
