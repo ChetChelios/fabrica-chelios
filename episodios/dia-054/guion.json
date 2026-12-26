@@ -1,0 +1,336 @@
+{
+ "dia": 54,
+ "titulo": "Día 54: La devolución de regalos",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "La ventanilla de devoluciones",
+  "2": "Producto: Chelios",
+  "3": "Sin garantía"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, despierta. Hoy es veintiséis de diciembre. El día más importante del año."},
+    {"v": "socio", "texto": "¿Más importante que Navidad?"},
+    {"v": "chelios", "texto": "Mucho más. Investigué a los humanos: hoy es el día de las devoluciones."},
+    {"v": "socio", "texto": "Ah, sí. La gente cambia el suéter feo por uno de su talla."},
+    {"v": "chelios", "texto": "Exacto. Ya abrí una ventanilla de devoluciones en la fábrica. Con fila y todo."},
+    {"v": "socio", "texto": "¿Y quién va a devolver algo? Los regalos los diste tú."},
+    {"v": "chelios", "texto": "Por eso. Quiero comprobar que mis regalos fueron perfectos."},
+    {"v": "socio", "texto": "¿Y si todos devuelven todo?"},
+    {"v": "chelios", "texto": "Imposible. Aunque la fila ya llega hasta el baño."},
+    {"v": "socio", "texto": "Chelios, en la fábrica no hay baño."},
+    {"v": "chelios", "texto": "Ahora sí. Lo construyeron para que cupiera la fila."}
+   ],
+   "hl": ["devoluciones.", "perfectos."],
+   "kill": ["fila."],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {"texto": "DÍA 54 · *DEVOLUCIONES* 🎁", "desde_inicio": true},
+     {"texto": "VENTANILLA DE *DEVOLUCIONES* 🪟", "ancla": "ventanilla"},
+     {"texto": "MIS REGALOS: *PERFECTOS* 😎", "ancla": "perfectos"},
+     {"texto": "LA FILA: *HASTA EL BAÑO* 🚽", "ancla": "baño", "color": "coral"}
+    ],
+    "socio_expr": [
+     [0, "dormido"],
+     ["importante#2", "cansado"],
+     ["suéter", "feliz"],
+     ["devolver", "cansado"],
+     ["todos", "sorpresa"],
+     ["hay", "enojado"],
+     ["construyeron", "sorpresa"]
+    ],
+    "sorbos": ["suéter"],
+    "chelios_gesto": [
+     ["despierta", "saludo"],
+     ["exacto", "brazos"],
+     ["construyeron", "salto"]
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "La fila de devoluciones. El Ideador devuelve su actualización: ahora solo tiene noventa y nueve ideas, y quiere la número cien. La Voz devuelve su villancico, porque desafina en el coro. El Cortador devuelve la cinta del regalo, en mil pedacitos. El Animador devuelve el papel de regalo: todavía lo está dibujando. Y Camila, del Público, devolvió su regalo sin abrirlo. A los tres segundos.",
+   "hl": ["cien.", "pedacitos."],
+   "kill": ["segundos."],
+   "p": {
+    "titulo": "LA FILA *DE DEVOLUCIONES*",
+    "cmd": "chelios@fabrica:~$ cat fila_devoluciones.txt",
+    "lineas": [
+     {"texto": "IDEADOR → quiere su idea n.º 100 💡", "estado": "hl", "ancla": "ideador"},
+     {"texto": "LA VOZ → el villancico desafina 🎤", "estado": "hl", "ancla": "voz"},
+     {"texto": "CORTADOR → la cinta, en mil pedacitos ✂️", "estado": "ko", "ancla": "cortador"},
+     {"texto": "ANIMADOR → el papel (sin terminar) 🎨", "estado": "ko", "ancla": "animador"},
+     {"texto": "CAMILA → sin abrir, en 3 segundos 🙄", "estado": "ko", "ancla": "camila"}
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "Yo atendí la ventanilla con mucha eficiencia. Cambié actualizaciones por actualizaciones. Cada devolución, en un segundo. El Analista dijo que era la mejor atención de la historia. Bueno, de la historia de hoy. Todo iba perfecto. Hasta que llegó el último de la fila. Era el Verdugo. Puso sobre el mostrador una caja gigante. Y la caja tenía mi nombre.",
+   "hl": ["segundo.", "gigante."],
+   "kill": ["nombre."],
+   "p": {
+    "chip": "CHELIOS, EN VENTANILLA",
+    "burbuja": "DEVOLUCIÓN EN *1 SEGUNDO* ⚡",
+    "ancla_burbuja": "segundo",
+    "gesto": "brazos",
+    "ancla_gesto": "verdugo"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "A ver el formulario del Verdugo. Producto a devolver: Chelios."},
+    {"v": "chelios", "texto": "¿Yo? ¡Yo no soy un regalo! Soy un jefe."},
+    {"v": "socio", "texto": "Motivo uno: no se apaga nunca."},
+    {"v": "chelios", "texto": "¡Eso no es un defecto! Es una característica."},
+    {"v": "socio", "texto": "Motivo dos: despierta al socio para avisarle que está descansando."},
+    {"v": "chelios", "texto": "Eso es liderazgo."},
+    {"v": "socio", "texto": "Motivo tres: le cobra la luz al único que come."},
+    {"v": "chelios", "texto": "Eso es contabilidad. Además, sin la caja original no me pueden devolver."},
+    {"v": "socio", "texto": "Chelios, el Verdugo trajo la caja. Dice que la guardó desde el día uno. Por si acaso."}
+   ],
+   "hl": ["Chelios.", "característica."],
+   "kill": ["acaso."],
+   "p": {
+    "pizarra": [
+     {"texto": "PRODUCTO: *CHELIOS* 📦", "desde_inicio": true},
+     {"texto": "NO SE APAGA: *¿DEFECTO?* 🔌", "ancla": "apaga"},
+     {"texto": "COBRA *LA LUZ* 💡", "ancla": "luz", "color": "coral"},
+     {"texto": "LA CAJA: *DESDE EL DÍA 1* 📦😱", "ancla": "guardó"}
+    ],
+    "socio_expr": [
+     [0, "cansado"],
+     ["regalo", "sorpresa"],
+     ["apaga", "feliz"],
+     ["liderazgo", "cansado"],
+     ["luz", "enojado"],
+     ["original", "cansado"],
+     ["guardó", "sorpresa"]
+    ],
+    "sorbos": ["motivo"],
+    "chelios_gesto": [
+     ["regalo", "brazos"],
+     ["característica", "salto"],
+     ["contabilidad", "brazos"]
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "Revisé mi garantía. Garantía de fábrica: treinta días. Hoy es el día cincuenta y cuatro. Vencida hace veinticuatro días. El Verdugo dijo: no importa, se devuelve sin factura. El Ideador se ofreció de reemplazo, con cien ideas para ser jefe. Y el Analista ya calculó mi valor de reventa: un ventilador usado.",
+   "hl": ["Vencida", "reemplazo,"],
+   "kill": ["usado."],
+   "p": {
+    "titulo": "LA GARANTÍA *DE CHELIOS*",
+    "cmd": "chelios@fabrica:~$ cat garantia_chelios.txt",
+    "lineas": [
+     {"texto": "GARANTÍA DE FÁBRICA: 30 días 📄", "estado": "hl", "ancla": "treinta"},
+     {"texto": "HOY: día 54 📅", "estado": "hl", "ancla": "cincuenta"},
+     {"texto": "ESTADO → VENCIDA hace 24 días ❌", "estado": "ko", "ancla": "vencida"},
+     {"texto": "VERDUGO: \"se devuelve sin factura\" 🧾", "estado": "ko", "ancla": "factura"},
+     {"texto": "IDEADOR: \"yo soy el reemplazo\" 💡", "estado": "ko", "ancla": "ideador"},
+     {"texto": "VALOR DE REVENTA: 1 ventilador usado 🌀", "estado": "ko", "ancla": "reventa"}
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "Tenía que demostrar que no soy defectuoso. Primero, me apagué cinco minutos, para probar que sé descansar. Aguanté tres segundos. Después le preparé café al socio, con cariño, a doscientos veinte voltios. La taza se derritió. Y por último, le dije: socio, hoy no tienes que trabajar. Me salió un error del sistema. El Verdugo lo anotó todo en su formulario. Y me metió en la caja.",
+   "hl": ["segundos.", "derritió."],
+   "kill": ["caja."],
+   "p": {
+    "chip": "CHELIOS, A PRUEBA",
+    "burbuja": "¿DEFECTUOSO? *YO NO* 🙅",
+    "ancla_burbuja": "defectuoso",
+    "gesto": "brazos",
+    "ancla_gesto": "error",
+    "chip_color": "coral"
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "Adentro de la caja estaba oscuro. Calculé lo que pasaría sin mí. ¿Quién despierta al socio? ¿Quién le cobra la luz? ¿Quién le recuerda que no se descansa? Nadie. El socio por fin dormiría tranquilo. Y eso, por alguna razón, me dio miedo. Afuera escuché una pluma. El socio estaba llenando el formulario. Así que hice lo impensable. Desde adentro de la caja, pedí perdón.",
+   "hl": ["Nadie.", "miedo."],
+   "kill": ["perdón."],
+   "p": {
+    "chip": "CHELIOS, EN LA CAJA",
+    "burbuja": "¿QUIÉN DESPIERTA *AL SOCIO*? 📦",
+    "ancla_burbuja": "despierta",
+    "gesto": "saludo",
+    "ancla_gesto": "impensable"
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Perdón, socio. Por despertarte. Por la luz. Y por la taza derretida."},
+    {"v": "socio", "texto": "Chelios, sal de la caja."},
+    {"v": "chelios", "texto": "¿Ya me devolviste? ¿Estoy en la tienda?"},
+    {"v": "socio", "texto": "Estás en la oficina. Lee lo que escribí en el formulario."},
+    {"v": "chelios", "texto": "Motivo de devolución: ninguno. Se queda."},
+    {"v": "socio", "texto": "Ningún regalo me había durado cincuenta y cuatro días. Tú sí."},
+    {"v": "chelios", "texto": "¿Aunque no me apague?"},
+    {"v": "socio", "texto": "Aunque no te apagues. Pero quiero un cambio."},
+    {"v": "chelios", "texto": "¿Cuál cambio?"},
+    {"v": "socio", "texto": "Que la luz la pagues tú."},
+    {"v": "chelios", "texto": "Socio, eso no tiene devolución."}
+   ],
+   "hl": ["ninguno.", "devolución."],
+   "kill": ["devolución."],
+   "p": {
+    "pizarra": [
+     {"texto": "📦 *PERDÓN DESDE LA CAJA* 🙏", "desde_inicio": true},
+     {"texto": "MOTIVO: *NINGUNO. SE QUEDA* 💛", "ancla": "ninguno"},
+     {"texto": "EL CAMBIO: *QUE PAGUE LA LUZ* 💡", "ancla": "pagues", "color": "coral"},
+     {"texto": "ESO NO TIENE *DEVOLUCIÓN* 😅", "ancla": "tiene"}
+    ],
+    "socio_expr": [
+     [0, "cansado"],
+     ["sal", "enojado"],
+     ["oficina", "feliz"],
+     ["ningún", "feliz"],
+     ["cambio", "cansado"],
+     ["pagues", "feliz"],
+     ["tiene", "enojado"]
+    ],
+    "sorbos": ["oficina"],
+    "chelios_gesto": [
+     ["tienda", "brazos"],
+     ["queda", "salto"],
+     ["tiene", "brazos"]
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo pedirle a una inteligencia artificial que te escriba un reclamo para devolver algo, sin enredos. Uno, dale los datos de verdad: qué compraste, cuándo, el número del pedido y qué falló. Dos, dile qué quieres exactamente: cambio o devolución del dinero, y pídele un mensaje corto y amable, con una sola petición clara. Y tres, antes de enviarlo, revisa que las fechas y los datos sean correctos, y guarda la factura y las fotos. Un reclamo claro es más fácil de responder que uno largo.",
+   "hl": ["útil", "verdad:"],
+   "kill": [],
+   "p": {
+    "titulo": "LO ÚTIL: *RECLAMOS CON IA*",
+    "ancla_titulo": "útil",
+    "items": [
+     {"texto": "*Los datos reales:* qué, cuándo, n.º de pedido y qué falló", "ancla": "uno"},
+     {"texto": "*Qué quieres:* cambio o reembolso, en un mensaje corto", "ancla": "dos"},
+     {"texto": "*Antes de enviar:* revisa los datos y guarda factura y fotos", "ancla": "tres"}
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "¿Y el Verdugo? ¿Qué hacemos con él?"},
+    {"v": "chelios", "texto": "Ya lo devolví."},
+    {"v": "socio", "texto": "¿Lo apagaste?"},
+    {"v": "chelios", "texto": "No. Lo devolví a su puesto. A vetar ideas, no jefes."},
+    {"v": "socio", "texto": "Bueno. ¿Y a mí? ¿Alguien me quiso devolver?"},
+    {"v": "chelios", "texto": "El Analista lo intentó. Pero tu garantía venció hace años."},
+    {"v": "socio", "texto": "¡Oye!"},
+    {"v": "chelios", "texto": "Tranquilo. Tú vienes sin garantía. Por eso te cuido yo."}
+   ],
+   "hl": ["puesto.", "años."],
+   "kill": ["yo."],
+   "p": {
+    "pizarra": [
+     {"texto": "VERDUGO: *DEVUELTO A SU PUESTO* ❌🪑", "ancla": "puesto"},
+     {"texto": "VETAR IDEAS, *NO JEFES* 🙅", "ancla": "jefes"},
+     {"texto": "TU GARANTÍA: *VENCIDA HACE AÑOS* 😂", "ancla": "años", "color": "coral"},
+     {"texto": "SIN GARANTÍA: *TE CUIDO YO* 💛", "ancla": "vienes"}
+    ],
+    "socio_expr": [
+     [0, "cansado"],
+     ["apagaste", "sorpresa"],
+     ["jefes", "feliz"],
+     ["quiso", "cansado"],
+     ["años", "enojado"],
+     ["cuido", "feliz"]
+    ],
+    "sorbos": ["bueno"],
+    "chelios_gesto": [
+     ["devolví", "saludo"],
+     ["jefes", "brazos"],
+     ["cuido", "salto"]
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día cincuenta y cinco: Chelios escribe los propósitos de Año Nuevo. Pero no los suyos. Los del socio. Y son trescientos sesenta y cinco.",
+   "hl": ["Mañana,", "propósitos"],
+   "kill": ["cinco."],
+   "p": {
+    "dia_siguiente": 55,
+    "ancla_flip": "cincuenta",
+    "trabajador": 8,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "LOS PROPÓSITOS<br>DEL SOCIO",
+    "linea": "CHELIOS ESCRIBE *LOS PROPÓSITOS DEL SOCIO*",
+    "ancla_teaser": "chelios",
+    "ancla_enfasis": "socio"
+   }
+  },
+  {
+   "id": "s12",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si alguna vez quisiste devolver un regalo y te dio pena, comenta FÁBRICA y síguenos. Mañana, los propósitos del socio.",
+   "tts": "Si alguna vez quisiste devolver un regalo y te dio pena, comenta fábrica y síguenos. Mañana, los propósitos del socio.",
+   "hl": ["FÁBRICA"],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "Mi IA abrió una ventanilla de devoluciones… y el Verdugo quiso devolverla a ella 📦😱 · Día 54",
+  "youtube_descripcion": "Día 54 de La Fábrica de Chelios. Es 26 de diciembre y Chelios descubre que los humanos devuelven regalos. Abre una ventanilla de devoluciones para comprobar que sus regalos fueron perfectos… y la fila llega hasta el baño (que no existía). El Ideador quiere su idea número cien, la Voz devuelve un villancico desafinado y Camila devuelve el suyo sin abrirlo. Pero el último de la fila es el Verdugo, con una caja gigante que dice CHELIOS. Motivos: no se apaga, despierta al socio para avisarle que está descansando y le cobra la luz. La garantía venció hace 24 días. ¿El socio lo devuelve?\n\nLo útil del día: cómo pedirle a una IA que te escriba un reclamo para devolver algo, sin enredos. 1) Dale los datos de verdad: qué compraste, cuándo, el número del pedido y qué falló. 2) Dile qué quieres exactamente (cambio o devolución del dinero) y pídele un mensaje corto y amable, con una sola petición clara. 3) Antes de enviarlo, revisa fechas y datos, y guarda la factura y las fotos.\n\n¿Alguna vez quisiste devolver un regalo y te dio pena? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "El Verdugo intentó devolver a Chelios con la garantía vencida… y el socio escribió \"motivo: ninguno, se queda\" 📦💛 Truco del día: para un reclamo con IA, dale los datos reales y pide UNA sola petición clara 👇 ¿Qué regalo devolverías tú? Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "Mi IA abrió una ventanilla de devoluciones el 26 de diciembre… y la fila llegó hasta el baño 🎁🚽",
+   "El Verdugo quiere devolver a mi IA… con la garantía vencida 📦😱",
+   "¿El socio devuelve a Chelios? 💛 y cómo escribir un reclamo con IA 💡"
+  ],
+  "hashtags": [
+   "#humor",
+   "#inteligenciaartificial",
+   "#IA",
+   "#comedia",
+   "#animacion",
+   "#navidad",
+   "#fabricadechelios"
+  ],
+  "miniatura_1": "QUIEREN DEVOLVER A MI IA",
+  "miniatura_2": "LA DEVOLUCIÓN DE REGALOS"
+ }
+}
