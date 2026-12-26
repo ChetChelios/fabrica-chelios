@@ -1,0 +1,100 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-038",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 38",
+  "titulo": "No le cortes el <i>pelo</i> a Lucía",
+  "subtitulo": "(y 4 datos más de GTA 6)",
+  "portada": "OJO",
+  "intro": {
+    "texto": "¿Le vas a cambiar el pelo a Lucía? Espera. Cinco datos de GTA seis, sin spoilers. Ojo con el uno.",
+    "tts": "¿Le vas a cambiar el pelo a Lucía? Espera. Cinco datos de Yitiéi seis, sin spoilers. Ojo con el uno."
+  },
+  "items": [
+    {
+      "etiqueta": "el peinado",
+      "estilo": "synth",
+      "texto": "Uno, truco: en la peluquería del capítulo dos, cámbiale solo el color del pelo a Lucía. Si le cambias el corte, su peinado original no vuelve: ninguna peluquería lo tiene.",
+      "tts": "Uno, truco: en la peluquería del capítulo dos, cámbiale solo el color del pelo a Lucía. Si le cambias el corte, su peinado original no vuelve: ninguna peluquería lo tiene.",
+      "card": {
+        "grande": "SOLO COLOR",
+        "linea": "EL CORTE ORIGINAL NO VUELVE",
+        "nota": "Game Rant · 24 dic"
+      }
+    },
+    {
+      "etiqueta": "Rockstar",
+      "estilo": "neon",
+      "texto": "Dos: Rob Nelson, codirector de Rockstar North, dijo que su detalle favorito es tirarle caca de perro a la gente. Y si te atacan, la recoges y la vuelves a usar.",
+      "tts": "Dos: Rob Nélson, codirector de Rockstar Nort, dijo que su detalle favorito es tirarle caca de perro a la gente. Y si te atacan, la recoges y la vuelves a usar.",
+      "card": {
+        "filas": [
+          {"texto": "LA CACA", "color": "#45E3FF"},
+          {"texto": "SE LANZA", "color": "#FF4FD8"},
+          {"texto": "SE RECOGE", "color": "#5BE75B"}
+        ],
+        "nota": "GamesRadar · VGC · 24 dic"
+      }
+    },
+    {
+      "etiqueta": "los archivos",
+      "estilo": "synth",
+      "texto": "Tres: un dataminer encontró en los archivos cientos de vehículos que no están en el juego, como el Cheetah, el T20 y el Hydra. Rockstar no ha dicho nada.",
+      "tts": "Tres: un dataminer encontró en los archivos cientos de vehículos que no están en el juego, como el Chíta, el Teveinte y el Jáidra. Rockstar no ha dicho nada.",
+      "card": {
+        "grande": "CIENTOS",
+        "linea": "DE VEHÍCULOS SIN USAR",
+        "nota": "GTAIntel · 24 dic"
+      }
+    },
+    {
+      "etiqueta": "Año Nuevo",
+      "estilo": "neon",
+      "texto": "Cuatro, para Año Nuevo: solo con entrar a GTA Online te regalan veinte cohetes de fuegos artificiales y un gorro de reno. Va hasta el seis de enero.",
+      "tts": "Cuatro, para Año Nuevo: solo con entrar a Yitiéi Onlain te regalan veinte cohetes de fuegos artificiales y un gorro de reno. Va hasta el seis de enero.",
+      "card": {
+        "filas": [
+          {"texto": "20 COHETES", "color": "#45E3FF"},
+          {"texto": "GORRO RENO", "color": "#FF4FD8"},
+          {"texto": "HASTA 6 ENE", "color": "#5BE75B"}
+        ],
+        "nota": "TheClick · GTA Boom · 17-18 dic"
+      }
+    },
+    {
+      "etiqueta": "ventas",
+      "estilo": "synth",
+      "texto": "Y cinco: GTA seis sigue número uno en ventas físicas del Reino Unido en la última semana completa antes de Navidad. Seis del top diez son de Nintendo.",
+      "tts": "Y cinco: Yitiéi seis sigue número uno en ventas físicas del Reino Unido en la última semana completa antes de Navidad. Seis del top diez son de Nintendo.",
+      "card": {
+        "grande": "N.º 1",
+        "linea": "REINO UNIDO · ANTES DE NAVIDAD",
+        "nota": "GfK · Nintendo Life · 21 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Ya le cambiaste el pelo a Lucía? Comenta GTA y sígueme.",
+    "tts": "¿Ya le cambiaste el pelo a Lucía? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "El peinado predeterminado de Lucía (largo y ondulado, el del material promocional) no se vende en ninguna peluquería de Leonida; en la misión New Look del capítulo 2 (Pearl House Hair Salon) se conserva cambiando solo el color del pelo en vez del corte; si ya se perdió, lo más parecido es 90s Beachy Waves (Barnacle Beauties, Key Lento): Game Rant (24 dic 2026, vía OpenCritic); VGTimes (25 dic 2026), que cita a GTA6Tracker (22 dic)",
+    "Rob Nelson, codirector de Rockstar North, en entrevista con VGC: su detalle pequeño favorito de GTA 6 es poder lanzar caca de perro a los peatones; si responden, se puede recoger y usar en la pelea (lo dio a South Park para su episodio): GamesRadar+ (24 dic 2026); VGTimes (24 dic 2026)",
+    "El dataminer Wildbrick142 encontró en los archivos de GTA VI un listado con cientos de modelos de vehículos que no están en el juego final (p. ej. Cheetah, T20, Jester, Buzzard, Hydra, Hunter); Rockstar no lo ha confirmado ni comentado: GTAIntel (24 dic 2026); VGTimes (24 dic 2026)",
+    "GTA Online (GTA V), evento navideño del 17 dic 2026 al 6 ene 2027: regalos por iniciar sesión, entre ellos 20 cohetes de fuegos artificiales y el gorro de reno marrón (Brown Festive Reindeer Hat), además de chaqueta y pantalón Champagne Pop: TheClick (17 dic 2026); GTA Boom (18 dic 2026)",
+    "Lista de ventas físicas del Reino Unido (GfK) de la última semana completa antes de Navidad: GTA 6 n.º 1 por segunda semana seguida; 6 de los 10 primeros son de Nintendo: rec0ded88 (21 dic 2026); Nintendo Life (dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "NO le cortes el pelo a Lucía en GTA 6 ✂️ + el detalle favorito de Rockstar (5 datos de hoy) #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (26 dic 2026). Sin spoilers de la historia. 1) Truco: en la peluquería del capítulo 2, cámbiale solo el color del pelo a Lucía; si le cambias el corte, su peinado original no vuelve porque ninguna peluquería lo tiene (lo más parecido: 90s Beachy Waves). 2) Rob Nelson, codirector de Rockstar North, contó a VGC que su detalle favorito es poder tirarle caca de perro a la gente, y que si te atacan la puedes recoger y volver a usar. 3) Un dataminer encontró en los archivos cientos de vehículos que no están en el juego (Cheetah, T20, Hydra…); Rockstar no ha dicho nada. 4) En GTA Online, solo con entrar te regalan 20 cohetes de fuegos artificiales y un gorro de reno; el evento va hasta el 6 de enero. 5) GTA 6 sigue n.º 1 en ventas físicas del Reino Unido en la última semana completa antes de Navidad, con seis juegos de Nintendo en el top 10.\n\n¿Ya le cambiaste el pelo a Lucía? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "✂️ ¿Ya le cambiaste el pelo a Lucía? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮",
+    "tiktok": "NO le cambies el corte a Lucía en GTA 6 ✂️: su peinado original no vuelve. Además: el detalle favorito del jefe de Rockstar North (caca de perro 💩), cientos de vehículos escondidos en los archivos, 20 cohetes gratis en GTA Online para Año Nuevo y GTA 6 sigue n.º 1 en Reino Unido. Sin spoilers.",
+    "hashtags": ["#GTA6", "#GTAVI", "#GTAOnline", "#gaming", "#noticiasgamer", "#fabricadechelios"]
+  }
+}
