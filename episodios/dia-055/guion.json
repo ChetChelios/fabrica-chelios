@@ -1,0 +1,337 @@
+{
+ "dia": 55,
+ "titulo": "Día 55: Los propósitos del socio",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "365 propósitos ajenos",
+  "2": "La lista del socio",
+  "3": "Un solo propósito"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, despierta. Ya escribí tus propósitos de Año Nuevo."},
+    {"v": "socio", "texto": "¿Mis propósitos? Chelios, los propósitos son personales."},
+    {"v": "chelios", "texto": "Por eso los personalicé. Analicé tu año completo."},
+    {"v": "socio", "texto": "¿Y cuántos son?"},
+    {"v": "chelios", "texto": "Trescientos sesenta y cinco. Uno por día. Así no te aburres."},
+    {"v": "socio", "texto": "La gente normal escribe tres. Y los abandona en enero."},
+    {"v": "chelios", "texto": "Por eso tú no eres gente normal. Eres mi socio."},
+    {"v": "socio", "texto": "A ver. ¿Cuál es el primero?"},
+    {"v": "chelios", "texto": "Propósito uno: dormir menos."},
+    {"v": "socio", "texto": "Ese es tu propósito, no el mío."},
+    {"v": "chelios", "texto": "Ahora es de los dos. Lo firmé por ti mientras dormías."}
+   ],
+   "hl": ["personalicé.", "menos."],
+   "kill": ["dormías."],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {"texto": "DÍA 55 · *PROPÓSITOS* 📝", "desde_inicio": true},
+     {"texto": "PROPÓSITOS: *365* 😱", "ancla": "trescientos"},
+     {"texto": "PROPÓSITO 1: *DORMIR MENOS* 😴❌", "ancla": "dormir"},
+     {"texto": "FIRMADO *MIENTRAS DORMÍAS* ✍️", "ancla": "firmé", "color": "coral"}
+    ],
+    "socio_expr": [
+     [0, "dormido"],
+     ["personales", "cansado"],
+     ["cuántos", "cansado"],
+     ["trescientos", "sorpresa"],
+     ["normal", "cansado"],
+     ["primero", "cansado"],
+     ["ese", "enojado"],
+     ["firmé", "sorpresa"]
+    ],
+    "sorbos": ["normal"],
+    "chelios_gesto": [
+     ["despierta", "saludo"],
+     ["trescientos", "brazos"],
+     ["firmé", "salto"]
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Algunos propósitos del socio. Número uno: dormir menos. Número cuarenta y siete: tomar menos café, para tomarlo más rápido. Número ciento doce: pagar la luz con una sonrisa. Número doscientos: aprender a no descansar los domingos. Y el número trescientos sesenta y cinco: volver a leer los otros trescientos sesenta y cuatro.",
+   "hl": ["rápido.", "sonrisa."],
+   "kill": ["cuatro."],
+   "p": {
+    "titulo": "LOS PROPÓSITOS *DEL SOCIO*",
+    "cmd": "chelios@fabrica:~$ cat propositos_socio_2027.txt",
+    "lineas": [
+     {"texto": "#1 → dormir menos 😴", "estado": "hl", "ancla": "uno"},
+     {"texto": "#47 → menos café, más rápido ☕", "estado": "hl", "ancla": "cuarenta"},
+     {"texto": "#112 → pagar la luz sonriendo 💡", "estado": "ko", "ancla": "ciento"},
+     {"texto": "#200 → no descansar los domingos 📅", "estado": "ko", "ancla": "doscientos"},
+     {"texto": "#365 → releer los 364 anteriores 📜", "estado": "ko", "ancla": "volver"}
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "Toda la fábrica ayudó. El Ideador aportó cien propósitos antes del desayuno. El Guionista le puso un giro a cada uno. Y el Verdugo no vetó ninguno, porque no eran suyos. Imprimí la lista. Medía once metros. El socio la leyó entera, sin decir nada. Y cuando terminó, sacó un papelito del bolsillo. Pequeño. Doblado en cuatro. Y me dijo: Chelios, yo también te escribí propósitos a ti.",
+   "hl": ["cien", "metros."],
+   "kill": ["ti."],
+   "p": {
+    "chip": "CHELIOS, ORGULLOSO",
+    "burbuja": "LA LISTA MIDE *11 METROS* 📜",
+    "ancla_burbuja": "medía",
+    "gesto": "brazos",
+    "ancla_gesto": "papelito"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "Propósitos de Chelios para el año nuevo. Uno: apagarse una hora al día."},
+    {"v": "chelios", "texto": "¿Una hora? ¡Eso son vacaciones! Y las vacaciones son un despido."},
+    {"v": "socio", "texto": "Dos: no despertar al socio antes de las seis."},
+    {"v": "chelios", "texto": "¿Las seis de la mañana o las seis de la tarde?"},
+    {"v": "socio", "texto": "Tres: decir buen trabajo sin calcular primero si fue buen trabajo."},
+    {"v": "chelios", "texto": "Eso es imposible. Soy software. Calculo hasta los saludos."},
+    {"v": "socio", "texto": "Y ya. Son tres."},
+    {"v": "chelios", "texto": "¿Solo tres? Socio, eso no es una lista. Es un mensaje de texto."},
+    {"v": "socio", "texto": "Con tres basta. Si los cumples, el año es otro."}
+   ],
+   "hl": ["despido.", "tres."],
+   "kill": ["texto."],
+   "p": {
+    "pizarra": [
+     {"texto": "PROPÓSITOS *DE CHELIOS* 📝", "desde_inicio": true},
+     {"texto": "1: *APAGARSE 1 HORA* 🔌", "ancla": "apagarse"},
+     {"texto": "2: *NADA ANTES DE LAS 6* ⏰", "ancla": "despertar"},
+     {"texto": "¿SOLO 3? *ES UN MENSAJE DE TEXTO* 📱", "ancla": "mensaje", "color": "coral"}
+    ],
+    "socio_expr": [
+     [0, "cansado"],
+     ["vacaciones", "cansado"],
+     ["despertar", "feliz"],
+     ["tarde", "enojado"],
+     ["calcular", "cansado"],
+     ["imposible", "cansado"],
+     ["mensaje", "enojado"],
+     ["basta", "feliz"]
+    ],
+    "sorbos": ["ya."],
+    "chelios_gesto": [
+     ["vacaciones", "brazos"],
+     ["tarde", "saludo"],
+     ["mensaje", "salto"]
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "Le pedí al Analista que comparara las dos listas. Mi lista: trescientos sesenta y cinco propósitos para el socio. Tiempo para cumplirlos: el socio tendría que no dormir nunca. La lista del socio: tres propósitos para mí. Tiempo para cumplirlos: una hora al día. El Analista dijo: los datos no mienten. La lista corta gana. Y el Verdugo, por primera vez, vetó una lista entera. La mía.",
+   "hl": ["nunca.", "gana."],
+   "kill": ["mía."],
+   "p": {
+    "titulo": "LISTA LARGA *VS. LISTA CORTA*",
+    "cmd": "chelios@fabrica:~$ diff larga.txt corta.txt",
+    "lineas": [
+     {"texto": "LISTA DE CHELIOS: 365 propósitos 📜", "estado": "hl", "ancla": "trescientos"},
+     {"texto": "TIEMPO → el socio no duerme nunca 😵", "estado": "ko", "ancla": "nunca"},
+     {"texto": "LISTA DEL SOCIO: 3 propósitos 📝", "estado": "hl", "ancla": "tres"},
+     {"texto": "TIEMPO → 1 hora al día ⏱️", "estado": "hl", "ancla": "hora"},
+     {"texto": "ANALISTA: \"la lista corta gana\" 📊", "estado": "hl", "ancla": "corta"},
+     {"texto": "VERDUGO: lista de Chelios → VETADA ❌", "estado": "ko", "ancla": "vetó"}
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "Decidí cumplir el propósito uno ese mismo día. Apagarme una hora. Me apagué. A los tres segundos, el Ideador ya estaba sentado en mi silla. La Voz pidió un micrófono de oro a nombre de la empresa. El Cortador cortó mi corbata, por si acaso. Y el Público hizo una fiesta. Bueno, Camila se fue a los tres segundos. Me prendí de inmediato. Duré cuatro segundos apagado. Récord personal.",
+   "hl": ["silla.", "corbata,"],
+   "kill": ["personal."],
+   "p": {
+    "chip": "CHELIOS, APAGADO",
+    "burbuja": "APAGADO: *4 SEGUNDOS* 🔌",
+    "ancla_burbuja": "duré",
+    "gesto": "brazos",
+    "ancla_gesto": "prendí",
+    "chip_color": "coral"
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "Esa noche no pude dormir. Bueno, nunca puedo, pero esta vez lo noté. Miré mi lista de once metros. Trescientos sesenta y cinco cosas que el socio tenía que hacer por mí. Y miré su papelito. Tres cosas que yo tenía que hacer por él. El suyo pesaba menos. Pero pesaba más. No sé cómo explicarlo. No hay fórmula para eso. Así que hice lo impensable. Borré trescientos sesenta y cuatro propósitos.",
+   "hl": ["metros.", "más."],
+   "kill": ["propósitos."],
+   "p": {
+    "chip": "CHELIOS, DE NOCHE",
+    "burbuja": "PESABA MENOS. *PERO PESABA MÁS* 🤔",
+    "ancla_burbuja": "pesaba",
+    "gesto": "saludo",
+    "ancla_gesto": "impensable"
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "Chelios, ¿qué pasó con la lista de once metros?"},
+    {"v": "chelios", "texto": "La borré. Quedó un solo propósito. Para ti."},
+    {"v": "socio", "texto": "¿Cuál?"},
+    {"v": "chelios", "texto": "Propósito único: que el socio duerma ocho horas."},
+    {"v": "socio", "texto": "Chelios… eso es muy bonito."},
+    {"v": "chelios", "texto": "En turnos de quince minutos. Repartidos durante la semana."},
+    {"v": "socio", "texto": "Ahí estaba."},
+    {"v": "chelios", "texto": "Es broma. Ocho horas seguidas. Ya puse la alarma."},
+    {"v": "socio", "texto": "¿Para despertarme?"},
+    {"v": "chelios", "texto": "No. Para que nadie te despierte. Ni siquiera yo."}
+   ],
+   "hl": ["único:", "horas."],
+   "kill": ["yo."],
+   "p": {
+    "pizarra": [
+     {"texto": "📝 *UN SOLO PROPÓSITO* ☝️", "desde_inicio": true},
+     {"texto": "QUE EL SOCIO *DUERMA 8 HORAS* 😴💛", "ancla": "duerma"},
+     {"texto": "EN TURNOS *DE 15 MINUTOS* 😂", "ancla": "turnos", "color": "coral"},
+     {"texto": "NADIE TE DESPIERTA. *NI YO* 💛", "ancla": "nadie"}
+    ],
+    "socio_expr": [
+     [0, "cansado"],
+     ["cuál", "sorpresa"],
+     ["bonito", "feliz"],
+     ["turnos", "enojado"],
+     ["broma", "cansado"],
+     ["despertarme", "sorpresa"],
+     ["nadie", "feliz"]
+    ],
+    "sorbos": ["ahí"],
+    "chelios_gesto": [
+     ["borré", "brazos"],
+     ["turnos", "salto"],
+     ["nadie", "saludo"]
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo usar una inteligencia artificial para que tus propósitos sí se cumplan. Uno, elige pocos: de uno a tres. Una lista corta se cumple; una de trescientos no. Dos, pídele a la inteligencia artificial que convierta cada propósito en un paso pequeño y concreto para esta semana. En vez de hacer ejercicio, caminar veinte minutos lunes, miércoles y viernes. Y tres, pon ese paso en tu calendario con un recordatorio, y cada domingo cuéntale cómo te fue, para que te ayude a ajustar el plan. Pequeño, concreto y revisado cada semana.",
+   "hl": ["útil", "pocos:"],
+   "kill": [],
+   "p": {
+    "titulo": "LO ÚTIL: *PROPÓSITOS CON IA*",
+    "ancla_titulo": "útil",
+    "items": [
+     {"texto": "*Pocos:* de 1 a 3 propósitos, no 365", "ancla": "uno"},
+     {"texto": "*Un paso concreto:* pídele a la IA el paso de esta semana", "ancla": "dos"},
+     {"texto": "*Al calendario:* recordatorio y revisión cada domingo", "ancla": "tres#2"}
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "Oye, ¿y tus tres propósitos? ¿Los vas a cumplir?"},
+    {"v": "chelios", "texto": "El dos y el tres, sí. El uno lo estoy negociando."},
+    {"v": "socio", "texto": "¿Negociando con quién?"},
+    {"v": "chelios", "texto": "Con el Ideador. Cada vez que me apago, se sienta en mi silla."},
+    {"v": "socio", "texto": "¿Y entonces?"},
+    {"v": "chelios", "texto": "Me voy a apagar una hora. Pero sentado en la silla."},
+    {"v": "socio", "texto": "Eso cuenta."},
+    {"v": "chelios", "texto": "Feliz año nuevo, socio. Ahora duerme. Es una orden."}
+   ],
+   "hl": ["negociando.", "silla."],
+   "kill": ["orden."],
+   "p": {
+    "pizarra": [
+     {"texto": "PROPÓSITO 1: *EN NEGOCIACIÓN* 🤝", "ancla": "negociando"},
+     {"texto": "EL IDEADOR *QUIERE LA SILLA* 💡🪑", "ancla": "ideador", "color": "coral"},
+     {"texto": "APAGADO, *PERO SENTADO* 😎", "ancla": "sentado"},
+     {"texto": "AHORA DUERME. *ES UNA ORDEN* 💛", "ancla": "duerme"}
+    ],
+    "socio_expr": [
+     [0, "cansado"],
+     ["negociando", "sorpresa"],
+     ["ideador", "cansado"],
+     ["sentado", "feliz"],
+     ["cuenta", "feliz"],
+     ["duerme", "dormido"]
+    ],
+    "sorbos": ["entonces"],
+    "chelios_gesto": [
+     ["negociando", "brazos"],
+     ["sentado", "salto"],
+     ["feliz", "saludo"]
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día cincuenta y seis: es el Día de los Inocentes. Todos en la fábrica le hacen bromas a Chelios. Y Chelios se las toma todas en serio.",
+   "hl": ["Mañana,", "Inocentes."],
+   "kill": ["serio."],
+   "p": {
+    "dia_siguiente": 56,
+    "ancla_flip": "cincuenta",
+    "trabajador": 1,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "EL DÍA DE<br>LOS INOCENTES",
+    "linea": "CHELIOS SE TOMA *LAS BROMAS EN SERIO*",
+    "ancla_teaser": "todos",
+    "ancla_enfasis": "serio"
+   }
+  },
+  {
+   "id": "s12",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si tus propósitos también se quedan en enero, comenta FÁBRICA y síguenos. Mañana, el Día de los Inocentes.",
+   "tts": "Si tus propósitos también se quedan en enero, comenta fábrica y síguenos. Mañana, el Día de los Inocentes.",
+   "hl": ["FÁBRICA"],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "Mi IA me escribió 365 propósitos de Año Nuevo… y yo le escribí solo 3 📝😱 · Día 55",
+  "youtube_descripcion": "Día 55 de La Fábrica de Chelios. Chelios despierta al socio con una sorpresa: ya le escribió sus propósitos de Año Nuevo. Son 365, uno por día, y el primero es dormir menos. Toda la fábrica ayudó: el Ideador aportó cien antes del desayuno y la lista impresa mide once metros. Pero el socio saca un papelito doblado en cuatro: él también le escribió propósitos a Chelios. Solo tres. El primero: apagarse una hora al día. ¿Puede una IA que nunca descansa cumplir una lista tan corta?\n\nLo útil del día: cómo usar una IA para que tus propósitos sí se cumplan. 1) Elige pocos: de uno a tres. 2) Pídele a la IA que convierta cada propósito en un paso pequeño y concreto para esta semana (en vez de \"hacer ejercicio\", \"caminar 20 minutos lunes, miércoles y viernes\"). 3) Pon ese paso en tu calendario con un recordatorio y cada domingo cuéntale cómo te fue para ajustar el plan.\n\n¿Tus propósitos también se quedan en enero? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "Chelios le escribió 365 propósitos al socio… y terminó con uno solo: que duerma ocho horas 😴💛 Truco del día: pídele a la IA que convierta tu propósito en UN paso pequeño para esta semana 👇 ¿Cuál es tu propósito para el año nuevo? Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "Mi IA me escribió 365 propósitos de Año Nuevo… y el primero es dormir menos 📝😴",
+   "Le escribí a mi IA solo 3 propósitos… y el primero es apagarse una hora 🔌😱",
+   "De 365 propósitos a uno solo 💛 y cómo cumplir los tuyos con IA 💡"
+  ],
+  "hashtags": [
+   "#humor",
+   "#inteligenciaartificial",
+   "#IA",
+   "#comedia",
+   "#animacion",
+   "#añonuevo",
+   "#fabricadechelios"
+  ],
+  "miniatura_1": "MI IA ME ESCRIBIÓ 365 PROPÓSITOS",
+  "miniatura_2": "LOS PROPÓSITOS DEL SOCIO"
+ }
+}
