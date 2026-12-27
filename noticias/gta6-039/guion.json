@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-039",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 39",
+  "titulo": "La carta de los <i>médicos</i>",
+  "subtitulo": "(y 4 datos más de GTA 6)",
+  "portada": "CARTA",
+  "intro": {
+    "texto": "Treinta y ocho mil médicos le escribieron a Rockstar. Cinco datos de GTA seis, sin spoilers. Ojo con el uno.",
+    "tts": "Treinta y ocho mil médicos le escribieron a Rockstar. Cinco datos de Yitiéi seis, sin spoilers. Ojo con el uno."
+  },
+  "items": [
+    {
+      "etiqueta": "la carta",
+      "estilo": "synth",
+      "texto": "Uno: el Colegio Americano de Médicos de Urgencias, con treinta y ocho mil miembros, le pidió por carta a Rockstar que los hospitales de GTA seis sean zonas sin violencia. Rockstar no ha respondido.",
+      "tts": "Uno: el Colegio Americano de Médicos de Urgencias, con treinta y ocho mil miembros, le pidió por carta a Rockstar que los hospitales de Yitiéi seis sean zonas sin violencia. Rockstar no ha respondido.",
+      "card": {
+        "grande": "38.000",
+        "linea": "MÉDICOS · HOSPITALES SIN VIOLENCIA",
+        "nota": "ACEP · GTA Boom · LADbible · 27 dic"
+      }
+    },
+    {
+      "etiqueta": "la viñeta",
+      "estilo": "neon",
+      "texto": "Dos: ¿te molestan los bordes oscuros de la pantalla? Un dataminer encontró en los archivos una opción escondida para suavizar la viñeta. Rockstar no la ha activado ni la ha confirmado.",
+      "tts": "Dos: ¿te molestan los bordes oscuros de la pantalla? Un dataminer encontró en los archivos una opción escondida para suavizar la viñeta. Rockstar no la ha activado ni la ha confirmado.",
+      "card": {
+        "filas": [
+          {
+            "texto": "OPCIÓN OCULTA",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "MENOS VIÑETA",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "SIN CONFIRMAR",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Tex2 en X · GTA Boom · 26-27 dic"
+      }
+    },
+    {
+      "etiqueta": "la descarga",
+      "estilo": "synth",
+      "texto": "Tres: Akamai, la red que repartió el juego, dice que entregó casi dos exabytes de GTA seis hasta el día del lanzamiento. Eso son más de un millón novecientos mil terabytes.",
+      "tts": "Tres: Ákamai, la red que repartió el juego, dice que entregó casi dos exabaits de Yitiéi seis hasta el día del lanzamiento. Eso son más de un millón novecientos mil terabaits.",
+      "card": {
+        "grande": "2 EB",
+        "linea": "DESCARGADOS EN 10 DÍAS",
+        "nota": "Akamai · 22 dic · GGRecon · 25 dic"
+      }
+    },
+    {
+      "etiqueta": "Jacqueline",
+      "estilo": "neon",
+      "texto": "Cuatro: Jacqueline, una abuela francesa de ochenta y dos años, pidió una consola en la radio para jugar GTA seis. Microsoft le mandó una Xbox con el juego instalado y tres controles más.",
+      "tts": "Cuatro: Yaclín, una abuela francesa de ochenta y dos años, pidió una consola en la radio para jugar Yitiéi seis. Maicrosoft le mandó una Equisbox con el juego instalado y tres controles más.",
+      "card": {
+        "filas": [
+          {
+            "texto": "82 AÑOS",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "XBOX NUEVA",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "GTA 6 LISTO",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "GTAIntel · 25 dic"
+      }
+    },
+    {
+      "etiqueta": "pizza",
+      "estilo": "synth",
+      "texto": "Y cinco: en GTA Online, los repartos de pizza dan cinco veces más dinero y experiencia. Va hasta el treinta de diciembre.",
+      "tts": "Y cinco: en Yitiéi Onlain, los repartos de pizza dan cinco veces más dinero y experiencia. Va hasta el treinta de diciembre.",
+      "card": {
+        "grande": "x5",
+        "linea": "PIZZA EN GTA ONLINE · HASTA 30 DIC",
+        "nota": "Power Up Gaming · 23 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Hospitales sin violencia en GTA seis, sí o no? Comenta GTA y sígueme.",
+    "tts": "¿Hospitales sin violencia en Yitiéi seis, sí o no? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "El American College of Emergency Physicians (ACEP), con 38.000 miembros, envió una carta firmada por su presidente, el Dr. Ryan A. Stanton, a Sam Houser (Rockstar Games) pidiendo quitar misiones que fomenten la violencia en hospitales o contra personal de salud, declarar los hospitales entornos protegidos sin violencia y reconocer públicamente la violencia laboral contra trabajadores de la salud; carta fechada el 15 dic; Rockstar no ha respondido públicamente: GTA Boom (27 dic 2026); LADbible (27 dic 2026)",
+    "El dataminer Tex2 publicó en X que en uno de los últimos parches se añadió a los archivos de GTA 6 una opción oculta 'Reduce Vignetting' ('Softens camera vignetting effects applied to the screen'), no visible en el menú y que podría activarse desde el servidor; Rockstar no la ha anunciado ni confirmado: Tex2 en X (26 dic 2026); GTA Boom (27 dic 2026)",
+    "Akamai entregó más de 1.990 petabytes (casi 2 exabytes) de descargas de GTA VI a PS5 y Xbox entre el 9 y el 19 de noviembre de 2026, con un pico de unos 65 Tbps: blog de Akamai (Pavel Despot, 22 dic 2026); GGRecon (25 dic 2026)",
+    "Jacqueline, de 82 años, residente de Domitys en Serris (Francia), pidió una consola en la radio ICI Paris Île-de-France para jugar GTA VI; Microsoft le envió el 23 dic una Xbox con GTA VI preinstalado, tres controles adicionales y unos auriculares: GTAIntel (25 dic 2026)",
+    "GTA Online (GTA V), semana del 24 al 30 dic 2026: 5x GTA$ y RP en repartos de pizza (Pizza Deliveries): Power Up Gaming (23 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "38.000 médicos le escriben a Rockstar por GTA 6 🏥 + la viñeta oculta (5 datos) #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (27 dic 2026). Sin spoilers de la historia. 1) El Colegio Americano de Médicos de Urgencias (ACEP), con 38.000 miembros, le pidió por carta a Rockstar que los hospitales de GTA 6 sean zonas sin violencia; Rockstar no ha respondido. 2) Un dataminer (Tex2) encontró en los archivos una opción oculta para suavizar la viñeta (los bordes oscuros de la pantalla); Rockstar no la ha activado ni confirmado. 3) Akamai dice que entregó casi 2 exabytes (más de 1.990 petabytes) de descargas de GTA 6 del 9 al 19 de noviembre. 4) Jacqueline, una abuela francesa de 82 años, pidió una consola en la radio y Microsoft le mandó una Xbox con GTA 6 instalado y tres controles más. 5) En GTA Online, los repartos de pizza dan 5 veces más dinero y RP hasta el 30 de diciembre.\n\n¿Hospitales sin violencia en GTA 6, sí o no? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "🏥 ¿Hospitales sin violencia en GTA 6, sí o no? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮",
+    "tiktok": "38.000 médicos de urgencias le piden a Rockstar hospitales sin violencia en GTA 6 🏥. Además: una opción oculta para suavizar la viñeta, casi 2 exabytes descargados, la abuela de 82 años que recibió una Xbox y pizza x5 en GTA Online hasta el 30 de diciembre 🍕. Sin spoilers.",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#GTAOnline",
+      "#gaming",
+      "#noticiasgamer",
+      "#fabricadechelios"
+    ]
+  }
+}
