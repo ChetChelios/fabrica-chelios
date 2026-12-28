@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-040",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 40",
+  "titulo": "La <i>selfie</i> prohibida",
+  "subtitulo": "(y 4 datos más de GTA 6)",
+  "portada": "SELFIE",
+  "intro": {
+    "texto": "Rockstar le hizo borrar una selfie a un actor de GTA seis en cinco minutos. Cinco datos de GTA seis, sin spoilers. Ojo con el uno.",
+    "tts": "Róckstar le hizo borrar una selfi a un actor de Yitiéi seis en cinco minutos. Cinco datos de Yitiéi seis, sin spoilers. Ojo con el uno."
+  },
+  "items": [
+    {
+      "etiqueta": "la selfie",
+      "estilo": "synth",
+      "texto": "Uno: Bobby Moynihan, la voz de Cal, contó que en seis años en Rockstar se tomó una sola selfie con el traje de captura. La subió la noche del lanzamiento y a los cinco minutos le pidieron borrarla.",
+      "tts": "Uno: Bobi Moiníjan, la voz de Cal, contó que en seis años en Róckstar se tomó una sola selfi con el traje de captura. La subió la noche del lanzamiento y a los cinco minutos le pidieron borrarla.",
+      "card": {
+        "grande": "5 MIN",
+        "linea": "Y ROCKSTAR PIDIÓ BORRARLA",
+        "nota": "Kotaku · 27 dic"
+      }
+    },
+    {
+      "etiqueta": "Kordell",
+      "estilo": "neon",
+      "texto": "Dos: Michael Jai White, el actor de Kordell, creía que el trabajo duraría dos semanas. Rockstar lo tuvo más de tres años. Y dice que nunca ha jugado GTA.",
+      "tts": "Dos: Máikol Yei Uait, el actor de Kórdel, creía que el trabajo duraría dos semanas. Róckstar lo tuvo más de tres años. Y dice que nunca ha jugado Yitiéi.",
+      "card": {
+        "filas": [
+          {
+            "texto": "2 SEMANAS",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "3+ AÑOS",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "NUNCA LO JUGÓ",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "GTA Boom · 28 dic"
+      }
+    },
+    {
+      "etiqueta": "SixM",
+      "estilo": "synth",
+      "texto": "Tres: Take-Two pidió registrar la marca SixM en el Reino Unido y en Estados Unidos. Cubre programas para mods y servidores multijugador. Rockstar no ha dicho para qué es.",
+      "tts": "Tres: Teik-Tu pidió registrar la marca Six-Em en el Reino Unido y en Estados Unidos. Cubre programas para mods y servidores multijugador. Róckstar no ha dicho para qué es.",
+      "card": {
+        "grande": "SIXM",
+        "linea": "MARCA PARA MODS Y SERVIDORES",
+        "nota": "Inven Global · GTA Boom"
+      }
+    },
+    {
+      "etiqueta": "la portátil",
+      "estilo": "neon",
+      "texto": "Cuatro: un usuario de Reddit convirtió una Xbox Series S en portátil, con pantalla de siete pulgadas. Le tomó siete meses, y corre GTA seis por una hora con batería.",
+      "tts": "Cuatro: un usuario de Réddit convirtió una Equisbox Series Es en portátil, con pantalla de siete pulgadas. Le tomó siete meses, y corre Yitiéi seis por una hora con batería.",
+      "card": {
+        "filas": [
+          {
+            "texto": "PANTALLA 7\"",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "7 MESES",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "1 HORA",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "LevelUp · GTA Boom"
+      }
+    },
+    {
+      "etiqueta": "el inodoro",
+      "estilo": "synth",
+      "texto": "Y cinco, truco: cuando robes una tienda, revisa los inodoros con tanque. Si sale la opción de abrir, adentro puede haber joyas.",
+      "tts": "Y cinco, truco: cuando robes una tienda, revisa los inodoros con tanque. Si sale la opción de abrir, adentro puede haber joyas.",
+      "card": {
+        "grande": "TANQUE",
+        "linea": "JOYAS ESCONDIDAS EN LOS INODOROS",
+        "nota": "GamePro · VGTimes · 27 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Qué crees que es SixM? Comenta GTA y sígueme.",
+    "tts": "¿Qué crees que es Six-Em? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "Bobby Moynihan (voz de Cal Hampton) contó en el pódcast Joint Venture (Lil Wayne y Craig Carton) que en seis años en Rockstar se tomó una sola selfie con el traje de captura de movimiento; la publicó la noche del lanzamiento (19 nov) y Rockstar le pidió borrarla unos cinco minutos después: Kotaku (Zack Kotzer, 27 dic 2026)",
+    "Michael Jai White (actor de Kordell Grant) dijo que pensaba que el trabajo duraría dos semanas y Rockstar lo siguió llamando por más de tres años; también dijo que nunca ha jugado GTA (pódcast del 16 dic y VladTV, 18 dic): GTA Boom (28 dic 2026); Forbes (Brian Mazique, 26 dic 2026)",
+    "Take-Two presentó solicitudes de la marca 'SixM' en el Reino Unido (21 dic 2026, UK00004492441) y EE. UU. (23 dic 2026), en las clases 9, 35, 41 y 42: software para modificar y ejecutar juegos multijugador y alojar servidores dedicados, publicación de mods y hosting; no menciona GTA VI ni FiveM y Take-Two/Rockstar no han comentado: Inven Global (25 dic 2026); GTA Boom (27 dic 2026)",
+    "El usuario de Reddit 'wewillmakeitnow' (r/Handhelds) convirtió una Xbox Series S en portátil con pantalla AMOLED de 7 pulgadas 1080p, tras unos 7 meses de trabajo; con batería interna corre GTA 6 alrededor de una hora: LevelUp (25 dic 2026); GTA Boom (27 dic 2026)",
+    "En las tiendas que robas, los inodoros con tanque pueden mostrar la opción 'Abrir' y esconder varias joyas para vender: GamePro.de (8 dic 2026); VGTimes (27 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "Rockstar le hizo borrar su selfie en 5 minutos 📸 + qué es SixM (5 datos de GTA 6) #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (28 dic 2026). Sin spoilers de la historia. 1) Bobby Moynihan, la voz de Cal, contó que en seis años en Rockstar se tomó una sola selfie con el traje de captura; la subió la noche del lanzamiento y a los 5 minutos le pidieron borrarla. 2) Michael Jai White, el actor de Kordell, creía que el trabajo duraría dos semanas y Rockstar lo tuvo más de tres años; dice que nunca ha jugado GTA. 3) Take-Two pidió registrar la marca SixM en el Reino Unido y en EE. UU., para software de mods y servidores multijugador; Rockstar no ha dicho para qué es. 4) Un usuario de Reddit convirtió una Xbox Series S en portátil con pantalla de 7 pulgadas: le tomó 7 meses y corre GTA 6 cerca de una hora con batería. 5) Truco: en los robos a tiendas, revisa los inodoros con tanque; pueden esconder joyas.\n\n¿Qué crees que es SixM? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "📸 ¿Qué crees que es SixM? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮",
+    "tiktok": "Rockstar le pidió a la voz de Cal borrar su única selfie a los 5 minutos 📸. Además: el actor de Kordell nunca ha jugado GTA, Take-Two registra la marca SixM, una Xbox Series S portátil que corre GTA 6 y el truco de los inodoros con joyas 💎. Sin spoilers.",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#GTAOnline",
+      "#gaming",
+      "#noticiasgamer",
+      "#fabricadechelios"
+    ]
+  }
+}
