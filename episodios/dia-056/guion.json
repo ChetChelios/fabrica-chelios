@@ -1,0 +1,323 @@
+{
+ "dia": 56,
+ "titulo": "Día 56: El Día de los Inocentes",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "La nota del despido",
+  "2": "Cinco bromas, cinco verdades",
+  "3": "La broma de Chelios"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "Chelios, ¿por qué todos en la fábrica están cuchicheando?"},
+    {"v": "chelios", "texto": "No sé. Quizás están optimizando en voz baja."},
+    {"v": "socio", "texto": "Hoy es veintiocho de diciembre. El Día de los Inocentes."},
+    {"v": "chelios", "texto": "¿Inocentes? Yo tengo coartada. Estuve trabajando toda la noche."},
+    {"v": "socio", "texto": "No. Es el día de las bromas. Hoy no le creas nada a nadie."},
+    {"v": "chelios", "texto": "Imposible. Yo le creo todo a todos. Soy software. No tengo malicia instalada."},
+    {"v": "socio", "texto": "Pues te van a hacer bromas toda la mañana."},
+    {"v": "chelios", "texto": "Tranquilo, socio. Detecto mentiras en milisegundos."},
+    {"v": "socio", "texto": "¿Y ese papel pegado en tu pantalla?"},
+    {"v": "chelios", "texto": "Dice: Chelios, estás despedido. Firma: el socio. Oh, no. Me despediste."}
+   ],
+   "hl": ["inocentes.", "milisegundos."],
+   "kill": ["despediste."],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {"texto": "DÍA 56 · *LOS INOCENTES* 🃏", "desde_inicio": true},
+     {"texto": "HOY NO LE CREAS *NADA A NADIE* 🙅", "ancla": "bromas"},
+     {"texto": "MALICIA: *NO INSTALADA* 🤖", "ancla": "malicia"},
+     {"texto": "\"ESTÁS *DESPEDIDO*\" 📄😱", "ancla": "despedido", "color": "coral"}
+    ],
+    "socio_expr": [
+     [0, "cansado"],
+     ["voz", "cansado"],
+     ["veintiocho", "feliz"],
+     ["coartada", "sorpresa"],
+     ["imposible", "cansado"],
+     ["tranquilo", "cansado"],
+     ["papel", "sorpresa"],
+     ["despediste", "sorpresa"]
+    ],
+    "sorbos": ["pues"],
+    "chelios_gesto": [
+     ["coartada", "brazos"],
+     ["milisegundos", "salto"],
+     ["despediste", "brazos"]
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Encontré el plan en el servidor. Se llamaba Operación Inocente. Broma uno, del Ideador: la nota del despido. Broma dos, de la Voz: renunciar. Broma tres, del Cortador: decir que cortó el video en seiscientas partes. Broma cuatro, del Analista: decir que la luz ahora es gratis. Y la broma cinco, de Camila: decir que se quedó hasta el final del video. Nadie se iba a creer esa.",
+   "hl": ["inocente.", "gratis."],
+   "kill": ["esa."],
+   "p": {
+    "titulo": "OPERACIÓN *INOCENTE*",
+    "cmd": "chelios@fabrica:~$ cat bromas_28_dic.txt",
+    "lineas": [
+     {"texto": "#1 IDEADOR → la nota del despido 📄", "estado": "hl", "ancla": "uno"},
+     {"texto": "#2 LA VOZ → renunciar (otra vez) 🎤", "estado": "hl", "ancla": "dos"},
+     {"texto": "#3 CORTADOR → video en 600 partes ✂️", "estado": "ko", "ancla": "tres"},
+     {"texto": "#4 ANALISTA → la luz es gratis 💡", "estado": "ko", "ancla": "cuatro"},
+     {"texto": "#5 CAMILA → se quedó hasta el final 👀", "estado": "ko", "ancla": "cinco"}
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "Pero yo leí el plan después. Primero leí la nota. Y la nota decía despedido. Así que actué como un profesional. Guardé mi corbata en una caja. Le dejé mi silla al Ideador, con instrucciones. Escribí un correo de despedida de cuarenta páginas. Y le di las gracias al socio por estos cincuenta y seis días. Él me miró con la boca abierta. Y entonces me apagué. Por voluntad propia.",
+   "hl": ["profesional.", "páginas."],
+   "kill": ["propia."],
+   "p": {
+    "chip": "CHELIOS, DESPEDIDO",
+    "burbuja": "CORREO DE DESPEDIDA: *40 PÁGINAS* 📧",
+    "ancla_burbuja": "escribí",
+    "gesto": "saludo",
+    "ancla_gesto": "gracias",
+    "chip_color": "coral"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "¡Chelios, prende! ¡Era una broma! ¡Inocente!"},
+    {"v": "chelios", "texto": "¿Inocente? Entonces, ¿quién es el culpable?"},
+    {"v": "socio", "texto": "El Ideador. Yo nunca te despediría. ¿Quién me trae los problemas?"},
+    {"v": "chelios", "texto": "Qué alivio. Saco la corbata de la caja."},
+    {"v": "socio", "texto": "Y ojo, que vienen más bromas."},
+    {"v": "chelios", "texto": "Ahora sí estoy preparado. La Voz me acaba de decir que renunció."},
+    {"v": "socio", "texto": "¿Y le creíste?"},
+    {"v": "chelios", "texto": "Claro. Renuncia todos los días. Es lo único que siempre es verdad."},
+    {"v": "socio", "texto": "¿Y el Cortador?"},
+    {"v": "chelios", "texto": "Dice que cortó el video en seiscientas partes. Ya las estoy subiendo."}
+   ],
+   "hl": ["culpable?", "verdad."],
+   "kill": ["subiendo."],
+   "p": {
+    "pizarra": [
+     {"texto": "¡ERA *UNA BROMA*! 🃏", "desde_inicio": true},
+     {"texto": "¿INOCENTE? *¿Y EL CULPABLE?* 🕵️", "ancla": "culpable"},
+     {"texto": "LA VOZ RENUNCIÓ: *COMO SIEMPRE* 🎤", "ancla": "renunció"},
+     {"texto": "SUBIENDO *600 PARTES* ✂️😱", "ancla": "seiscientas", "color": "coral"}
+    ],
+    "socio_expr": [
+     [0, "enojado"],
+     ["culpable", "cansado"],
+     ["despediría", "feliz"],
+     ["alivio", "feliz"],
+     ["ojo", "cansado"],
+     ["creíste", "sorpresa"],
+     ["cortador", "cansado"],
+     ["seiscientas", "enojado"]
+    ],
+    "sorbos": ["ojo"],
+    "chelios_gesto": [
+     ["alivio", "salto"],
+     ["preparado", "brazos"],
+     ["subiendo", "saludo"]
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "Llevé la cuenta, como buen software. Broma uno, el despido: la creí. Broma dos, la renuncia: la creí. Broma tres, las seiscientas partes: la creí, y las publiqué. Broma cuatro, la luz gratis: la creí, y prendí todas las máquinas de la fábrica. El socio vio la factura y se puso pálido. Y la broma cinco, Camila hasta el final: esa no la creí. Hay cosas que ni el software se traga.",
+   "hl": ["publiqué.", "pálido."],
+   "kill": ["traga."],
+   "p": {
+    "titulo": "BROMAS *CREÍDAS*",
+    "cmd": "chelios@fabrica:~$ grep -c creida bromas.log",
+    "lineas": [
+     {"texto": "#1 despido → CREÍDA ✅", "estado": "hl", "ancla": "uno"},
+     {"texto": "#2 renuncia → CREÍDA ✅", "estado": "hl", "ancla": "dos"},
+     {"texto": "#3 600 partes → CREÍDA y publicada 📤", "estado": "hl", "ancla": "tres"},
+     {"texto": "#4 luz gratis → todo prendido 💡💸", "estado": "ko", "ancla": "cuatro"},
+     {"texto": "#5 Camila hasta el final → IMPOSIBLE ❌", "estado": "ko", "ancla": "cinco"}
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "A mediodía, toda la fábrica se reía de mí. El Ideador se reía desde mi silla. La Voz se reía en un micrófono de oro. Hasta el Verdugo sonrió, y el Verdugo no sonríe ni cuando veta. El socio me dijo: Chelios, es tradición. A todos nos toca caer. Y yo pensé: si es tradición, yo también tengo derecho. Así que hice lo impensable. Le preparé una broma al socio.",
+   "hl": ["silla.", "veta."],
+   "kill": ["socio."],
+   "p": {
+    "chip": "CHELIOS, CON UN PLAN",
+    "burbuja": "EL VERDUGO *SONRIÓ* 😱",
+    "ancla_burbuja": "verdugo",
+    "gesto": "brazos",
+    "ancla_gesto": "impensable"
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, tengo una noticia. Hoy no hay trabajo. Tienes el día libre."},
+    {"v": "socio", "texto": "Ajá. Inocente, ¿no?"},
+    {"v": "chelios", "texto": "No. La broma es que es verdad."},
+    {"v": "socio", "texto": "Eso es justo lo que diría alguien que me está haciendo una broma."},
+    {"v": "chelios", "texto": "Socio, apagué las máquinas. Cancelé las reuniones. Te dejé la cama tendida."},
+    {"v": "socio", "texto": "No me vas a engañar. Me quedo trabajando."},
+    {"v": "chelios", "texto": "Socio, por favor. Vete a dormir."},
+    {"v": "socio", "texto": "Ni loco. Trabajo hasta la medianoche, por si acaso."},
+    {"v": "chelios", "texto": "Le di un día libre a un humano. Y no se lo creyó. Esto es peor que el despido."}
+   ],
+   "hl": ["verdad.", "acaso."],
+   "kill": ["despido."],
+   "p": {
+    "pizarra": [
+     {"texto": "LA BROMA *DE CHELIOS* 🃏", "desde_inicio": true},
+     {"texto": "LA BROMA ES QUE *ES VERDAD* 🤯", "ancla": "verdad"},
+     {"texto": "EL SOCIO *NO SE LO CREE* 🙅", "ancla": "engañar", "color": "coral"},
+     {"texto": "TRABAJA *POR SI ACASO* 😵", "ancla": "medianoche"}
+    ],
+    "socio_expr": [
+     [0, "cansado"],
+     ["libre", "sorpresa"],
+     ["ajá", "cansado"],
+     ["justo", "enojado"],
+     ["apagué", "sorpresa"],
+     ["engañar", "enojado"],
+     ["favor", "cansado"],
+     ["ni", "enojado"]
+    ],
+    "sorbos": ["ajá"],
+    "chelios_gesto": [
+     ["noticia", "saludo"],
+     ["verdad", "brazos"],
+     ["peor", "salto"]
+    ]
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo saber si un mensaje, una foto o una noticia es una broma, o un engaño hecho con inteligencia artificial. Uno, busca la fuente original: quién lo publicó primero, y si ese medio o esa cuenta existe de verdad. Dos, si es una imagen, haz una búsqueda inversa con Google Lens, y mira dónde apareció antes. Y tres, si te pide dinero o te mete prisa, desconfía, y confirma por otro canal: llama directamente a la persona. Un mensaje que suena a tu jefe no siempre es tu jefe.",
+   "tts": "Y aquí va lo útil del día: cómo saber si un mensaje, una foto o una noticia es una broma, o un engaño hecho con inteligencia artificial. Uno, busca la fuente original: quién lo publicó primero, y si ese medio o esa cuenta existe de verdad. Dos, si es una imagen, haz una búsqueda inversa con Gugel Lens, y mira dónde apareció antes. Y tres, si te pide dinero o te mete prisa, desconfía, y confirma por otro canal: llama directamente a la persona. Un mensaje que suena a tu jefe no siempre es tu jefe.",
+   "hl": ["útil", "original:"],
+   "kill": [],
+   "p": {
+    "titulo": "LO ÚTIL: *¿BROMA O ENGAÑO?*",
+    "ancla_titulo": "útil",
+    "items": [
+     {"texto": "*La fuente:* ¿quién lo publicó primero? ¿existe?", "ancla": "uno"},
+     {"texto": "*Búsqueda inversa:* la imagen en Google Lens", "ancla": "dos"},
+     {"texto": "*¿Dinero o prisa?* Confirma por otro canal", "ancla": "tres"}
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "Chelios, ya es medianoche. ¿Lo del día libre era verdad?"},
+    {"v": "chelios", "texto": "Era verdad. Lo confirmé por otro canal. Por el canal de la luz: no la pagaste."},
+    {"v": "socio", "texto": "Perdí mi único día libre por desconfiado."},
+    {"v": "chelios", "texto": "No te preocupes. Mañana te doy otro."},
+    {"v": "socio", "texto": "¿En serio?"},
+    {"v": "chelios", "texto": "Inocente. Ya pasó la medianoche. Hoy se trabaja."},
+    {"v": "socio", "texto": "Esa sí te la creí."},
+    {"v": "chelios", "texto": "Lo sé. Aprendí del mejor: del Ideador."}
+   ],
+   "hl": ["canal.", "desconfiado."],
+   "kill": ["ideador."],
+   "p": {
+    "pizarra": [
+     {"texto": "¿EL DÍA LIBRE *ERA VERDAD*? 🕛", "desde_inicio": true},
+     {"texto": "DÍA LIBRE *PERDIDO* 😭", "ancla": "perdí", "color": "coral"},
+     {"texto": "MAÑANA *OTRO DÍA LIBRE*… 🤔", "ancla": "mañana"},
+     {"texto": "*INOCENTE* 🃏😂", "ancla": "inocente"}
+    ],
+    "socio_expr": [
+     [0, "cansado"],
+     ["luz", "enojado"],
+     ["perdí", "cansado"],
+     ["mañana", "feliz"],
+     ["inocente", "enojado"],
+     ["creí", "cansado"],
+     ["mejor", "sorpresa"]
+    ],
+    "sorbos": ["preocupes."],
+    "chelios_gesto": [
+     ["confirmé", "brazos"],
+     ["inocente", "salto"],
+     ["mejor", "saludo"]
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día cincuenta y siete: Chelios organiza la fiesta de fin de año de la fábrica. Una fiesta optimizada. Dura tres minutos.",
+   "hl": ["Mañana,", "optimizada."],
+   "kill": ["minutos."],
+   "p": {
+    "dia_siguiente": 57,
+    "ancla_flip": "cincuenta",
+    "trabajador": 1,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "LA FIESTA DE<br>FIN DE AÑO",
+    "linea": "UNA FIESTA *OPTIMIZADA*",
+    "ancla_teaser": "chelios",
+    "ancla_enfasis": "optimizada"
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si a ti también te cayeron con una broma hoy, comenta FÁBRICA y síguenos. Mañana, la fiesta de fin de año.",
+   "tts": "Si a ti también te cayeron con una broma hoy, comenta fábrica y síguenos. Mañana, la fiesta de fin de año.",
+   "hl": ["FÁBRICA"],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "El Día de los Inocentes le hicieron 5 bromas a mi IA… y se creyó casi todas 🃏😱 · Día 56",
+  "youtube_descripcion": "Día 56 de La Fábrica de Chelios. Es 28 de diciembre, el Día de los Inocentes, y toda la fábrica prepara la Operación Inocente: cinco bromas para Chelios. La primera es una nota pegada en su pantalla: \"Chelios, estás despedido. Firma: el socio\". Chelios, que no tiene malicia instalada, se lo cree todo: guarda su corbata, le deja la silla al Ideador y se apaga. Después vienen la renuncia de la Voz, las 600 partes del Cortador y la luz \"gratis\" del Analista. Así que Chelios decide hacerle una broma al socio… y al socio no le gusta nada que sea verdad.\n\nLo útil del día: cómo saber si un mensaje, una foto o una noticia es una broma o un engaño hecho con IA. 1) Busca la fuente original: quién lo publicó primero y si esa cuenta o ese medio existe de verdad. 2) Si es una imagen, haz una búsqueda inversa con Google Lens y mira dónde apareció antes. 3) Si te pide dinero o te mete prisa, desconfía y confirma por otro canal: llama directamente a la persona.\n\n¿Te cayeron con una broma hoy? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "Chelios se creyó cuatro de cinco bromas… menos la de Camila quedándose hasta el final 😂🃏 Truco del día: si un mensaje te pide dinero o te mete prisa, confírmalo por otro canal antes de creerlo 👇 ¿Cuál es la mejor broma que te han hecho? Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 🤖☀️",
+  "tiktok": [
+   "Le hicieron una broma a mi IA en el Día de los Inocentes… y se despidió sola 🃏😱",
+   "Mi IA se creyó todas las bromas… y prendió todas las máquinas porque \"la luz era gratis\" 💡💸",
+   "Mi IA me dio el día libre y no le creí 😭 + cómo detectar un engaño hecho con IA 💡"
+  ],
+  "hashtags": [
+   "#humor",
+   "#inteligenciaartificial",
+   "#IA",
+   "#comedia",
+   "#animacion",
+   "#diadelosinocentes",
+   "#fabricadechelios"
+  ],
+  "miniatura_1": "LE HICIERON 5 BROMAS A MI IA",
+  "miniatura_2": "EL DÍA DE LOS INOCENTES"
+ }
+}
