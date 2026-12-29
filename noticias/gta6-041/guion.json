@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-041",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 41",
+  "titulo": "Filtro <i>amarillo</i>: ¿OFF?",
+  "subtitulo": "(y 4 datos más de GTA 6)",
+  "portada": "FILTRO",
+  "intro": {
+    "texto": "Un dataminer dice que el filtro amarillo de GTA seis tiene botón de apagado. Cinco datos de GTA seis, sin spoilers. Ojo con el uno.",
+    "tts": "Un dateimáiner dice que el filtro amarillo de Yitiéi seis tiene botón de apagado. Cinco datos de Yitiéi seis, sin spoilers. Ojo con el uno."
+  },
+  "items": [
+    {
+      "etiqueta": "el filtro",
+      "estilo": "synth",
+      "texto": "Uno: el dataminer Nima dice que el menú de pruebas de Rockstar tiene una opción para quitar el filtro amarillo, el que sale con calor extremo. Tú no la puedes activar, y Rockstar no ha confirmado nada.",
+      "tts": "Uno: el dateimáiner Nima dice que el menú de pruebas de Róckstar tiene una opción para quitar el filtro amarillo, el que sale con calor extremo. Tú no la puedes activar, y Róckstar no ha confirmado nada.",
+      "card": {
+        "grande": "OFF",
+        "linea": "¿UN INTERRUPTOR PARA EL FILTRO AMARILLO?",
+        "nota": "GTA Boom · 29 dic"
+      }
+    },
+    {
+      "etiqueta": "los trofeos",
+      "estilo": "neon",
+      "texto": "Dos: en PSNProfiles, menos de uno de cada cinco jugadores de PS5 tiene el trofeo de la misión final. Y el capítulo tres lo terminó apenas la mitad de los que terminaron el dos.",
+      "tts": "Dos: en Piesenprofails, menos de uno de cada cinco jugadores de Pleisteishon-cinco tiene el trofeo de la misión final. Y el capítulo tres lo terminó apenas la mitad de los que terminaron el dos.",
+      "card": {
+        "filas": [
+          {
+            "texto": "CAP. 2: 70,3%",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "CAP. 3: 35,8%",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "FINAL: 19,8%",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "PSNProfiles · GTA Boom · 27 dic"
+      }
+    },
+    {
+      "etiqueta": "el parche",
+      "estilo": "synth",
+      "texto": "Tres: ya van tres semanas sin parche. El último fue el del ocho de diciembre, y Rockstar no ha dado fecha para el siguiente.",
+      "tts": "Tres: ya van tres semanas sin parche. El último fue el del ocho de diciembre, y Róckstar no ha dado fecha para el siguiente.",
+      "card": {
+        "grande": "21 DÍAS",
+        "linea": "SIN PARCHE DESDE EL 8 DE DIC",
+        "nota": "GamePro · 29 dic"
+      }
+    },
+    {
+      "etiqueta": "el Modathon",
+      "estilo": "neon",
+      "texto": "Cuatro: Nexus Mods anunció un Modathon de GTA seis para PC y dice que los detalles vienen pronto. Pero ojo: Rockstar todavía no ha anunciado la versión de PC.",
+      "tts": "Cuatro: Nexus Mods anunció un Módaton de Yitiéi seis para pecé y dice que los detalles vienen pronto. Pero ojo: Róckstar todavía no ha anunciado la versión de pecé.",
+      "card": {
+        "filas": [
+          {
+            "texto": "MODATHON",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "3.735 ESPERANDO",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "PC: SIN FECHA",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Notebookcheck · 28 dic"
+      }
+    },
+    {
+      "etiqueta": "los apartamentos",
+      "estilo": "synth",
+      "texto": "Y cinco: en Leonida hay apartamentos de Cribcrash, un Airbnb de mentira. Tienen toallas, maletas y lavadora, pero no se pueden alquilar. Rockstar no ha dicho para qué son.",
+      "tts": "Y cinco: en Leonida hay apartamentos de Cribcrás, un Érbienbi de mentira. Tienen toallas, maletas y lavadora, pero no se pueden alquilar. Róckstar no ha dicho para qué son.",
+      "card": {
+        "grande": "CRIBCRASH",
+        "linea": "APARTAMENTOS QUE NO SE ALQUILAN",
+        "nota": "Reddit · GTA6.house · 28 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Tú quitarías el filtro amarillo? Comenta GTA y sígueme.",
+    "tts": "¿Tú quitarías el filtro amarillo? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "El usuario de X Nima (@nima02l) dijo el 28 dic que el menú de depuración oficial de Rockstar tiene una opción para quitar el filtro amarillo, que solo aparece con calor extremo, y que no llegó al juego; no mostró captura y Rockstar no ha confirmado nada: GTA Boom (Ray Ampoloquio, 29 dic 2026); GTA6.house (28 dic 2026)",
+    "Según PSNProfiles (166.720 dueños de PS5 rastreados, 27 dic 2026): trofeo de la misión final 19,75 %, capítulo 3 35,77 %, capítulo 2 70,33 %. Solo cuenta a los usuarios registrados en el sitio; no son cifras oficiales de Rockstar: GTA Boom (27 dic 2026)",
+    "El último parche de GTA 6 es el 1.003.001 del 8 dic 2026; al 29 dic no ha salido el 1.004 y no hay fecha oficial: GamePro.de (liveticker, 29 dic 2026)",
+    "Nexus Mods promociona un Modathon de GTA 6 para PC ('Details soon!', post en X del 27 dic); Rockstar no ha anunciado versión de PC ni fecha: Notebookcheck (28 dic 2026); GTA Boom (27 dic 2026). El hub de GTA 6 en Nexus mostraba 3.735 usuarios esperando al 28 dic: GTA6.house (29 dic 2026)",
+    "Jugadores de r/GTA6 mostraron apartamentos amueblados de 'cribcrash', un servicio ficticio de alquiler tipo Airbnb, que no se pueden alquilar; Rockstar no ha dicho para qué son: GTA6.house (28 dic 2026), que cita a Vandal, Dexerto y Game Rant"
+  ],
+  "publicacion": {
+    "youtube_titulo": "¿GTA 6 tiene botón para quitar el filtro amarillo? 🌞 + 4 datos de hoy #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (29 dic 2026). Sin spoilers de la historia. 1) El dataminer Nima dice que el menú de pruebas de Rockstar tiene una opción para quitar el filtro amarillo que sale con calor extremo; no se puede activar y Rockstar no ha confirmado nada. 2) En PSNProfiles, menos de 1 de cada 5 jugadores de PS5 rastreados tiene el trofeo de la misión final (19,75 %), y el capítulo 3 lo terminó cerca de la mitad de los que terminaron el 2. 3) Van 21 días sin parche: el último fue el 1.003.001 del 8 de diciembre. 4) Nexus Mods anunció un Modathon de GTA 6 para PC, aunque Rockstar no ha anunciado la versión de PC. 5) En Leonida hay apartamentos de Cribcrash, un Airbnb ficticio, que no se pueden alquilar; Rockstar no ha dicho para qué son.\n\n¿Tú quitarías el filtro amarillo? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "🌞 ¿Tú quitarías el filtro amarillo? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮",
+    "tiktok": "¿GTA 6 tiene un botón para apagar el filtro amarillo? 🌞 Un dataminer dice que sí (Rockstar no lo confirma). Además: según PSNProfiles, menos de 1 de cada 5 jugadores de PS5 tiene el trofeo final, 21 días sin parche, el Modathon de PC de Nexus Mods y los apartamentos de Cribcrash que no se alquilan 🏠. Sin spoilers.",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#GTAOnline",
+      "#gaming",
+      "#noticiasgamer",
+      "#fabricadechelios"
+    ]
+  }
+}
