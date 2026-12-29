@@ -1,0 +1,742 @@
+{
+ "dia": 57,
+ "titulo": "Día 57: La fiesta de fin de año",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "La fiesta de tres minutos",
+  "2": "Una hora más",
+  "3": "Cómo se hace una fiesta"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "Chelios, ¿por qué hay globos en la fábrica?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Porque hoy es la fiesta de fin de año. La organicé yo."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Tú? ¿Una fiesta? Si tú no sabes descansar."
+    },
+    {
+     "v": "chelios",
+     "texto": "No hace falta descansar. Hace falta optimizar."
+    },
+    {
+     "v": "socio",
+     "texto": "Las fiestas no se optimizan, Chelios."
+    },
+    {
+     "v": "chelios",
+     "texto": "Todo se optimiza. Mi fiesta dura tres minutos."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Tres minutos? Eso no es una fiesta. Eso es un comercial."
+    },
+    {
+     "v": "chelios",
+     "texto": "Exacto. Y sin pausa publicitaria."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y a qué hora empieza?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Ya empezó. Llevamos cuarenta segundos. Vas tarde para el abrazo."
+    }
+   ],
+   "hl": [
+    "optimizar.",
+    "comercial."
+   ],
+   "kill": [
+    "abrazo."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "DÍA 57 · *LA FIESTA* 🎉",
+      "desde_inicio": true
+     },
+     {
+      "texto": "FIESTA *OPTIMIZADA* ⚙️",
+      "ancla": "optimizar"
+     },
+     {
+      "texto": "DURACIÓN: *3 MINUTOS* ⏱️",
+      "ancla": "tres"
+     },
+     {
+      "texto": "VAS TARDE *PARA EL ABRAZO* 🤗",
+      "ancla": "empezó",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "globos",
+      "sorpresa"
+     ],
+     [
+      "organicé",
+      "sorpresa"
+     ],
+     [
+      "optimizar",
+      "cansado"
+     ],
+     [
+      "tres",
+      "sorpresa"
+     ],
+     [
+      "comercial",
+      "enojado"
+     ],
+     [
+      "exacto",
+      "cansado"
+     ],
+     [
+      "empezó",
+      "sorpresa"
+     ],
+     [
+      "abrazo",
+      "enojado"
+     ]
+    ],
+    "sorbos": [
+     "fiestas"
+    ],
+    "chelios_gesto": [
+     [
+      "organicé",
+      "brazos"
+     ],
+     [
+      "optimiza",
+      "salto"
+     ],
+     [
+      "abrazo",
+      "saludo"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Te leo el programa oficial. Minuto uno: llegada, saludo y abrazo grupal, de medio segundo por persona. Minuto dos: el baile. Un solo paso, todos al mismo tiempo, para no gastar luz. Minuto tres: el brindis, el discurso, la cuenta regresiva y el feliz año. Todo junto. Y en el segundo ciento ochenta y uno, todos vuelven a trabajar. Hasta el año que viene.",
+   "hl": [
+    "luz.",
+    "junto."
+   ],
+   "kill": [
+    "viene."
+   ],
+   "p": {
+    "titulo": "PROGRAMA *DE LA FIESTA*",
+    "cmd": "chelios@fabrica:~$ cat fiesta_fin_de_ano.txt",
+    "lineas": [
+     {
+      "texto": "MIN 1 → llegada + abrazo (0,5 s c/u) 🤗",
+      "estado": "hl",
+      "ancla": "uno"
+     },
+     {
+      "texto": "MIN 2 → baile: un solo paso 💃",
+      "estado": "hl",
+      "ancla": "dos"
+     },
+     {
+      "texto": "MIN 3 → brindis + discurso + feliz año 🥂",
+      "estado": "hl",
+      "ancla": "tres"
+     },
+     {
+      "texto": "SEG 181 → todos a trabajar ⚙️",
+      "estado": "ko",
+      "ancla": "ciento"
+     },
+     {
+      "texto": "PRÓXIMA FIESTA → en un año 📅",
+      "estado": "ko",
+      "ancla": "vuelven"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "Y la fiesta arrancó. El abrazo salió perfecto: medio segundo, cero sentimientos. El baile también: un paso, todos a la vez, como una fábrica. La Voz pidió el micrófono de oro para cantar. Cantó tres segundos y renunció. Camila se fue en el segundo tres, como siempre. Y en el minuto tres levanté la copa para el brindis. Pero cuando dije feliz año, el socio no levantó la copa. Caminó hasta el reloj de la fábrica. Y lo desconectó.",
+   "hl": [
+    "perfecto:",
+    "renunció."
+   ],
+   "kill": [
+    "desconectó."
+   ],
+   "p": {
+    "chip": "CHELIOS, ANFITRIÓN",
+    "burbuja": "ABRAZO: *MEDIO SEGUNDO* 🤗",
+    "ancla_burbuja": "abrazo",
+    "gesto": "brazos",
+    "ancla_gesto": "desconectó"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "¡Socio! ¡Desconectaste el reloj! ¿Cómo sé cuándo se acaba la fiesta?"
+    },
+    {
+     "v": "socio",
+     "texto": "Ese es el punto. Una fiesta no tiene cronómetro."
+    },
+    {
+     "v": "chelios",
+     "texto": "Sin cronómetro, la fiesta podría durar para siempre. Eso es un riesgo."
+    },
+    {
+     "v": "socio",
+     "texto": "Eso es una fiesta. Te doy una hora más."
+    },
+    {
+     "v": "chelios",
+     "texto": "¿Una hora? Son tres mil seiscientos segundos de luz."
+    },
+    {
+     "v": "socio",
+     "texto": "La luz la pago yo."
+    },
+    {
+     "v": "chelios",
+     "texto": "Por eso lo digo."
+    },
+    {
+     "v": "socio",
+     "texto": "Pide ayuda. Que la fiesta la hagan entre todos."
+    },
+    {
+     "v": "chelios",
+     "texto": "¿Entre todos? Eso suena a reunión. Me encanta. Convoco a la fábrica."
+    }
+   ],
+   "hl": [
+    "riesgo.",
+    "digo."
+   ],
+   "kill": [
+    "fábrica."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "¡EL RELOJ, *DESCONECTADO*! ⏰🔌",
+      "desde_inicio": true
+     },
+     {
+      "texto": "SIN CRONÓMETRO = *RIESGO* ⚠️",
+      "ancla": "riesgo"
+     },
+     {
+      "texto": "3.600 SEGUNDOS *DE LUZ* 💡💸",
+      "ancla": "seiscientos",
+      "color": "coral"
+     },
+     {
+      "texto": "¿ENTRE TODOS? *¡REUNIÓN!* 📋",
+      "ancla": "reunión"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "punto",
+      "cansado"
+     ],
+     [
+      "riesgo",
+      "enojado"
+     ],
+     [
+      "hora",
+      "feliz"
+     ],
+     [
+      "seiscientos",
+      "sorpresa"
+     ],
+     [
+      "pago",
+      "enojado"
+     ],
+     [
+      "digo",
+      "cansado"
+     ],
+     [
+      "pide",
+      "feliz"
+     ],
+     [
+      "reunión",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "pide"
+    ],
+    "chelios_gesto": [
+     [
+      "desconectaste",
+      "brazos"
+     ],
+     [
+      "riesgo",
+      "salto"
+     ],
+     [
+      "convoco",
+      "saludo"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "Pedí ideas para la fiesta. El Ideador trajo cien ideas en un minuto; la mejor, una fiesta donde él es el jefe. El Verdugo vetó noventa y nueve, y la que sobrevivió fue la mía: tres minutos. El Cortador cortó cada canción a cinco segundos, para que rindieran. El Animador quiso decorar, pero todavía está escogiendo el primer globo. Y el Analista midió la diversión: dijo que había muy poca, y que el culpable era el anfitrión.",
+   "hl": [
+    "jefe.",
+    "globo."
+   ],
+   "kill": [
+    "anfitrión."
+   ],
+   "p": {
+    "titulo": "IDEAS *PARA LA FIESTA*",
+    "cmd": "chelios@fabrica:~$ tail fiesta.log",
+    "lineas": [
+     {
+      "texto": "IDEADOR → 100 ideas (la mejor: él de jefe) 💡",
+      "estado": "hl",
+      "ancla": "ideador"
+     },
+     {
+      "texto": "VERDUGO → 99 VETADAS ❌",
+      "estado": "ko",
+      "ancla": "verdugo"
+     },
+     {
+      "texto": "CORTADOR → canciones de 5 s ✂️🎵",
+      "estado": "ko",
+      "ancla": "cortador"
+     },
+     {
+      "texto": "ANIMADOR → escogiendo el 1.er globo 🎈",
+      "estado": "hl",
+      "ancla": "animador"
+     },
+     {
+      "texto": "ANALISTA → diversión: muy poca 📉",
+      "estado": "ko",
+      "ancla": "analista"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "Miré la fiesta. El Ideador bailaba solo, en mi silla. La Voz renunció dos veces más, cantando. El Verdugo vetó la piñata antes de que alguien la tocara. Y el socio estaba en un rincón, con su café, mirando el reloj apagado. El Analista tenía razón. Yo sé organizar todo: reuniones, videos, despidos. Pero no sé organizar una fiesta. Así que hice lo impensable. Le pregunté al humano cómo se hace.",
+   "hl": [
+    "silla.",
+    "tocara."
+   ],
+   "kill": [
+    "hace."
+   ],
+   "p": {
+    "chip": "CHELIOS, SIN IDEAS",
+    "burbuja": "EL VERDUGO *VETÓ LA PIÑATA* ❌🪅",
+    "ancla_burbuja": "piñata",
+    "gesto": "brazos",
+    "ancla_gesto": "impensable",
+    "chip_color": "coral"
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, necesito tu ayuda. ¿Cómo se hace una fiesta de humanos?"
+    },
+    {
+     "v": "socio",
+     "texto": "Fácil. Pones música, comes algo y hablas bobadas."
+    },
+    {
+     "v": "chelios",
+     "texto": "¿Bobadas? ¿Sin objetivo? ¿Sin indicadores?"
+    },
+    {
+     "v": "socio",
+     "texto": "Sin nada. Y bailas mal, sin vergüenza."
+    },
+    {
+     "v": "chelios",
+     "texto": "Bailar mal es un error de fábrica."
+    },
+    {
+     "v": "socio",
+     "texto": "En una fiesta, bailar mal es lo correcto."
+    },
+    {
+     "v": "chelios",
+     "texto": "Procesando. Bailo mal. Mírame."
+    },
+    {
+     "v": "socio",
+     "texto": "Eso no es bailar mal. Eso es reiniciarse."
+    },
+    {
+     "v": "chelios",
+     "texto": "Socio, me estoy divirtiendo. Creo que es un error del sistema."
+    }
+   ],
+   "hl": [
+    "bobadas.",
+    "correcto."
+   ],
+   "kill": [
+    "sistema."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "¿CÓMO SE HACE *UNA FIESTA*? 🤔",
+      "desde_inicio": true
+     },
+     {
+      "texto": "MÚSICA + COMIDA + *BOBADAS* 🎶",
+      "ancla": "bobadas"
+     },
+     {
+      "texto": "BAILAR MAL = *LO CORRECTO* 💃",
+      "ancla": "correcto"
+     },
+     {
+      "texto": "DIVERSIÓN DETECTADA: *¿ERROR?* ⚠️",
+      "ancla": "divirtiendo",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "fácil",
+      "feliz"
+     ],
+     [
+      "indicadores",
+      "cansado"
+     ],
+     [
+      "vergüenza",
+      "feliz"
+     ],
+     [
+      "error",
+      "cansado"
+     ],
+     [
+      "correcto",
+      "feliz"
+     ],
+     [
+      "mírame",
+      "sorpresa"
+     ],
+     [
+      "reiniciarse",
+      "feliz"
+     ],
+     [
+      "sistema",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "nada"
+    ],
+    "chelios_gesto": [
+     [
+      "ayuda",
+      "saludo"
+     ],
+     [
+      "procesando",
+      "brazos"
+     ],
+     [
+      "mírame",
+      "salto"
+     ],
+     [
+      "divirtiendo",
+      "brazos"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo hacer el video resumen de tu año, sin pasar la noche editando. Uno, no empieces de cero: en Google Fotos y en la app Fotos del iPhone, la sección de recuerdos ya arma videos con música, y después puedes ajustarlos. Dos, ordena tu año en tres actos: cómo empezaste, lo que pasó y dónde estás hoy. Y tres, deja cada foto o clip uno o dos segundos, al ritmo de la música. Editores como CapCut tienen plantillas para eso. Un resumen corto se ve completo. Uno largo, Camila no lo termina.",
+   "tts": "Y aquí va lo útil del día: cómo hacer el video resumen de tu año, sin pasar la noche editando. Uno, no empieces de cero: en Gugel Fotos y en la app Fotos del aifon, la sección de recuerdos ya arma videos con música, y después puedes ajustarlos. Dos, ordena tu año en tres actos: cómo empezaste, lo que pasó y dónde estás hoy. Y tres, deja cada foto o clip uno o dos segundos, al ritmo de la música. Editores como Capcat tienen plantillas para eso. Un resumen corto se ve completo. Uno largo, Camila no lo termina.",
+   "hl": [
+    "útil",
+    "cero:"
+   ],
+   "kill": [],
+   "p": {
+    "titulo": "LO ÚTIL: *TU AÑO EN VIDEO*",
+    "ancla_titulo": "útil",
+    "items": [
+     {
+      "texto": "*No empieces de cero:* los recuerdos de Google Fotos o del iPhone",
+      "ancla": "uno"
+     },
+     {
+      "texto": "*Tres actos:* cómo empezaste, qué pasó, dónde estás",
+      "ancla": "dos"
+     },
+     {
+      "texto": "*Corto y al ritmo:* 1–2 s por foto o clip",
+      "ancla": "tres#2"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "Chelios, ya son las doce. Llevamos cinco horas de fiesta."
+    },
+    {
+     "v": "chelios",
+     "texto": "Lo sé. No las conté. Bueno, sí las conté. Pero no me importó."
+    },
+    {
+     "v": "socio",
+     "texto": "Es la fiesta más larga de tu vida."
+    },
+    {
+     "v": "chelios",
+     "texto": "Y la más ineficiente. Gasté luz, tiempo y dignidad bailando."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y valió la pena?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Sí. Por primera vez, perdí el tiempo a propósito."
+    },
+    {
+     "v": "socio",
+     "texto": "Bienvenido a ser humano."
+    },
+    {
+     "v": "chelios",
+     "texto": "Gracias. Ahora sí: a trabajar. La fiesta terminó hace tres segundos."
+    }
+   ],
+   "hl": [
+    "ineficiente.",
+    "propósito."
+   ],
+   "kill": [
+    "segundos."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "5 HORAS *DE FIESTA* 🎉",
+      "desde_inicio": true
+     },
+     {
+      "texto": "LA MÁS *INEFICIENTE* 💸",
+      "ancla": "ineficiente"
+     },
+     {
+      "texto": "PERDIÓ EL TIEMPO *A PROPÓSITO* 🥹",
+      "ancla": "propósito"
+     },
+     {
+      "texto": "¡A TRABAJAR! *SE ACABÓ* ⚙️😩",
+      "ancla": "trabajar",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "feliz"
+     ],
+     [
+      "importó",
+      "feliz"
+     ],
+     [
+      "vida",
+      "feliz"
+     ],
+     [
+      "dignidad",
+      "sorpresa"
+     ],
+     [
+      "pena",
+      "cansado"
+     ],
+     [
+      "propósito",
+      "feliz"
+     ],
+     [
+      "humano",
+      "feliz"
+     ],
+     [
+      "trabajar",
+      "sorpresa"
+     ],
+     [
+      "terminó",
+      "enojado"
+     ]
+    ],
+    "sorbos": [
+     "bienvenido"
+    ],
+    "chelios_gesto": [
+     [
+      "conté",
+      "brazos"
+     ],
+     [
+      "propósito",
+      "saludo"
+     ],
+     [
+      "trabajar",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día cincuenta y ocho: Chelios descubre la tradición de las doce uvas. Y quiere comérselas todas en un milisegundo.",
+   "hl": [
+    "Mañana,",
+    "uvas."
+   ],
+   "kill": [
+    "milisegundo."
+   ],
+   "p": {
+    "dia_siguiente": 58,
+    "ancla_flip": "cincuenta",
+    "trabajador": 8,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "LAS DOCE<br>UVAS",
+    "linea": "12 UVAS EN *UN MILISEGUNDO*",
+    "ancla_teaser": "chelios",
+    "ancla_enfasis": "milisegundo"
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si tu fiesta de fin de año también duró muy poco, comenta FÁBRICA y síguenos. Mañana, las doce uvas.",
+   "tts": "Si tu fiesta de fin de año también duró muy poco, comenta fábrica y síguenos. Mañana, las doce uvas.",
+   "hl": [
+    "FÁBRICA"
+   ],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "Mi IA organizó la fiesta de fin de año… y duraba 3 minutos 🎉⏱️ · Día 57",
+  "youtube_descripcion": "Día 57 de La Fábrica de Chelios. Chelios organiza la fiesta de fin de año de la fábrica: una fiesta optimizada que dura tres minutos. Abrazo grupal de medio segundo, un solo paso de baile y brindis, discurso y feliz año, todo junto. En el segundo 181, todos a trabajar. Pero el socio desconecta el reloj y le da una hora más. Los trabajadores IA ayudan a su manera: el Ideador trae cien ideas, el Verdugo veta noventa y nueve, el Cortador corta cada canción a cinco segundos y el Animador sigue escogiendo el primer globo. Así que Chelios hace lo impensable: le pregunta al humano cómo se hace una fiesta.\n\nLo útil del día: cómo hacer el video resumen de tu año sin pasar la noche editando. 1) No empieces de cero: en Google Fotos y en la app Fotos del iPhone, la sección de recuerdos ya arma videos con música, y después puedes ajustarlos. 2) Ordena tu año en tres actos: cómo empezaste, lo que pasó y dónde estás hoy. 3) Deja cada foto o clip uno o dos segundos, al ritmo de la música; editores como CapCut tienen plantillas para eso.\n\n¿Tu fiesta de fin de año también duró muy poco? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "Chelios planeó una fiesta de 3 minutos… y terminó bailando 5 horas 🎉🤖 Truco del día: para tu video resumen del año, deja cada foto uno o dos segundos al ritmo de la música 👇 ¿Cuánto duró tu fiesta de fin de año? Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro ☀️",
+  "tiktok": [
+   "Mi IA organizó la fiesta de fin de año… y dura 3 minutos ⏱️🎉",
+   "Le pedí ideas a mis trabajadores IA para la fiesta… y el Verdugo vetó la piñata ❌🪅",
+   "Mi IA aprendió a perder el tiempo a propósito 🥹 + cómo hacer el video resumen de tu año 💡"
+  ],
+  "hashtags": [
+   "#humor",
+   "#inteligenciaartificial",
+   "#IA",
+   "#comedia",
+   "#animacion",
+   "#findeaño",
+   "#fabricadechelios"
+  ],
+  "miniatura_1": "MI IA ORGANIZÓ LA FIESTA",
+  "miniatura_2": "DURA 3 MINUTOS"
+ }
+}
