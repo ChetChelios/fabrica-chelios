@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-042",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 42",
+  "titulo": "2,5 M en <i>Navidad</i>",
+  "subtitulo": "(y 4 datos más de GTA 6)",
+  "portada": "VENTAS",
+  "intro": {
+    "texto": "GTA seis habría vendido dos millones y medio de copias en la semana de Navidad. Cinco datos de GTA seis, sin spoilers. Ojo con el cinco.",
+    "tts": "Yitiéi seis habría vendido dos millones y medio de copias en la semana de Navidad. Cinco datos de Yitiéi seis, sin spoilers. Ojo con el cinco."
+  },
+  "items": [
+    {
+      "etiqueta": "las ventas",
+      "estilo": "synth",
+      "texto": "Uno: según la analista Alinea, GTA seis vendió unos dos millones y medio de copias del veintidós al veintiocho de diciembre. Setecientas cincuenta mil, solo el veintiséis. Es una estimación, no cifra oficial.",
+      "tts": "Uno: según la analista Alínea, Yitiéi seis vendió unos dos millones y medio de copias del veintidós al veintiocho de diciembre. Setecientas cincuenta mil, solo el veintiséis. Es una estimación, no cifra oficial.",
+      "card": {
+        "grande": "2,5 M",
+        "linea": "COPIAS EN LA SEMANA DE NAVIDAD (ESTIMADO)",
+        "nota": "Alinea · GTA Boom · 30 dic"
+      }
+    },
+    {
+      "etiqueta": "los jugadores",
+      "estilo": "neon",
+      "texto": "Dos: Alinea calcula diecisiete coma cuatro millones de jugadores al día en PS5. Fortnite, el segundo, tuvo nueve coma dos. En Xbox, cinco coma cuatro.",
+      "tts": "Dos: Alínea calcula diecisiete coma cuatro millones de jugadores al día en Pleisteishon-cinco. Fórtnait, el segundo, tuvo nueve coma dos. En Equisbox, cinco coma cuatro.",
+      "card": {
+        "filas": [
+          {
+            "texto": "PS5: 17,4 M",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "FORTNITE: 9,2 M",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "XBOX: 5,4 M",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "Alinea · GTA6.house · 29 dic"
+      }
+    },
+    {
+      "etiqueta": "el call center",
+      "estilo": "synth",
+      "texto": "Tres: en Ambrosia hay un call center de estafadores abandonado, con decenas de celulares y un tablero de víctimas, casi todas mayores.",
+      "tts": "Tres: en Ambrosia hay un col sénter de estafadores abandonado, con decenas de celulares y un tablero de víctimas, casi todas mayores.",
+      "card": {
+        "grande": "ESTAFA",
+        "linea": "UN CALL CENTER ESCONDIDO EN AMBROSIA",
+        "nota": "VGTimes · GTA6.house · 30 dic"
+      }
+    },
+    {
+      "etiqueta": "la demanda",
+      "estilo": "neon",
+      "texto": "Cuatro: el actor George Anthony Richardson demandó a Rockstar. Dice que usaron su imagen para Boobie más allá de su contrato. Rockstar no ha respondido.",
+      "tts": "Cuatro: el actor Yorch Ántoni Ríchardson demandó a Róckstar. Dice que usaron su imagen para Bubi más allá de su contrato. Róckstar no ha respondido.",
+      "card": {
+        "filas": [
+          {
+            "texto": "DEMANDA",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "NUEVA YORK",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "SIN RESPUESTA",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "TMZ · 28 dic"
+      }
+    },
+    {
+      "etiqueta": "el truco",
+      "estilo": "synth",
+      "texto": "Y cinco: ponle al Truffade Thrax las luces de capó deportivas y aguanta choques de frente casi sin daño. Es un error: Rockstar lo puede quitar.",
+      "tts": "Y cinco: ponle al Trufád Thrax las luces de capó deportivas y aguanta choques de frente casi sin daño. Es un error: Róckstar lo puede quitar.",
+      "card": {
+        "grande": "$1.050",
+        "linea": "LUCES DE CAPÓ: THRAX CASI INVENCIBLE",
+        "nota": "VICE · 28 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Tú lo compraste en Navidad? Comenta GTA y sígueme.",
+    "tts": "¿Tú lo compraste en Navidad? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "Alinea Analytics (boletín del 29 dic, Rhys Elliott) estima que GTA 6 vendió unos 2,5 millones de copias en PS5 y Xbox Series del 22 al 28 dic 2026 (unos 203,9 M US$), con el 26 dic como mejor día (751.000 copias); total estimado 65,4 M de copias. Son estimaciones, no cifras de Rockstar ni de Take-Two: GTA Boom (Ray Ampoloquio, 30 dic 2026); Power Up Gaming (30 dic 2026)",
+    "Alinea Analytics, promedio de jugadores diarios del 22 al 28 dic 2026: PS5 17,4 M (Fortnite segundo con 9,2 M); Xbox 5,4 M (Roblox segundo con 3,8 M). Estimación no oficial: GTA6.house (29 dic 2026)",
+    "Un jugador mostró en un video compartido por la cuenta GTA VI Centre un call center de estafas telefónicas abandonado en Ambrosia, con decenas de celulares en racks y un tablero 'Top Targets' con más de una docena de fotos, casi todas de personas mayores: VGTimes (28 dic 2026); GTA6.house (30 dic 2026)",
+    "El actor George Anthony Richardson demandó a Rockstar en Nueva York por incumplimiento de contrato y enriquecimiento injusto; dice que su imagen se usó para el personaje Boobie más allá de los derechos que cedió. Reconoce que le pagaron. Rockstar no ha comentado: TMZ (28 dic 2026)",
+    "Instalar las Sport Hood Lights (1.050 US$ en el juego) al Truffade Thrax crea una barrera invisible que absorbe la mayoría de los choques frontales; es un error no intencional que Rockstar podría corregir: VICE, vía DNYUZ (28 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "GTA 6 habría vendido 2,5 millones en la semana de Navidad 🎄 + 4 datos de hoy #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (30 dic 2026). Sin spoilers de la historia. 1) Según la analista Alinea, GTA 6 vendió unos 2,5 millones de copias del 22 al 28 de diciembre; el mejor día fue el 26, con 751.000 (es una estimación, no una cifra oficial). 2) Alinea calcula 17,4 millones de jugadores diarios en PS5 esa semana (Fortnite, segundo, 9,2 millones) y 5,4 millones en Xbox. 3) Jugadores encontraron en Ambrosia un call center de estafadores abandonado, con decenas de celulares y un tablero de víctimas. 4) El actor George Anthony Richardson demandó a Rockstar en Nueva York: dice que usaron su imagen para Boobie más allá de su contrato; Rockstar no ha respondido. 5) Con las luces de capó deportivas (1.050 $), el Truffade Thrax aguanta choques de frente casi sin daño; es un error que Rockstar puede corregir.\n\n¿Tú lo compraste en Navidad? Comenta GTA.\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "🎄 ¿Tú lo compraste en Navidad? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮",
+    "tiktok": "GTA 6 habría vendido 2,5 millones de copias en la semana de Navidad 🎄 (estimación de Alinea, no oficial). Además: 17,4 millones de jugadores al día en PS5, un call center de estafadores escondido en Ambrosia 📞, la demanda de un actor contra Rockstar y el truco del Thrax casi invencible 🚗. Sin spoilers.",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#GTAOnline",
+      "#gaming",
+      "#noticiasgamer",
+      "#fabricadechelios"
+    ]
+  }
+}
