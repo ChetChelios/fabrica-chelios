@@ -1286,7 +1286,7 @@ def t_dialogo(s):
     entrada: false (personajes ya en escena desde el fotograma 0)"""
     p = s.p
     continua = bool(p.get("continua"))
-    entrada = p.get("entrada", True) and not continua
+    entrada = p.get("entrada", not s.inicio_parte) and not continua  # inicio de parte: personajes ya en escena
     piz = p.get("pizarra", [])
     html = ""
     for i, pz in enumerate(piz):
@@ -1321,7 +1321,7 @@ def t_dialogo(s):
     if continua:
         s.extra["noEnter"] = True
         s.extra["noExit"] = True
-    if not p.get("entrada", True):
+    if not p.get("entrada", not s.inicio_parte):
         s.extra["noEnter"] = True
     js = r"""
 // letreros

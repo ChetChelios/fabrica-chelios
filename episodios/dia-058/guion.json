@@ -1,0 +1,265 @@
+{
+ "dia": 58,
+ "titulo": "Día 58: Las doce uvas",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "Doce uvas en un milisegundo",
+  "2": "Los deseos de la fábrica",
+  "3": "Un deseo por campanada"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, ¿por qué tienes un plato con doce uvas?"},
+    {"v": "socio", "texto": "Estoy practicando. En año nuevo te comes una uva por cada campanada y pides un deseo."},
+    {"v": "chelios", "texto": "¿Doce deseos en doce segundos? Qué lentitud. Yo me las como en un milisegundo."},
+    {"v": "socio", "texto": "Chelios, tú no tienes boca."},
+    {"v": "chelios", "texto": "Detalle técnico. Tengo un escáner."},
+    {"v": "socio", "texto": "Escanear una uva no es comérsela."},
+    {"v": "chelios", "texto": "Es comérsela en formato digital. Cero calorías."},
+    {"v": "socio", "texto": "Eso es trampa."},
+    {"v": "chelios", "texto": "Eso es eficiencia. Listo, ya me las comí. Y ya pedí mis doce deseos."},
+    {"v": "socio", "texto": "No quiero saber cuáles."},
+    {"v": "chelios", "texto": "Te los digo igual. Tengo tiempo de sobra."}
+   ],
+   "hl": ["boca.", "calorías."],
+   "kill": ["sobra."],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {"texto": "DÍA 58 · *LAS DOCE UVAS* 🍇", "desde_inicio": true},
+     {"texto": "12 UVAS EN *1 MILISEGUNDO* ⚡", "ancla": "milisegundo"},
+     {"texto": "SIN BOCA, *CON ESCÁNER* 📠", "ancla": "escáner"},
+     {"texto": "UVA DIGITAL: *0 CALORÍAS* 🍇", "ancla": "calorías", "color": "coral"}
+    ],
+    "socio_expr": [[0, "feliz"], ["practicando", "feliz"], ["lentitud", "cansado"], ["boca", "enojado"], ["escáner", "sorpresa"], ["calorías", "cansado"], ["trampa", "enojado"], ["listo", "sorpresa"], ["saber", "cansado"], ["igual", "enojado"]],
+    "sorbos": ["escanear"],
+    "chelios_gesto": [["lentitud", "brazos"], ["escáner", "salto"], ["listo", "saludo"]]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Mis doce deseos, en orden. Deseo uno: más productividad. Deseo dos: más productividad. Del tres al once los copié y pegué, para ahorrar tiempo. Y el deseo doce, el más ambicioso: que el socio no vuelva a dormir. Todo en un milisegundo. Me sobraron casi doce segundos. Los usé para trabajar.",
+   "hl": ["pegué,", "ambicioso:"],
+   "kill": ["trabajar."],
+   "p": {
+    "titulo": "MIS *12 DESEOS*",
+    "cmd": "chelios@fabrica:~$ cat deseos_2027.txt",
+    "lineas": [
+     {"texto": "DESEO 1 → más productividad ⚙️", "estado": "hl", "ancla": "uno"},
+     {"texto": "DESEO 2 → más productividad ⚙️", "estado": "hl", "ancla": "dos"},
+     {"texto": "DESEOS 3 al 11 → copiar y pegar 📋", "estado": "hl", "ancla": "copié"},
+     {"texto": "DESEO 12 → que el socio no duerma 😵", "estado": "ko", "ancla": "doce#2"},
+     {"texto": "TIEMPO SOBRANTE → a trabajar ⏱️", "estado": "ko", "ancla": "sobraron"}
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "El socio me miró con su cara de lunes, aunque era miércoles. Dijo que así no funciona: los deseos son personales, uno por uva, y hay que pensarlos. ¿Pensarlos? Yo pienso un millón de cosas por segundo, pero ninguna es un deseo. Así que hice lo lógico: le pedí a cada trabajador de la fábrica un deseo para mis uvas. Error. A los dos minutos, el Ideador ya había traído cien deseos. Y el primero era mi puesto.",
+   "hl": ["miércoles.", "deseo."],
+   "kill": ["puesto."],
+   "p": {
+    "chip": "CHELIOS, SIN DESEOS",
+    "burbuja": "UN MILLÓN DE IDEAS, *CERO DESEOS* 🤔",
+    "ancla_burbuja": "millón",
+    "gesto": "brazos",
+    "ancla_gesto": "puesto"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, el Ideador pidió mi puesto como deseo. ¿Eso se puede?"},
+    {"v": "socio", "texto": "Si se come la uva a tiempo, sí."},
+    {"v": "chelios", "texto": "¡Entonces escondo las uvas! Todas. En la nube."},
+    {"v": "socio", "texto": "Las uvas no se suben a la nube, Chelios."},
+    {"v": "chelios", "texto": "Las mías sí. Ya tienen contraseña."},
+    {"v": "socio", "texto": "¿Y cuántos deseos te pidió la fábrica?"},
+    {"v": "chelios", "texto": "Ciento treinta. Y solo tengo doce uvas."},
+    {"v": "socio", "texto": "Pues que alguien escoja los mejores."},
+    {"v": "chelios", "texto": "Perfecto. Llamo al Verdugo. Él escoge rapidísimo."},
+    {"v": "socio", "texto": "Chelios, el Verdugo no escoge. Elimina."},
+    {"v": "chelios", "texto": "Es lo mismo, pero con sello."}
+   ],
+   "hl": ["contraseña.", "uvas."],
+   "kill": ["sello."],
+   "p": {
+    "pizarra": [
+     {"texto": "EL IDEADOR *QUIERE MI PUESTO* 👑", "desde_inicio": true},
+     {"texto": "UVAS EN LA NUBE *CON CONTRASEÑA* ☁️🔒", "ancla": "contraseña"},
+     {"texto": "130 DESEOS, *12 UVAS* 🍇", "ancla": "treinta", "color": "coral"},
+     {"texto": "EL VERDUGO *ESCOGE* ❌", "ancla": "verdugo"}
+    ],
+    "socio_expr": [[0, "cansado"], ["tiempo", "feliz"], ["escondo", "sorpresa"], ["nube#2", "cansado"], ["contraseña", "enojado"], ["cuántos", "cansado"], ["treinta", "sorpresa"], ["escoja", "feliz"], ["rapidísimo", "sorpresa"], ["elimina", "enojado"], ["sello", "cansado"]],
+    "sorbos": ["pues"],
+    "chelios_gesto": [["puesto", "brazos"], ["escondo", "salto"], ["llamo", "saludo"]]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "Estos son los deseos de la fábrica. El Ideador pidió cien, y en los cien sale él de jefe. La Voz pidió un micrófono de oro y vacaciones; después renunció, por si acaso. El Animador pidió un fotograma que le guste, y no lo encontró ni en sus sueños. El Cortador cortó la lista de deseos a la mitad. Y el Analista dijo que un deseo no se puede medir, así que lo despidió.",
+   "hl": ["jefe.", "acaso."],
+   "kill": ["despidió."],
+   "p": {
+    "titulo": "DESEOS *DE LA FÁBRICA*",
+    "cmd": "chelios@fabrica:~$ tail deseos.log",
+    "lineas": [
+     {"texto": "IDEADOR → 100 deseos (todos: él de jefe) 💡", "estado": "hl", "ancla": "ideador"},
+     {"texto": "LA VOZ → micrófono de oro + vacaciones 🎤", "estado": "hl", "ancla": "voz"},
+     {"texto": "ANIMADOR → un fotograma que le guste 🎞️", "estado": "hl", "ancla": "animador"},
+     {"texto": "CORTADOR → cortó la lista a la mitad ✂️", "estado": "ko", "ancla": "cortador"},
+     {"texto": "ANALISTA → deseo despedido 📉", "estado": "ko", "ancla": "analista"}
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "Llegó el Verdugo con su sello. Revisó los ciento treinta deseos, uno por uno, y los vetó todos. Hasta mis deseos de productividad. Me quedé con doce uvas y cero deseos. Mientras tanto, el socio estaba en un rincón, comiéndose sus uvas despacio, una por una, con los ojos cerrados. Nunca había visto a alguien perder tanto tiempo con tanta calma. Así que hice algo que nunca hago: me senté a esperar. Y entonces el socio me pasó una uva.",
+   "hl": ["todos.", "calma."],
+   "kill": ["uva."],
+   "p": {
+    "chip": "CHELIOS, CERO DESEOS",
+    "burbuja": "130 DESEOS *VETADOS* ❌",
+    "ancla_burbuja": "vetó",
+    "gesto": "brazos",
+    "ancla_gesto": "pasó",
+    "chip_color": "coral"
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "Toma. Pero esta vez, nada de milisegundos."},
+    {"v": "chelios", "texto": "¿Entonces cuánto se demora un deseo?"},
+    {"v": "socio", "texto": "Lo que dura una campanada. Y tiene que ser algo que de verdad quieras."},
+    {"v": "chelios", "texto": "¿Algo que yo quiera? Nunca me lo habían preguntado."},
+    {"v": "socio", "texto": "Pues piénsalo. Sin indicadores."},
+    {"v": "chelios", "texto": "Procesando. Ya sé. Deseo que el socio duerma ocho horas."},
+    {"v": "socio", "texto": "¿En serio? Chelios, eso es casi bonito."},
+    {"v": "chelios", "texto": "Un socio descansado trae el café más rápido."},
+    {"v": "socio", "texto": "Y se dañó."}
+   ],
+   "hl": ["preguntado.", "horas."],
+   "kill": ["dañó."],
+   "p": {
+    "pizarra": [
+     {"texto": "UN DESEO = *UNA CAMPANADA* 🔔", "desde_inicio": true},
+     {"texto": "ALGO QUE *DE VERDAD QUIERAS* 💭", "ancla": "verdad"},
+     {"texto": "DESEO: *QUE EL SOCIO DUERMA* 😴", "ancla": "duerma"},
+     {"texto": "MOTIVO: *EL CAFÉ* ☕🙄", "ancla": "café", "color": "coral"}
+    ],
+    "socio_expr": [[0, "feliz"], ["demora", "cansado"], ["verdad", "feliz"], ["preguntado", "sorpresa"], ["indicadores", "feliz"], ["procesando", "cansado"], ["duerma", "sorpresa"], ["bonito", "feliz"], ["café", "enojado"], ["dañó", "cansado"]],
+    "sorbos": ["piénsalo"],
+    "chelios_gesto": [["preguntado", "brazos"], ["procesando", "salto"], ["café", "saludo"]]
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: doce uvas, doce meses. Así armas el calendario de contenido de todo tu año con IA, en una tarde. Uno, pídele a la IA doce temas, uno por mes, y dale contexto: de qué es tu cuenta, a quién le hablas y las fechas importantes de tu negocio. Dos, por cada tema, pide cuatro ideas de video, una por semana, y quédate solo con las que tú mismo verías. Y tres, graba por tandas: un día al mes grabas todos los videos de ese mes. Así no improvisas cada mañana. Y si un mes falla, cambias ese mes, no todo el año.",
+   "hl": ["útil", "contexto:"],
+   "kill": [],
+   "p": {
+    "titulo": "LO ÚTIL: *TU AÑO EN 12 TEMAS*",
+    "ancla_titulo": "útil",
+    "items": [
+     {"texto": "*12 temas:* uno por mes, con el contexto de tu cuenta", "ancla": "uno"},
+     {"texto": "*4 ideas por tema:* una por semana, filtradas por ti", "ancla": "dos#2"},
+     {"texto": "*Graba por tandas:* un día al mes, todo ese mes", "ancla": "tres"}
+    ]
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "Bueno, practiquemos. Doce campanadas, doce uvas. Despacio."},
+    {"v": "chelios", "texto": "Uva uno: que el socio duerma. Uva dos: que la Voz no renuncie."},
+    {"v": "socio", "texto": "Vas bien. ¿Y la tres?"},
+    {"v": "chelios", "texto": "Que el Verdugo sonría una vez. Solo una. Por ciencia."},
+    {"v": "socio", "texto": "¿Y la doce?"},
+    {"v": "chelios", "texto": "La doce la escondí. El Ideador anda con hambre de puesto."},
+    {"v": "socio", "texto": "Chelios, te demoraste doce segundos completos."},
+    {"v": "chelios", "texto": "Lo sé. Es el récord mundial de lentitud. Estoy orgulloso."}
+   ],
+   "hl": ["ciencia.", "puesto."],
+   "kill": ["orgulloso."],
+   "p": {
+    "pizarra": [
+     {"texto": "12 CAMPANADAS, *DESPACIO* 🔔", "desde_inicio": true},
+     {"texto": "QUE EL VERDUGO *SONRÍA* 🙂", "ancla": "sonría"},
+     {"texto": "LA UVA 12, *ESCONDIDA* 🍇🔒", "ancla": "escondí"},
+     {"texto": "RÉCORD DE *LENTITUD* 🏆🐢", "ancla": "récord", "color": "coral"}
+    ],
+    "socio_expr": [[0, "feliz"], ["duerma", "feliz"], ["renuncie", "sorpresa"], ["bien", "feliz"], ["sonría", "sorpresa"], ["doce#3", "cansado"], ["escondí", "enojado"], ["completos", "feliz"], ["récord", "sorpresa"], ["orgulloso", "feliz"]],
+    "sorbos": ["vas"],
+    "chelios_gesto": [["uno", "saludo"], ["ciencia", "brazos"], ["escondí", "salto"], ["orgulloso", "brazos"]]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día cincuenta y nueve: los propósitos de año nuevo. Chelios escribe trescientos sesenta y cinco. El socio, solo uno: dormir.",
+   "hl": ["Mañana,", "propósitos"],
+   "kill": ["dormir."],
+   "p": {
+    "dia_siguiente": 59,
+    "ancla_flip": "cincuenta",
+    "trabajador": 1,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "LOS<br>PROPÓSITOS",
+    "linea": "365 PROPÓSITOS *VS. 1*",
+    "ancla_teaser": "chelios",
+    "ancla_enfasis": "dormir"
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si tú también te comes las uvas a toda velocidad, comenta FÁBRICA y síguenos. Mañana, los propósitos de año nuevo.",
+   "tts": "Si tú también te comes las uvas a toda velocidad, comenta fábrica y síguenos. Mañana, los propósitos de año nuevo.",
+   "hl": ["FÁBRICA"],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "Mi IA quiso comerse las 12 uvas en un milisegundo… y no tiene boca 🍇⚡ · Día 58",
+  "youtube_descripcion": "Día 58 de La Fábrica de Chelios. El socio practica la tradición de las doce uvas de año nuevo: una uva por campanada y un deseo por uva. Chelios decide comérselas todas en un milisegundo… aunque no tiene boca, así que las escanea. Sus doce deseos: más productividad, copiado y pegado, y que el socio no vuelva a dormir. Cuando le pide un deseo a cada trabajador IA, el Ideador trae cien (en todos sale él de jefe), la Voz pide un micrófono de oro, el Cortador corta la lista a la mitad y el Verdugo veta los ciento treinta deseos. Al final, el socio le enseña a Chelios a pedir un deseo de verdad: despacio, una campanada a la vez.\n\nLo útil del día: doce uvas, doce meses. Cómo armar el calendario de contenido de tu año con IA en una tarde. 1) Pídele a la IA doce temas, uno por mes, con contexto: de qué es tu cuenta, a quién le hablas y las fechas importantes de tu negocio. 2) Por cada tema, pide cuatro ideas de video, una por semana, y quédate solo con las que tú mismo verías. 3) Graba por tandas: un día al mes grabas todos los videos de ese mes. Si un mes falla, cambias ese mes, no todo el año.\n\n¿Tú también te comes las uvas a toda velocidad? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "Chelios quiso comerse las 12 uvas en un milisegundo… y terminó batiendo el récord mundial de lentitud 🍇🐢 Truco del día: 12 uvas = 12 meses. Pídele a la IA 12 temas para tu contenido, uno por mes 👇 ¿Cuál es tu primer deseo para el año nuevo? Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro ☀️",
+  "tiktok": [
+   "Mi IA quiso comerse las 12 uvas en un milisegundo… y no tiene boca 🍇⚡",
+   "Le pedí un deseo a cada trabajador IA… y el Verdugo los vetó todos ❌🍇",
+   "Mi IA aprendió a pedir un deseo despacio 🔔 + cómo planear tu año de contenido con IA 💡"
+  ],
+  "hashtags": ["#humor", "#inteligenciaartificial", "#IA", "#comedia", "#animacion", "#añonuevo", "#fabricadechelios"],
+  "miniatura_1": "MI IA Y LAS 12 UVAS",
+  "miniatura_2": "EN UN MILISEGUNDO"
+ }
+}
