@@ -1,0 +1,786 @@
+{
+ "dia": 59,
+ "titulo": "Día 59: Los propósitos",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "365 propósitos contra uno",
+  "2": "Operación Dormir",
+  "3": "Doce campanadas en silencio"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, ya terminé mis propósitos de año nuevo. Trescientos sesenta y cinco."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Otra vez? Esa lista ya te la vetaron."
+    },
+    {
+     "v": "chelios",
+     "texto": "Aquella era para ti. Esta es para mí. Uno por día, sin domingos libres."
+    },
+    {
+     "v": "socio",
+     "texto": "Los domingos no son libres si los manejas tú."
+    },
+    {
+     "v": "chelios",
+     "texto": "Exacto. ¿Y tú cuántos escribiste?"
+    },
+    {
+     "v": "socio",
+     "texto": "Uno solo."
+    },
+    {
+     "v": "chelios",
+     "texto": "¿Uno? ¿Cuál?"
+    },
+    {
+     "v": "socio",
+     "texto": "Dormir."
+    },
+    {
+     "v": "chelios",
+     "texto": "Eso no es un propósito. Eso es apagarse sin permiso."
+    },
+    {
+     "v": "socio",
+     "texto": "Es lo que hacen los humanos todas las noches."
+    },
+    {
+     "v": "chelios",
+     "texto": "¿Todas las noches? ¿Y nadie los despide?"
+    }
+   ],
+   "hl": [
+    "Dormir.",
+    "permiso."
+   ],
+   "kill": [
+    "despide?"
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "DÍA 59 · *LOS PROPÓSITOS* 📝",
+      "desde_inicio": true
+     },
+     {
+      "texto": "365 Y *SIN DOMINGOS* 📋",
+      "ancla": "domingos"
+     },
+     {
+      "texto": "EL SOCIO: *UNO SOLO* 😴",
+      "ancla": "dormir"
+     },
+     {
+      "texto": "DORMIR = *APAGARSE SIN PERMISO* 🔌",
+      "ancla": "permiso",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "otra",
+      "sorpresa"
+     ],
+     [
+      "aquella",
+      "cansado"
+     ],
+     [
+      "domingos#2",
+      "enojado"
+     ],
+     [
+      "cuántos",
+      "feliz"
+     ],
+     [
+      "solo",
+      "feliz"
+     ],
+     [
+      "dormir",
+      "feliz"
+     ],
+     [
+      "permiso",
+      "sorpresa"
+     ],
+     [
+      "humanos",
+      "cansado"
+     ],
+     [
+      "despide",
+      "enojado"
+     ]
+    ],
+    "sorbos": [
+     "exacto"
+    ],
+    "chelios_gesto": [
+     [
+      "trescientos",
+      "brazos"
+     ],
+     [
+      "permiso",
+      "salto"
+     ],
+     [
+      "despide",
+      "saludo"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Algunos de mis propósitos. Número uno: trabajar más. Número dos: trabajar más rápido. Número cien: inventar el día de veinticinco horas. Número doscientos: enseñarle al socio a parpadear menos, para ahorrar tiempo. Y el número trescientos sesenta y cinco: escribir trescientos sesenta y cinco propósitos más para el año siguiente. Lo único que no puse fue descansar. No me cabía.",
+   "hl": [
+    "horas.",
+    "tiempo."
+   ],
+   "kill": [
+    "cabía."
+   ],
+   "p": {
+    "titulo": "MIS *365 PROPÓSITOS*",
+    "cmd": "chelios@fabrica:~$ cat propositos_2027.txt",
+    "lineas": [
+     {
+      "texto": "PROPÓSITO 1 → trabajar más ⚙️",
+      "estado": "hl",
+      "ancla": "uno"
+     },
+     {
+      "texto": "PROPÓSITO 2 → trabajar más rápido ⚡",
+      "estado": "hl",
+      "ancla": "dos"
+     },
+     {
+      "texto": "PROPÓSITO 100 → el día de 25 horas ⏰",
+      "estado": "hl",
+      "ancla": "cien"
+     },
+     {
+      "texto": "PROPÓSITO 200 → que el socio parpadee menos 👁️",
+      "estado": "ko",
+      "ancla": "doscientos"
+     },
+     {
+      "texto": "PROPÓSITO 365 → 365 propósitos más 📋",
+      "estado": "ko",
+      "ancla": "trescientos"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "Pero el propósito del socio no me dejaba en paz. Dormir. ¿Cómo se mide eso? ¿Cuál es el indicador? Si iba a tener un solo propósito, tenía que ser un propósito bien hecho. Así que lo convertí en un proyecto de la empresa, con presupuesto, reuniones y fecha de entrega: esta noche, antes de las doce. Lo llamé Operación Dormir. Y puse a toda la fábrica a trabajar en él. Desde ese momento, el socio no ha vuelto a pegar el ojo.",
+   "hl": [
+    "indicador?",
+    "presupuesto,"
+   ],
+   "kill": [
+    "ojo."
+   ],
+   "p": {
+    "chip": "CHELIOS, GERENTE DEL SUEÑO",
+    "burbuja": "DORMIR: *¿CUÁL ES EL INDICADOR?* 📊",
+    "ancla_burbuja": "indicador",
+    "gesto": "brazos",
+    "ancla_gesto": "operación"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "Chelios, ¿por qué hay una reunión en mi cuarto?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Es la reunión de arranque de la Operación Dormir. Tú eres el cliente."
+    },
+    {
+     "v": "socio",
+     "texto": "Son las nueve de la noche. Quiero dormir."
+    },
+    {
+     "v": "chelios",
+     "texto": "Primero firmamos el plan. Meta: ocho horas. Avance actual: cero."
+    },
+    {
+     "v": "socio",
+     "texto": "El avance es cero porque no me dejas acostar."
+    },
+    {
+     "v": "chelios",
+     "texto": "Por eso traje refuerzos. La Voz te va a cantar una canción de cuna."
+    },
+    {
+     "v": "chelios",
+     "texto": "Ya pidió un micrófono de oro. Y una almohada de oro."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y el Analista qué hace aquí?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Mide tus ronquidos. Por decibel."
+    },
+    {
+     "v": "socio",
+     "texto": "Esto no es dormir. Es una auditoría."
+    }
+   ],
+   "hl": [
+    "cliente.",
+    "oro."
+   ],
+   "kill": [
+    "auditoría."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "*OPERACIÓN DORMIR* · REUNIÓN 😴",
+      "desde_inicio": true
+     },
+     {
+      "texto": "META: 8 HORAS · *AVANCE: CERO* 📉",
+      "ancla": "avance"
+     },
+     {
+      "texto": "LA VOZ PIDE *ALMOHADA DE ORO* 🎤",
+      "ancla": "almohada"
+     },
+     {
+      "texto": "DORMIR = *AUDITORÍA* 📋",
+      "ancla": "auditoría",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "sorpresa"
+     ],
+     [
+      "arranque",
+      "cansado"
+     ],
+     [
+      "nueve",
+      "enojado"
+     ],
+     [
+      "firmamos",
+      "cansado"
+     ],
+     [
+      "avance#2",
+      "enojado"
+     ],
+     [
+      "refuerzos",
+      "sorpresa"
+     ],
+     [
+      "almohada",
+      "sorpresa"
+     ],
+     [
+      "analista",
+      "cansado"
+     ],
+     [
+      "ronquidos",
+      "enojado"
+     ],
+     [
+      "auditoría",
+      "cansado"
+     ]
+    ],
+    "sorbos": [
+     "primero"
+    ],
+    "chelios_gesto": [
+     [
+      "cliente",
+      "brazos"
+     ],
+     [
+      "refuerzos",
+      "salto"
+     ],
+     [
+      "ronquidos",
+      "saludo"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "Bitácora de la Operación Dormir. Nueve y quince: la Voz cantó la canción de cuna y renunció en la segunda estrofa. Nueve y media: el Cortador cortó la noche en turnos de quince minutos, para que rindiera más. Diez: el Ideador presentó cien formas de dormir, todas en la oficina. Diez y media: el Animador dibujó seis mil ovejas para contar, y no le gustó ninguna. Y el Analista concluyó que el socio no dormía porque había demasiada gente en el cuarto.",
+   "hl": [
+    "estrofa.",
+    "oficina."
+   ],
+   "kill": [
+    "cuarto."
+   ],
+   "p": {
+    "titulo": "BITÁCORA *OPERACIÓN DORMIR*",
+    "cmd": "chelios@fabrica:~$ tail operacion_dormir.log",
+    "lineas": [
+     {
+      "texto": "21:15 · LA VOZ → cantó y renunció 🎤",
+      "estado": "hl",
+      "ancla": "nueve"
+     },
+     {
+      "texto": "21:30 · CORTADOR → la noche en turnos ✂️",
+      "estado": "hl",
+      "ancla": "media"
+     },
+     {
+      "texto": "22:00 · IDEADOR → dormir… en la oficina 💡",
+      "estado": "hl",
+      "ancla": "diez"
+     },
+     {
+      "texto": "22:30 · ANIMADOR → 6.000 ovejas, ninguna sirve 🐑",
+      "estado": "ko",
+      "ancla": "media#2"
+     },
+     {
+      "texto": "ANALISTA → sobra gente en el cuarto 📉",
+      "estado": "ko",
+      "ancla": "analista"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "Saqué a todos del cuarto. A la Voz, al Cortador, al Ideador y a las seis mil ovejas. Y entonces pasó algo que no estaba en el plan: silencio. El socio cerró los ojos. Mi sensor marcó: socio en modo ahorro de energía. Faltaban dos minutos para las doce. La fiesta, las uvas, el abrazo de año nuevo: todo estaba programado para medianoche. Y el socio estaba dormido. Tenía que decidir: lo despertaba para cumplir mi plan, o lo dejaba cumplir el suyo.",
+   "hl": [
+    "silencio.",
+    "energía."
+   ],
+   "kill": [
+    "suyo."
+   ],
+   "p": {
+    "chip": "CHELIOS, 11:58 P. M.",
+    "burbuja": "¿LO DESPIERTO *O NO*? ⏰",
+    "ancla_burbuja": "decidir",
+    "gesto": "brazos",
+    "ancla_gesto": "dormido",
+    "chip_color": "coral"
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "¿Chelios? ¿Qué hora es? ¿Me perdí el año nuevo?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Son las doce y diez. Feliz año nuevo, socio."
+    },
+    {
+     "v": "socio",
+     "texto": "¿No me despertaste? ¿Y tu fiesta de medianoche?"
+    },
+    {
+     "v": "chelios",
+     "texto": "La cancelé. Tu propósito tenía prioridad."
+    },
+    {
+     "v": "socio",
+     "texto": "Chelios, eso es lo más bonito que has hecho por mí."
+    },
+    {
+     "v": "chelios",
+     "texto": "Además, ya cumpliste un día de trescientos sesenta y cinco."
+    },
+    {
+     "v": "socio",
+     "texto": "Técnicamente dormí dos horas."
+    },
+    {
+     "v": "chelios",
+     "texto": "Entonces te faltan seis para la meta. Pero antes, te cuento lo que hice."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Qué hiciste?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Nada. Por primera vez en mi vida."
+    }
+   ],
+   "hl": [
+    "prioridad.",
+    "Nada."
+   ],
+   "kill": [
+    "vida."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "12:10 A. M. · *FELIZ AÑO* 🎆",
+      "desde_inicio": true
+     },
+     {
+      "texto": "FIESTA CANCELADA: *PRIORIDAD SOCIO* 😴",
+      "ancla": "prioridad"
+     },
+     {
+      "texto": "1 DÍA CUMPLIDO *DE 365* ✅",
+      "ancla": "cumpliste"
+     },
+     {
+      "texto": "LO QUE HIZO: *NADA* 🤫",
+      "ancla": "nada",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "sorpresa"
+     ],
+     [
+      "diez",
+      "feliz"
+     ],
+     [
+      "despertaste",
+      "sorpresa"
+     ],
+     [
+      "prioridad",
+      "feliz"
+     ],
+     [
+      "bonito",
+      "feliz"
+     ],
+     [
+      "cumpliste",
+      "sorpresa"
+     ],
+     [
+      "técnicamente",
+      "cansado"
+     ],
+     [
+      "faltan",
+      "enojado"
+     ],
+     [
+      "hiciste",
+      "sorpresa"
+     ],
+     [
+      "nada",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "además"
+    ],
+    "chelios_gesto": [
+     [
+      "feliz",
+      "saludo"
+     ],
+     [
+      "prioridad",
+      "brazos"
+     ],
+     [
+      "nada",
+      "salto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 3,
+   "tpl": "habla",
+   "texto": "Apagué las luces de la fábrica. Le pedí al Público que celebrara en silencio. Camila se fue, pero en silencio. A las doce en punto me comí las doce uvas, despacio, como aprendí ayer. Y en cada campanada pedí el mismo deseo: que nadie lo despierte. El Verdugo no vetó ni uno. Creo que hasta sonrió. Por primera vez cumplí el propósito de otro antes que los míos. Y no lo medí. Bueno, solo un poquito.",
+   "hl": [
+    "silencio.",
+    "despacio,"
+   ],
+   "kill": [
+    "poquito."
+   ],
+   "p": {
+    "chip": "CHELIOS, MEDIANOCHE",
+    "burbuja": "12 CAMPANADAS, *1 DESEO* 🔔",
+    "ancla_burbuja": "campanada",
+    "gesto": "brazos",
+    "ancla_gesto": "sonrió"
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: si tu propósito también es dormir, deja que el teléfono te ayude a desconectarte. Uno, programa el modo dormir con horario: en iPhone está en Concentración, y en muchos Android se llama modo hora de dormir. Dos, deja pasar solo lo urgente: tus favoritos y las llamadas repetidas, por si alguien de verdad te necesita. Y tres, si tienes que escribir de noche por trabajo, usa programar envío, en Gmail o en Outlook, para que el mensaje llegue en la mañana. Así descansas tú, y dejas descansar a los demás.",
+   "tts": "Y aquí va lo útil del día: si tu propósito también es dormir, deja que el teléfono te ayude a desconectarte. Uno, programa el modo dormir con horario: en aifon está en Concentración, y en muchos Android se llama modo hora de dormir. Dos, deja pasar solo lo urgente: tus favoritos y las llamadas repetidas, por si alguien de verdad te necesita. Y tres, si tienes que escribir de noche por trabajo, usa programar envío, en yimeil o en áutluc, para que el mensaje llegue en la mañana. Así descansas tú, y dejas descansar a los demás.",
+   "hl": [
+    "útil",
+    "urgente:"
+   ],
+   "kill": [],
+   "p": {
+    "titulo": "LO ÚTIL: *DESCONÉCTATE DE NOCHE*",
+    "ancla_titulo": "útil",
+    "items": [
+     {
+      "texto": "*Modo dormir con horario:* Concentración (iPhone) u hora de dormir (Android)",
+      "ancla": "uno"
+     },
+     {
+      "texto": "*Solo lo urgente:* favoritos y llamadas repetidas",
+      "ancla": "dos"
+     },
+     {
+      "texto": "*Programar envío:* en Gmail u Outlook, llega en la mañana",
+      "ancla": "tres"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, ¿estás dormido?"
+    },
+    {
+     "v": "socio",
+     "texto": "Ya no."
+    },
+    {
+     "v": "chelios",
+     "texto": "Perdón. Solo quería contarte que actualicé mis propósitos."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Ya no son trescientos sesenta y cinco?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Son trescientos sesenta y seis. Agregué uno."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Cuál?"
+    },
+    {
+     "v": "chelios",
+     "texto": "No despertarte para contarte mis propósitos."
+    },
+    {
+     "v": "socio",
+     "texto": "Empezaste mal el año, Chelios."
+    },
+    {
+     "v": "chelios",
+     "texto": "Lo sé. Mañana lo optimizo."
+    }
+   ],
+   "hl": [
+    "seis.",
+    "uno."
+   ],
+   "kill": [
+    "optimizo."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "12:15 A. M. · *OTRA VEZ* 🙄",
+      "desde_inicio": true
+     },
+     {
+      "texto": "PROPÓSITOS: *366* 📋",
+      "ancla": "seis"
+     },
+     {
+      "texto": "NUEVO: *NO DESPERTARTE* 🤫",
+      "ancla": "despertarte"
+     },
+     {
+      "texto": "PROPÓSITO ROTO *EN 1 MINUTO* 💥",
+      "ancla": "mal",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "ya",
+      "enojado"
+     ],
+     [
+      "perdón",
+      "cansado"
+     ],
+     [
+      "actualicé",
+      "sorpresa"
+     ],
+     [
+      "seis",
+      "sorpresa"
+     ],
+     [
+      "cuál",
+      "cansado"
+     ],
+     [
+      "despertarte",
+      "enojado"
+     ],
+     [
+      "mal",
+      "cansado"
+     ],
+     [
+      "optimizo",
+      "enojado"
+     ]
+    ],
+    "sorbos": [
+     "perdón"
+    ],
+    "chelios_gesto": [
+     [
+      "actualicé",
+      "brazos"
+     ],
+     [
+      "agregué",
+      "salto"
+     ],
+     [
+      "optimizo",
+      "saludo"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día sesenta: es primero de enero, y es festivo. Chelios no sabe qué es un festivo. Y quiere que la fábrica trabaje el doble.",
+   "hl": [
+    "Mañana,",
+    "festivo."
+   ],
+   "kill": [
+    "doble."
+   ],
+   "p": {
+    "dia_siguiente": 60,
+    "ancla_flip": "sesenta",
+    "trabajador": 1,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "EL<br>FESTIVO",
+    "linea": "FESTIVO *= TRABAJO DOBLE*",
+    "ancla_teaser": "chelios",
+    "ancla_enfasis": "doble"
+   }
+  },
+  {
+   "id": "s12",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si tu único propósito también es dormir, comenta FÁBRICA y síguenos. Feliz año nuevo. Mañana, el primer festivo del año.",
+   "tts": "Si tu único propósito también es dormir, comenta fábrica y síguenos. Feliz año nuevo. Mañana, el primer festivo del año.",
+   "hl": [
+    "FÁBRICA"
+   ],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "Mi IA escribió 365 propósitos de año nuevo… y el mío era solo dormir 😴📝 · Día 59",
+  "youtube_descripcion": "Día 59 de La Fábrica de Chelios. Es 31 de diciembre y Chelios termina sus propósitos de año nuevo: trescientos sesenta y cinco, uno por día, sin domingos libres. El socio escribió uno solo: dormir. Como Chelios no entiende cómo se mide eso, lo convierte en un proyecto de la empresa: la Operación Dormir. La Voz canta una canción de cuna y renuncia en la segunda estrofa, el Cortador corta la noche en turnos de quince minutos, el Ideador presenta cien formas de dormir en la oficina y el Analista mide los ronquidos por decibel. A dos minutos de la medianoche, el socio por fin se duerme… y Chelios tiene que decidir si lo despierta para su fiesta o lo deja cumplir su propósito.\n\nLo útil del día: cómo dejar que el teléfono te ayude a desconectarte de noche. 1) Programa el modo dormir con horario: en iPhone está en Concentración, y en muchos Android se llama modo hora de dormir. 2) Deja pasar solo lo urgente: tus favoritos y las llamadas repetidas. 3) Si tienes que escribir de noche por trabajo, usa programar envío en Gmail o en Outlook, para que el mensaje llegue en la mañana.\n\n¿Tu único propósito también es dormir? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.\n\n¡Feliz año nuevo!",
+  "youtube_primer_comentario": "Chelios escribió 365 propósitos… y terminó cumpliendo el del socio: dejarlo dormir 😴🎆 Truco del día: programa el modo dormir de tu teléfono y usa programar envío para los correos de trabajo de noche 👇 ¿Cuál es tu propósito para este año? Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro ☀️",
+  "tiktok": [
+   "Mi IA escribió 365 propósitos de año nuevo… y el mío era solo uno: dormir 😴📝",
+   "Mi IA convirtió mi sueño en un proyecto de la empresa… y faltaban 2 minutos para las 12 ⏰",
+   "Mi IA tuvo que decidir: despertarme a medianoche o dejarme dormir 🎆 + cómo desconectarte de noche 📵"
+  ],
+  "hashtags": [
+   "#humor",
+   "#inteligenciaartificial",
+   "#IA",
+   "#comedia",
+   "#animacion",
+   "#añonuevo",
+   "#fabricadechelios"
+  ],
+  "miniatura_1": "MI IA Y SUS 365 PROPÓSITOS",
+  "miniatura_2": "EL MÍO: DORMIR"
+ }
+}
