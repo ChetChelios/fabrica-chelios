@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-043",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 43",
+  "titulo": "Relación a la <i>mitad</i>",
+  "subtitulo": "(y 4 datos más de GTA 6)",
+  "portada": "PARCHE",
+  "intro": {
+    "texto": "Un dataminer dice que un parche silencioso hace que la relación de Jason y Lucía se enfríe el doble de rápido. Cinco datos de GTA seis, sin spoilers. Ojo con el cinco.",
+    "tts": "Un dateimáiner dice que un parche silencioso hace que la relación de Yéison y Lucía se enfríe el doble de rápido. Cinco datos de Yitiéi seis, sin spoilers. Ojo con el cinco."
+  },
+  "items": [
+    {
+      "etiqueta": "la relación",
+      "estilo": "synth",
+      "texto": "Uno: según el dataminer Tex2, el contador que enfría la relación entre Jason y Lucía bajó de seis a tres horas del juego, y las actividades juntos dan menos puntos. Rockstar no lo ha confirmado.",
+      "tts": "Uno: según el dateimáiner Técsdos, el contador que enfría la relación entre Yéison y Lucía bajó de seis a tres horas del juego, y las actividades juntos dan menos puntos. Róckstar no lo ha confirmado.",
+      "card": {
+        "grande": "3 H",
+        "linea": "ANTES ERAN 6: LA RELACIÓN SE ENFRÍA AL DOBLE",
+        "nota": "Tex2 · RockstarINTEL · 29 dic"
+      }
+    },
+    {
+      "etiqueta": "el Año Nuevo",
+      "estilo": "neon",
+      "texto": "Dos: no hay evento de Año Nuevo en GTA seis. Rockstar lleva cinco publicaciones del juego en su Newswire, y la última es del once de diciembre.",
+      "tts": "Dos: no hay evento de Año Nuevo en Yitiéi seis. Róckstar lleva cinco publicaciones del juego en su Niúsguair, y la última es del once de diciembre.",
+      "card": {
+        "filas": [
+          {
+            "texto": "5 POSTS",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "ÚLTIMO: 11 DIC",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "AÑO NUEVO: NADA",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "GamerHeadlines · 30 dic"
+      }
+    },
+    {
+      "etiqueta": "el glitch",
+      "estilo": "synth",
+      "texto": "Tres: si cambias de personaje justo cuando el otro recibe un golpe mortal, sigues jugando con el que queda vivo. Al caído no lo recuperas sin cargar.",
+      "tts": "Tres: si cambias de personaje justo cuando el otro recibe un golpe mortal, sigues jugando con el que queda vivo. Al caído no lo recuperas sin cargar.",
+      "card": {
+        "grande": "WASTED",
+        "linea": "CAMBIA DE PERSONAJE A TIEMPO Y SIGUES",
+        "nota": "Power Up Gaming · 29 dic"
+      }
+    },
+    {
+      "etiqueta": "GTA Online",
+      "estilo": "neon",
+      "texto": "Cuatro: en GTA Online, el de GTA cinco, solo por entrar te dan veinte cohetes y un traje de champaña, hasta el seis de enero.",
+      "tts": "Cuatro: en Yitiéi Onlain, el de Yitiéi cinco, solo por entrar te dan veinte cohetes y un traje de champaña, hasta el seis de enero.",
+      "card": {
+        "filas": [
+          {
+            "texto": "20 COHETES",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "TRAJE CHAMPAÑA",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "HASTA EL 6 ENE",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "GTA V · Power Up Gaming · 30 dic"
+      }
+    },
+    {
+      "etiqueta": "el truco",
+      "estilo": "synth",
+      "texto": "Y cinco: según el mismo dataminer, dormir o saltar el tiempo te quita cinco puntos de relación. El truco: pasar por la casa segura pausa el contador.",
+      "tts": "Y cinco: según el mismo dateimáiner, dormir o saltar el tiempo te quita cinco puntos de relación. El truco: pasar por la casa segura pausa el contador.",
+      "card": {
+        "grande": "-5",
+        "linea": "PUNTOS SI SALTAS EL TIEMPO: MEJOR VE A CASA",
+        "nota": "Tex2 · RockstarINTEL · 29 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Te importa la relación de Jason y Lucía? Comenta GTA y sígueme.",
+    "tts": "¿Te importa la relación de Yéison y Lucía? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "El dataminer Tex2 (vía un post en GTAForums) dice que un parche reciente, sin anuncio de Rockstar, redujo los puntos de las actividades juntos y bajó el temporizador de deterioro de la relación de Jason y Lucía de 6 a 3 horas del juego; Rockstar no lo ha confirmado: RockstarINTEL (Aaron Trueman, 29 dic 2026); VGTimes (29 dic 2026)",
+    "Rockstar no ha anunciado un evento de Año Nuevo para GTA VI: su Newswire tiene cinco publicaciones de GTA VI desde el lanzamiento, la última del 11 dic 2026, y ninguna menciona Año Nuevo ni un evento: GamerHeadlines (Jasmine Chiam, 30 dic 2026)",
+    "Glitch: cambiar al otro protagonista justo después de que uno recibe daño letal evita la pantalla Wasted y deja seguir con el sobreviviente; el caído no se recupera sin recargar partida. Lo reportó primero el usuario de Reddit PO1NT_L3SS: Power Up Gaming (Khizar Mundia, 29 dic 2026); VGTimes (29 dic 2026)",
+    "GTA Online (GTA V), semana del 30 dic 2026 al 6 ene 2027: al iniciar sesión se reciben 20 Firework Rockets y la chaqueta y el pantalón Champagne Pop Fitted, entre otros regalos: Power Up Gaming (30 dic 2026)",
+    "Según Tex2, saltar el tiempo (dormir o misiones de historia) cuesta 5 puntos de relación, y el temporizador se pausa en una casa segura; hacer 'Check In' lo reinicia. Rockstar no lo ha confirmado: RockstarINTEL (Aaron Trueman, 29 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "GTA 6: ¿un parche secreto enfría a Jason y Lucía el doble de rápido? 💔 + 4 datos #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (31 dic 2026). Sin spoilers de la historia. 1) Según el dataminer Tex2, un parche silencioso bajó de 6 a 3 horas del juego el contador que enfría la relación de Jason y Lucía, y las actividades juntos dan menos puntos (Rockstar no lo ha confirmado). 2) No hay evento de Año Nuevo en GTA 6: Rockstar lleva cinco publicaciones del juego en su Newswire, la última del 11 de diciembre. 3) Glitch: si cambias de personaje justo cuando el otro recibe un golpe mortal, sigues jugando con el sobreviviente. 4) En GTA Online (GTA V), por entrar esta semana recibes 20 cohetes de fuegos artificiales y un traje de champaña, hasta el 6 de enero. 5) Según Tex2, dormir o saltar el tiempo quita 5 puntos de relación; pasar por la casa segura pausa el contador.\n\n¿Te importa la relación de Jason y Lucía? Comenta GTA. ¡Feliz año nuevo!\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "💔 ¿Te importa la relación de Jason y Lucía? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮 ¡Feliz 2027! 🎆",
+    "tiktok": "¿Un parche secreto hace que la relación de Jason y Lucía se enfríe el doble de rápido? 💔 Lo dice un dataminer; Rockstar no lo ha confirmado. Además: no hay evento de Año Nuevo en GTA 6, el glitch para seguir jugando si muere tu personaje y cohetes gratis en GTA Online 🎆. Sin spoilers.",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#GTAOnline",
+      "#gaming",
+      "#noticiasgamer",
+      "#fabricadechelios"
+    ]
+  }
+}
