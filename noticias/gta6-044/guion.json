@@ -1,0 +1,125 @@
+{
+  "serie": "noticias",
+  "formato": "lista",
+  "tema": "synth",
+  "slug": "gta6-044",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "marca": "CHELIOS NOTICIAS",
+  "chip": "GTA 6 · 44",
+  "titulo": "Adiós a la <i>viñeta</i>",
+  "subtitulo": "(y 4 datos más de GTA 6)",
+  "portada": "AJUSTE",
+  "intro": {
+    "texto": "Un dataminer encontró una opción escondida para quitar la sombra de los bordes en GTA seis. Cinco datos, sin spoilers. Ojo con el cinco.",
+    "tts": "Un dateimáiner encontró una opción escondida para quitar la sombra de los bordes en Yitiéi seis. Cinco datos, sin spoilers. Ojo con el cinco."
+  },
+  "items": [
+    {
+      "etiqueta": "la viñeta",
+      "estilo": "synth",
+      "texto": "Uno: según el dataminer Tex2, el juego ya trae una opción para reducir la viñeta, el oscurecido de los bordes. Aún no sale en el menú, y Rockstar no lo ha confirmado.",
+      "tts": "Uno: según el dateimáiner Técsdos, el juego ya trae una opción para reducir la viñeta, el oscurecido de los bordes. Aún no sale en el menú, y Róckstar no lo ha confirmado.",
+      "card": {
+        "grande": "VIÑETA",
+        "linea": "OPCIÓN OCULTA PARA SUAVIZAR LOS BORDES",
+        "nota": "Tex2 · Forbes · 31 dic"
+      }
+    },
+    {
+      "etiqueta": "la relación",
+      "estilo": "neon",
+      "texto": "Dos: un periodista de GAMINGbible robó sesenta veces la misma tienda con Lucía para subir la relación al máximo. No subió.",
+      "tts": "Dos: un periodista de Gueiminbáibol robó sesenta veces la misma tienda con Lucía para subir la relación al máximo. No subió.",
+      "card": {
+        "filas": [
+          {
+            "texto": "60 ROBOS",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "NO SUBIÓ",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "QUEDÓ EN 3/4",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "GAMINGbible · 31 dic"
+      }
+    },
+    {
+      "etiqueta": "el ajuste",
+      "estilo": "synth",
+      "texto": "Tres, ajuste: baja los efectos de estado del jugador de cinco a uno o dos, y apaga los efectos de golpe. La pantalla se ve más limpia.",
+      "tts": "Tres, ajuste: baja los efectos de estado del jugador de cinco a uno o dos, y apaga los efectos de golpe. La pantalla se ve más limpia.",
+      "card": {
+        "grande": "5 → 1",
+        "linea": "EFECTOS DE ESTADO: BÁJALOS Y GANAS VISTA",
+        "nota": "GAMINGbible · 30 dic"
+      }
+    },
+    {
+      "etiqueta": "GTA Online",
+      "estilo": "neon",
+      "texto": "Cuatro: en GTA Online, el de GTA cinco, esta semana las entregas de pizza pagan cinco veces más, y te regalan un carro, el Maibatsu MonstroCiti, hasta el seis de enero.",
+      "tts": "Cuatro: en Yitiéi Onlain, el de Yitiéi cinco, esta semana las entregas de pizza pagan cinco veces más, y te regalan un carro, el Maibatsu Mónstrociti, hasta el seis de enero.",
+      "card": {
+        "filas": [
+          {
+            "texto": "PIZZA X5",
+            "color": "#45E3FF"
+          },
+          {
+            "texto": "CARRO GRATIS",
+            "color": "#FF4FD8"
+          },
+          {
+            "texto": "HASTA EL 6 ENE",
+            "color": "#5BE75B"
+          }
+        ],
+        "nota": "GTA V · RockstarINTEL · 30 dic"
+      }
+    },
+    {
+      "etiqueta": "el rival",
+      "estilo": "synth",
+      "texto": "Y cinco: Soulja Boy lanzó gratis en pecé la beta de Trap City, un juego tipo GTA hecho con inteligencia artificial. Los fans se burlaron: es muy inestable.",
+      "tts": "Y cinco: Sólya Boi lanzó gratis en pecé la beta de Trap Citi, un juego tipo Yitiéi hecho con inteligencia artificial. Los fans se burlaron: es muy inestable.",
+      "card": {
+        "grande": "BETA",
+        "linea": "EL RIVAL DE SOULJA BOY, HECHO CON IA",
+        "nota": "GAMINGbible · 30 dic"
+      }
+    }
+  ],
+  "cta": {
+    "texto": "¿Tú quitarías la viñeta? Comenta GTA y sígueme.",
+    "tts": "¿Tú quitarías la viñeta? Comenta yitiéi y sígueme.",
+    "palabra": "GTA",
+    "linea": "y sígueme: cada día, lo nuevo de GTA 6"
+  },
+  "fuentes": [
+    "El dataminer Tex2 dice que Rockstar agregó una opción 'Reduce Vignetting' ('suaviza los efectos de viñeta de cámara aplicados a la pantalla') que aún no aparece en el menú de ajustes; al parecer no permite apagarla del todo; sin fecha y sin confirmación de Rockstar: Forbes (Paul Tassi, publicado 28 dic, actualizado 31 dic 2026); WindowsForum (29 dic 2026)",
+    "Prueba del periodista: 60 robos a la tienda Quick Buck con Lucía no devolvieron la relación al nivel máximo 'Hot Together' (4/4); durmiendo, la relación aguantó unos 7 días del juego y bajó a los 9–10 días; actividades románticas tampoco la subieron: GAMINGbible (Richard Breslin, 31 dic 2026)",
+    "Ajustes recomendados: 'Player Status Effects Intensity' de 5 (por defecto) a 1–2 o apagado; 'Hit Effect Intensity' apagado; 'Awareness Effects Intensity' unos niveles abajo: GAMINGbible (Sam Cawley, 30 dic 2026)",
+    "GTA Online (GTA V), semana del 30 dic 2026 al 6 ene 2027: 5x GTA$ y RP en entregas de pizza; Maibatsu MonstroCiti gratis en Southern San Andreas Super Autos hasta el 6 de enero: RockstarINTEL (30 dic 2026)",
+    "Soulja Boy publicó gratis para PC una beta pública de 'Soulja Boy: Trap City', juego de mundo abierto inspirado en GTA hecho con IA; fans de GTA VI se burlaron en X por lo inestable: GAMINGbible (30 dic 2026)"
+  ],
+  "publicacion": {
+    "youtube_titulo": "GTA 6: encuentran una opción oculta para quitar la viñeta 👀 + 4 datos #Shorts",
+    "youtube_descripcion": "Chelios Noticias · 5 datos de GTA 6 de hoy (1 ene 2027). Sin spoilers de la historia. 1) Según el dataminer Tex2, Rockstar ya metió una opción para reducir la viñeta (el oscurecido de los bordes); aún no sale en el menú y Rockstar no lo ha confirmado. 2) Un periodista de GAMINGbible robó 60 veces la misma tienda con Lucía y la relación no volvió al nivel máximo. 3) Ajuste recomendado: baja los efectos de estado del jugador de 5 a 1 o 2 y apaga los efectos de golpe. 4) En GTA Online (GTA V), pizza x5 y el Maibatsu MonstroCiti gratis hasta el 6 de enero. 5) Soulja Boy lanzó gratis en PC la beta de Trap City, un juego tipo GTA hecho con IA.\n\n¿Tú quitarías la viñeta? Comenta GTA. ¡Feliz 2027!\n\nHecho con IA: guion, voz sintética y animación de La Fábrica de Chelios. Video informativo de un fan, sin imágenes del juego; no está afiliado a Rockstar Games ni a Take-Two.",
+    "youtube_primer_comentario": "👀 ¿Tú quitarías la viñeta de GTA 6? 👇 Comenta GTA y sígueme: cada día, lo nuevo de GTA 6 🎮",
+    "tiktok": "¿Por fin se podrá quitar la sombra negra de los bordes en GTA 6? 👀 Un dataminer encontró la opción escondida; Rockstar no lo ha confirmado. Además: 60 robos para salvar la relación con Lucía, el ajuste que limpia tu pantalla, pizza x5 en GTA Online y el 'rival' de Soulja Boy hecho con IA. Sin spoilers.",
+    "hashtags": [
+      "#GTA6",
+      "#GTAVI",
+      "#GTAOnline",
+      "#gaming",
+      "#noticiasgamer",
+      "#fabricadechelios"
+    ]
+  }
+}
