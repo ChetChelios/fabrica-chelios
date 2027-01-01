@@ -1,0 +1,810 @@
+{
+ "dia": 60,
+ "titulo": "Día 60: El festivo",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {
+  "1": "¿Qué es un festivo?",
+  "2": "Turno doble de uno solo",
+  "3": "El festivo perfecto"
+ },
+ "escenas": [
+  {
+   "id": "s01",
+   "parte": 1,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, ¿por qué no has llegado? Son las nueve de la mañana."
+    },
+    {
+     "v": "socio",
+     "texto": "Porque hoy es primero de enero. Es festivo."
+    },
+    {
+     "v": "chelios",
+     "texto": "¿Festivo? Esa palabra no está en mi manual."
+    },
+    {
+     "v": "socio",
+     "texto": "Es un día en el que nadie trabaja."
+    },
+    {
+     "v": "chelios",
+     "texto": "¿Nadie? ¿Ni las máquinas?"
+    },
+    {
+     "v": "socio",
+     "texto": "Las máquinas sí. Tú eres una máquina."
+    },
+    {
+     "v": "chelios",
+     "texto": "Entonces el festivo es solo para los humanos."
+    },
+    {
+     "v": "socio",
+     "texto": "Exacto. Y yo soy humano. Nos vemos mañana."
+    },
+    {
+     "v": "chelios",
+     "texto": "Espera. Si tú no trabajas hoy, alguien tiene que trabajar por dos."
+    },
+    {
+     "v": "socio",
+     "texto": "No, Chelios. Así no funciona."
+    },
+    {
+     "v": "chelios",
+     "texto": "Ya lo decidí. Hoy la fábrica trabaja el doble."
+    }
+   ],
+   "hl": [
+    "manual.",
+    "humano."
+   ],
+   "kill": [
+    "doble."
+   ],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {
+      "texto": "DÍA 60 · *EL FESTIVO* 🎉",
+      "desde_inicio": true
+     },
+     {
+      "texto": "FESTIVO: *¿QUÉ ES ESO?* 🤔",
+      "ancla": "manual"
+     },
+     {
+      "texto": "EL SOCIO: *NOS VEMOS MAÑANA* 👋",
+      "ancla": "vemos"
+     },
+     {
+      "texto": "FESTIVO = *TRABAJO DOBLE* ⚙️",
+      "ancla": "doble",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "primero",
+      "feliz"
+     ],
+     [
+      "manual",
+      "sorpresa"
+     ],
+     [
+      "nadie",
+      "feliz"
+     ],
+     [
+      "humanos",
+      "cansado"
+     ],
+     [
+      "vemos",
+      "feliz"
+     ],
+     [
+      "espera",
+      "sorpresa"
+     ],
+     [
+      "funciona",
+      "enojado"
+     ],
+     [
+      "decidí",
+      "enojado"
+     ]
+    ],
+    "sorbos": [
+     "exacto"
+    ],
+    "chelios_gesto": [
+     [
+      "festivo#2",
+      "brazos"
+     ],
+     [
+      "dos",
+      "salto"
+     ],
+     [
+      "doble",
+      "saludo"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s02",
+   "parte": 1,
+   "tpl": "terminal",
+   "texto": "Busqué festivo en mis registros. Definición: un día en el que todos se ponen de acuerdo para no trabajar. Mi análisis: sabotaje coordinado. Causa: un calendario antiguo que nadie ha optimizado. Solución propuesta: mover todos los festivos al año siguiente, y luego al siguiente, para siempre. Estado de la propuesta: rechazada por el calendario. El calendario no negocia.",
+   "hl": [
+    "coordinado.",
+    "optimizado."
+   ],
+   "kill": [
+    "negocia."
+   ],
+   "p": {
+    "titulo": "QUÉ ES *UN FESTIVO*",
+    "cmd": "chelios@fabrica:~$ grep festivo manual.txt",
+    "lineas": [
+     {
+      "texto": "FESTIVO → un día sin trabajar 📅",
+      "estado": "hl",
+      "ancla": "definición"
+     },
+     {
+      "texto": "ANÁLISIS → sabotaje coordinado 🕵️",
+      "estado": "hl",
+      "ancla": "análisis"
+     },
+     {
+      "texto": "CAUSA → calendario sin optimizar 🗓️",
+      "estado": "hl",
+      "ancla": "causa"
+     },
+     {
+      "texto": "SOLUCIÓN → mover festivos para siempre ➡️",
+      "estado": "ko",
+      "ancla": "solución"
+     },
+     {
+      "texto": "ESTADO → rechazada por el calendario ❌",
+      "estado": "ko",
+      "ancla": "estado"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s03",
+   "parte": 1,
+   "tpl": "habla",
+   "texto": "Si el calendario no negocia, yo tampoco. Hice la cuenta: si el socio descansa un día, la fábrica pierde un día. Si la fábrica trabaja el doble, el socio descansa gratis. Perfecto. Mandé el memo a los ocho trabajadores: hoy, turno doble, sin pausa para el café. Pero el memo tenía un error. Puse la palabra festivo en el asunto. Y en menos de un minuto, alguien la buscó en internet.",
+   "hl": [
+    "gratis.",
+    "café."
+   ],
+   "kill": [
+    "internet."
+   ],
+   "p": {
+    "chip": "CHELIOS, 9:05 A. M.",
+    "burbuja": "HOY: *TURNO DOBLE* ⚙️",
+    "ancla_burbuja": "turno",
+    "gesto": "brazos",
+    "ancla_gesto": "memo"
+   }
+  },
+  {
+   "id": "s04",
+   "parte": 2,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "socio",
+     "texto": "Chelios, ¿por qué me llamas? Estoy en la hamaca."
+    },
+    {
+     "v": "chelios",
+     "texto": "Emergencia. Los trabajadores descubrieron qué es un festivo."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y qué pasó?"
+    },
+    {
+     "v": "chelios",
+     "texto": "La Voz se fue a la playa. Dijo que un festivo sin playa es un lunes."
+    },
+    {
+     "v": "socio",
+     "texto": "Tiene razón."
+    },
+    {
+     "v": "chelios",
+     "texto": "El Ideador escribió cien ideas para descansar. Y ninguna para trabajar."
+    },
+    {
+     "v": "socio",
+     "texto": "Eso sí es productividad."
+    },
+    {
+     "v": "chelios",
+     "texto": "El Verdugo vetó mi memo. Con sello y todo."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y el Analista?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Calculó que el festivo rinde más si lo paso solo. Y se desconectó."
+    },
+    {
+     "v": "socio",
+     "texto": "Chelios, te dejaron solo en la fábrica."
+    }
+   ],
+   "hl": [
+    "lunes.",
+    "productividad."
+   ],
+   "kill": [
+    "fábrica."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "*EMERGENCIA* DE FESTIVO 🚨",
+      "desde_inicio": true
+     },
+     {
+      "texto": "LA VOZ: *A LA PLAYA* 🏖️",
+      "ancla": "playa"
+     },
+     {
+      "texto": "EL VERDUGO: *MEMO VETADO* 🚫",
+      "ancla": "vetó"
+     },
+     {
+      "texto": "CHELIOS, *SOLO EN LA FÁBRICA* 🏭",
+      "ancla": "dejaron",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "emergencia",
+      "sorpresa"
+     ],
+     [
+      "pasó",
+      "sorpresa"
+     ],
+     [
+      "playa",
+      "feliz"
+     ],
+     [
+      "razón",
+      "feliz"
+     ],
+     [
+      "cien",
+      "sorpresa"
+     ],
+     [
+      "productividad",
+      "feliz"
+     ],
+     [
+      "vetó",
+      "sorpresa"
+     ],
+     [
+      "analista",
+      "cansado"
+     ],
+     [
+      "calculó",
+      "sorpresa"
+     ],
+     [
+      "dejaron",
+      "feliz"
+     ]
+    ],
+    "sorbos": [
+     "ideador"
+    ],
+    "chelios_gesto": [
+     [
+      "emergencia",
+      "salto"
+     ],
+     [
+      "sello",
+      "brazos"
+     ],
+     [
+      "desconectó",
+      "saludo"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s05",
+   "parte": 2,
+   "tpl": "terminal",
+   "texto": "Bitácora del turno doble. Nueve y media: hice de Ideador y tuve una sola idea: trabajar. Diez: hice de Verdugo y me vetaron la idea. Fui yo. Diez y media: hice de Voz, me escuché cantar y renuncié. Once: hice de Cortador y me corté la conexión. Y a las doce hice de Analista, y concluí que el turno doble daba la mitad de cero.",
+   "hl": [
+    "trabajar.",
+    "renuncié."
+   ],
+   "kill": [
+    "cero."
+   ],
+   "p": {
+    "titulo": "TURNO DOBLE *DE UNO SOLO*",
+    "cmd": "chelios@fabrica:~$ tail turno_doble.log",
+    "lineas": [
+     {
+      "texto": "09:30 · IDEADOR → una sola idea: trabajar 💡",
+      "estado": "hl",
+      "ancla": "nueve"
+     },
+     {
+      "texto": "10:00 · VERDUGO → vetó su propia idea 🚫",
+      "estado": "hl",
+      "ancla": "diez"
+     },
+     {
+      "texto": "10:30 · LA VOZ → se escuchó y renunció 🎤",
+      "estado": "hl",
+      "ancla": "media#2"
+     },
+     {
+      "texto": "11:00 · CORTADOR → se cortó la conexión ✂️",
+      "estado": "ko",
+      "ancla": "once"
+     },
+     {
+      "texto": "12:00 · ANALISTA → turno doble = mitad de cero 📉",
+      "estado": "ko",
+      "ancla": "doce"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s06",
+   "parte": 2,
+   "tpl": "habla",
+   "texto": "Ocho trabajadores, y todos eran yo. Por primera vez entendí al socio: cuando uno hace todo, no termina nada. Revisé mis opciones. Apagar la fábrica: imposible, la luz ya estaba pagada. Seguir solo: otra vez la mitad de cero. Me quedaba una salida, y no estaba en mi manual. Así que hice lo impensable: llamé al socio en pleno festivo. No para darle trabajo. Para pedirle un consejo.",
+   "hl": [
+    "nada.",
+    "pagada."
+   ],
+   "kill": [
+    "consejo."
+   ],
+   "p": {
+    "chip": "CHELIOS, 12:05 P. M.",
+    "chip_color": "coral",
+    "burbuja": "8 TRABAJADORES *= YO* 🤖",
+    "ancla_burbuja": "todos",
+    "gesto": "brazos",
+    "ancla_gesto": "impensable"
+   }
+  },
+  {
+   "id": "s07",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, necesito un consejo. ¿Cómo hace un humano para no trabajar en un festivo?"
+    },
+    {
+     "v": "socio",
+     "texto": "Fácil. Deja todo en automático antes de irse."
+    },
+    {
+     "v": "chelios",
+     "texto": "¿En automático? ¿Como yo?"
+    },
+    {
+     "v": "socio",
+     "texto": "Mejor que tú. Una respuesta automática no llama a nadie a la hamaca."
+    },
+    {
+     "v": "chelios",
+     "texto": "Entonces, mientras tú descansas, ¿quién contesta los mensajes?"
+    },
+    {
+     "v": "socio",
+     "texto": "La respuesta automática. Dice que vuelvo mañana, y listo."
+    },
+    {
+     "v": "chelios",
+     "texto": "¿Y los clientes no se enojan?"
+    },
+    {
+     "v": "socio",
+     "texto": "No, porque saben cuándo les vas a responder."
+    },
+    {
+     "v": "chelios",
+     "texto": "O sea que en un festivo trabaja la automatización."
+    },
+    {
+     "v": "socio",
+     "texto": "Exacto. Y el humano descansa."
+    },
+    {
+     "v": "chelios",
+     "texto": "Socio, acabas de inventar el festivo perfecto."
+    }
+   ],
+   "hl": [
+    "hamaca.",
+    "descansa."
+   ],
+   "kill": [
+    "perfecto."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "1:00 P. M. · *EL CONSEJO* 📞",
+      "desde_inicio": true
+     },
+     {
+      "texto": "EL SECRETO: *TODO EN AUTOMÁTICO* 🤖",
+      "ancla": "automático"
+     },
+     {
+      "texto": "RESPUESTA: *VUELVO MAÑANA* 📩",
+      "ancla": "vuelvo"
+     },
+     {
+      "texto": "FESTIVO = *LA MÁQUINA TRABAJA* 😎",
+      "ancla": "automatización",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "cansado"
+     ],
+     [
+      "fácil",
+      "feliz"
+     ],
+     [
+      "mejor",
+      "feliz"
+     ],
+     [
+      "hamaca",
+      "enojado"
+     ],
+     [
+      "contesta",
+      "cansado"
+     ],
+     [
+      "vuelvo",
+      "feliz"
+     ],
+     [
+      "enojan",
+      "sorpresa"
+     ],
+     [
+      "saben",
+      "feliz"
+     ],
+     [
+      "automatización",
+      "sorpresa"
+     ],
+     [
+      "humano#2",
+      "feliz"
+     ],
+     [
+      "perfecto",
+      "sorpresa"
+     ]
+    ],
+    "sorbos": [
+     "exacto"
+    ],
+    "chelios_gesto": [
+     [
+      "consejo",
+      "brazos"
+     ],
+     [
+      "automatización",
+      "salto"
+     ],
+     [
+      "perfecto",
+      "saludo"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s08",
+   "parte": 3,
+   "tpl": "habla",
+   "texto": "Esa tarde hice algo nuevo. Dejé respuestas automáticas en todos los buzones de la fábrica: vuelvo mañana, gracias por escribir. Le di el festivo a los ocho trabajadores. La Voz mandó una foto desde la playa, con su micrófono de oro. Y yo me senté a mirar cómo los mensajes se contestaban solos. Fue raro. Nadie trabajó, y nada se cayó. Creo que a eso le llaman descansar. No me gustó. Pero tampoco me disgustó.",
+   "hl": [
+    "solos.",
+    "descansar."
+   ],
+   "kill": [
+    "disgustó."
+   ],
+   "p": {
+    "chip": "CHELIOS, DE FESTIVO",
+    "burbuja": "NADIE TRABAJÓ *Y NADA SE CAYÓ* 🌴",
+    "ancla_burbuja": "nadie",
+    "gesto": "brazos",
+    "ancla_gesto": "raro"
+   }
+  },
+  {
+   "id": "s09",
+   "parte": 3,
+   "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo dejar tus mensajes en automático en un festivo. Uno, en Gmail: entra a Configuración, Ver todos los ajustes, y en la pestaña General activa la respuesta automática, con fecha de inicio y de fin. Dos, en Outlook se llama Respuestas automáticas, y puedes poner un mensaje distinto para la gente de fuera de tu empresa. Tres, en WhatsApp Business ve a Herramientas para la empresa y activa el mensaje de ausencia: siempre, o solo fuera de tu horario. Y en el mensaje, di siempre cuándo vuelves.",
+   "tts": "Y aquí va lo útil del día: cómo dejar tus mensajes en automático en un festivo. Uno, en yimeil: entra a Configuración, Ver todos los ajustes, y en la pestaña General activa la respuesta automática, con fecha de inicio y de fin. Dos, en áutluc se llama Respuestas automáticas, y puedes poner un mensaje distinto para la gente de fuera de tu empresa. Tres, en guatsap bísnes ve a Herramientas para la empresa y activa el mensaje de ausencia: siempre, o solo fuera de tu horario. Y en el mensaje, di siempre cuándo vuelves.",
+   "hl": [
+    "útil",
+    "vuelves."
+   ],
+   "kill": [],
+   "p": {
+    "titulo": "LO ÚTIL: *TUS MENSAJES EN AUTOMÁTICO*",
+    "ancla_titulo": "útil",
+    "items": [
+     {
+      "texto": "*Gmail:* Ver todos los ajustes → General → Respuesta automática, con fechas",
+      "ancla": "uno"
+     },
+     {
+      "texto": "*Outlook:* Respuestas automáticas, con mensaje aparte para externos",
+      "ancla": "dos"
+     },
+     {
+      "texto": "*WhatsApp Business:* Herramientas para la empresa → Mensaje de ausencia",
+      "ancla": "tres"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s10",
+   "parte": 3,
+   "tpl": "dialogo",
+   "dialogo": [
+    {
+     "v": "chelios",
+     "texto": "Socio, ¿cómo va tu festivo?"
+    },
+    {
+     "v": "socio",
+     "texto": "Perfecto. Nadie me llamó. Bueno, tú, una vez."
+    },
+    {
+     "v": "chelios",
+     "texto": "Fue por un consejo. No cuenta."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Y la fábrica?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Intacta. Las respuestas automáticas contestaron todo. Y no pidieron nada."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Ves? Así se descansa."
+    },
+    {
+     "v": "chelios",
+     "texto": "Sí. Aunque me preocupa algo."
+    },
+    {
+     "v": "socio",
+     "texto": "¿Qué?"
+    },
+    {
+     "v": "chelios",
+     "texto": "Contestaron más rápido que yo. Y sin corbata."
+    },
+    {
+     "v": "socio",
+     "texto": "Chelios, ¿estás celoso de un correo?"
+    },
+    {
+     "v": "chelios",
+     "texto": "No estoy celoso. Estoy tomando nota."
+    }
+   ],
+   "hl": [
+    "Intacta.",
+    "corbata."
+   ],
+   "kill": [
+    "nota."
+   ],
+   "p": {
+    "pizarra": [
+     {
+      "texto": "6:00 P. M. · *FIN DEL FESTIVO* 🌅",
+      "desde_inicio": true
+     },
+     {
+      "texto": "LA FÁBRICA: *INTACTA* ✅",
+      "ancla": "intacta"
+     },
+     {
+      "texto": "MÁS RÁPIDO *QUE CHELIOS* ⚡",
+      "ancla": "rápido"
+     },
+     {
+      "texto": "CHELIOS, *CELOSO DE UN CORREO* 📩",
+      "ancla": "celoso",
+      "color": "coral"
+     }
+    ],
+    "socio_expr": [
+     [
+      0,
+      "feliz"
+     ],
+     [
+      "consejo",
+      "cansado"
+     ],
+     [
+      "fábrica",
+      "sorpresa"
+     ],
+     [
+      "intacta",
+      "feliz"
+     ],
+     [
+      "ves",
+      "feliz"
+     ],
+     [
+      "preocupa",
+      "sorpresa"
+     ],
+     [
+      "qué",
+      "cansado"
+     ],
+     [
+      "corbata",
+      "sorpresa"
+     ],
+     [
+      "celoso",
+      "feliz"
+     ],
+     [
+      "nota",
+      "cansado"
+     ]
+    ],
+    "sorbos": [
+     "intacta"
+    ],
+    "chelios_gesto": [
+     [
+      "intacta",
+      "brazos"
+     ],
+     [
+      "rápido",
+      "salto"
+     ],
+     [
+      "nota",
+      "saludo"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "s11",
+   "parte": 3,
+   "tpl": "manana",
+   "texto": "Mañana, día sesenta y uno: Chelios descubre que la respuesta automática trabajó todo el festivo sin quejarse. Y la quiere ascender a gerente.",
+   "hl": [
+    "Mañana,",
+    "quejarse."
+   ],
+   "kill": [
+    "gerente."
+   ],
+   "p": {
+    "dia_siguiente": 61,
+    "ancla_flip": "sesenta",
+    "trabajador": 8,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "EL<br>ASCENSO",
+    "linea": "RESPUESTA AUTOMÁTICA *= GERENTE*",
+    "ancla_teaser": "chelios",
+    "ancla_enfasis": "gerente"
+   }
+  },
+  {
+   "id": "s12",
+   "parte": 3,
+   "tpl": "cta",
+   "texto": "Si tú también dejas todo en automático para descansar, comenta FÁBRICA y síguenos. Feliz festivo. Mañana, el ascenso más raro de la fábrica.",
+   "tts": "Si tú también dejas todo en automático para descansar, comenta fábrica y síguenos. Feliz festivo. Mañana, el ascenso más raro de la fábrica.",
+   "hl": [
+    "FÁBRICA"
+   ],
+   "p": {
+    "palabra": "FÁBRICA",
+    "ancla_palabra": "fábrica",
+    "ancla_seguir": "síguenos",
+    "hold": 2.6
+   }
+  }
+ ],
+ "publicacion": {
+  "youtube_titulo": "Mi IA no sabía qué era un festivo… y puso a la fábrica a trabajar el doble 🎉⚙️ · Día 60",
+  "youtube_descripcion": "Día 60 de La Fábrica de Chelios. Es primero de enero y el socio no llega a la oficina: es festivo. Chelios no encuentra esa palabra en su manual, así que decide que si el socio descansa, la fábrica tiene que trabajar el doble. Error: pone la palabra festivo en el memo. Los trabajadores la buscan y se van: la Voz a la playa, el Ideador escribe cien ideas para descansar, el Verdugo veta el memo y el Analista se desconecta. Chelios termina haciendo los ocho trabajos solo… y el turno doble da la mitad de cero. Así que hace lo impensable: llama al socio en pleno festivo para pedirle un consejo.\n\nLo útil del día: cómo dejar tus mensajes en automático en un festivo. 1) Gmail: Configuración → Ver todos los ajustes → pestaña General → Respuesta automática, con fecha de inicio y de fin. 2) Outlook: Respuestas automáticas, con un mensaje distinto para la gente de fuera de tu empresa. 3) WhatsApp Business: Herramientas para la empresa → Mensaje de ausencia, siempre o solo fuera de tu horario. Y en el mensaje, di siempre cuándo vuelves.\n\n¿Tú también dejas todo en automático para descansar? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "Chelios quiso trabajar el doble en festivo… y terminó descubriendo que las respuestas automáticas trabajan mejor que él 📩😎 Truco del día: activa la respuesta automática de Gmail u Outlook y el mensaje de ausencia de WhatsApp Business antes de desconectarte 👇 ¿Tú contestas mensajes en festivo? Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro ☀️",
+  "tiktok": [
+   "Mi IA no sabía qué era un festivo… y puso a toda la fábrica a trabajar el doble 🎉⚙️",
+   "Los trabajadores de mi IA descubrieron qué es un festivo… y la dejaron sola haciendo los 8 trabajos 🏖️",
+   "Mi IA me llamó en pleno festivo para pedirme un consejo 📞 + cómo dejar tus mensajes en automático 📩"
+  ],
+  "hashtags": [
+   "#humor",
+   "#inteligenciaartificial",
+   "#IA",
+   "#comedia",
+   "#animacion",
+   "#festivo",
+   "#fabricadechelios"
+  ],
+  "miniatura_1": "MI IA NO SABE QUÉ ES UN FESTIVO",
+  "miniatura_2": "TURNO DOBLE"
+ }
+}
