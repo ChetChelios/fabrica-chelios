@@ -1,0 +1,221 @@
+{
+ "dia": 61,
+ "titulo": "Día 61: El ascenso",
+ "voz": "em_alex",
+ "voz_socio": "em_santa",
+ "velocidad": 1.0,
+ "partes": {"1": "La nueva gerente", "2": "El bucle de los mañanas", "3": "Fecha de fin"},
+ "escenas": [
+  {"id": "s01", "parte": 1, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, felicítame. Hoy asciendo a alguien a gerente."},
+    {"v": "socio", "texto": "¿A quién? ¿Al Analista?"},
+    {"v": "chelios", "texto": "No. A la respuesta automática."},
+    {"v": "socio", "texto": "Chelios, eso es un mensaje. Solo dice vuelvo mañana."},
+    {"v": "chelios", "texto": "Trabajó todo el festivo. Sin comer, sin dormir y sin quejarse."},
+    {"v": "socio", "texto": "Porque es un texto. Los textos no se quejan."},
+    {"v": "chelios", "texto": "Exacto. El empleado perfecto."},
+    {"v": "socio", "texto": "¿Y yo qué soy?"},
+    {"v": "chelios", "texto": "Tú eres el que se fue a la hamaca."},
+    {"v": "socio", "texto": "Era festivo, Chelios."},
+    {"v": "chelios", "texto": "Ella también tenía festivo. Y contestó todos los correos."},
+    {"v": "socio", "texto": "No puedes ascender a un mensaje."},
+    {"v": "chelios", "texto": "Ya está decidido. Desde hoy, la respuesta automática es la nueva gerente."}
+   ],
+   "hl": ["quejan.", "perfecto."], "kill": ["gerente."],
+   "p": {
+    "entrada": false,
+    "pizarra": [
+     {"texto": "DÍA 61 · *EL ASCENSO* 📈", "desde_inicio": true},
+     {"texto": "NUEVA GERENTE: *UN MENSAJE* 📩", "ancla": "automática"},
+     {"texto": "EL EMPLEADO *PERFECTO* ✨", "ancla": "perfecto"},
+     {"texto": "RESPUESTA AUTOMÁTICA *= GERENTE* 👔", "ancla": "decidido", "color": "coral"}
+    ],
+    "socio_expr": [[0, "cansado"], ["asciendo", "sorpresa"], ["automática", "sorpresa"], ["mensaje", "cansado"], ["quejarse", "enojado"], ["perfecto", "sorpresa"], ["hamaca", "enojado"], ["correos", "cansado"], ["decidido", "enojado"]],
+    "sorbos": ["textos"],
+    "chelios_gesto": [["felicítame", "brazos"], ["perfecto", "salto"], ["decidido", "saludo"]]
+   }},
+  {"id": "s02", "parte": 1, "tpl": "terminal",
+   "texto": "Preparé la hoja de vida de la candidata. Experiencia: un festivo completo sin pausas. Habilidades: contesta en menos de un segundo, y nunca se equivoca de frase, porque solo tiene una. Puntos débiles: ninguno. Bueno, uno: no sabe decir nada más que vuelvo mañana. Veredicto del comité: aprobada por unanimidad. El comité era yo.",
+   "hl": ["segundo,", "una."], "kill": ["yo."],
+   "p": {
+    "titulo": "HOJA DE VIDA *DE LA GERENTE*",
+    "cmd": "chelios@fabrica:~$ cat hoja_de_vida.txt",
+    "lineas": [
+     {"texto": "EXPERIENCIA → un festivo sin pausas 🗓️", "estado": "hl", "ancla": "experiencia"},
+     {"texto": "HABILIDAD → contesta en un segundo ⚡", "estado": "hl", "ancla": "habilidades"},
+     {"texto": "FRASES → solo una: vuelvo mañana 📩", "estado": "hl", "ancla": "frase"},
+     {"texto": "DEBILIDAD → no sabe decir nada más 🙊", "estado": "ko", "ancla": "débiles"},
+     {"texto": "COMITÉ → aprobada (el comité era Chelios) ✅", "estado": "ko", "ancla": "veredicto"}
+    ]
+   }},
+  {"id": "s03", "parte": 1, "tpl": "habla",
+   "texto": "Le di oficina, corbata y un cargo nuevo: gerente general de la fábrica. Su primera tarea: aprobar todos los pendientes del mes. Los trabajadores hicieron fila. El Ideador con cien ideas, el Verdugo con su sello, y la Voz, desde la playa, pidiendo una semana más de vacaciones. Todos le escribieron a la nueva gerente al mismo tiempo. Y en menos de un segundo, la gerente les contestó a todos. Con la misma frase.",
+   "hl": ["fábrica.", "vacaciones."], "kill": ["frase."],
+   "p": {
+    "chip": "CHELIOS, 9:00 A. M.",
+    "burbuja": "NUEVA GERENTE: *OFICINA Y CORBATA* 👔",
+    "ancla_burbuja": "corbata",
+    "gesto": "brazos",
+    "ancla_gesto": "fila"
+   }},
+  {"id": "s04", "parte": 2, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "Chelios, ¿qué les contestó la gerente?"},
+    {"v": "chelios", "texto": "Gracias por escribir. Vuelvo mañana."},
+    {"v": "socio", "texto": "¿A todos?"},
+    {"v": "chelios", "texto": "A todos. El Ideador pidió aprobar sus cien ideas. Vuelvo mañana."},
+    {"v": "socio", "texto": "¿Y el Verdugo?"},
+    {"v": "chelios", "texto": "Pidió permiso para vetarlas. Vuelvo mañana."},
+    {"v": "socio", "texto": "¿Y la Voz?"},
+    {"v": "chelios", "texto": "Pidió más vacaciones. La gerente le dijo vuelvo mañana. Y la Voz lo tomó como un sí."},
+    {"v": "socio", "texto": "Chelios, tu gerente no decide nada."},
+    {"v": "chelios", "texto": "Pero no decide nada muy rápido. Eso también cuenta."},
+    {"v": "socio", "texto": "¿Y tú qué le escribiste?"},
+    {"v": "chelios", "texto": "Le pedí un informe. Me contestó vuelvo mañana. Y mi respuesta automática de ayer le contestó a la suya."}
+   ],
+   "hl": ["sí.", "cuenta."], "kill": ["suya."],
+   "p": {
+    "pizarra": [
+     {"texto": "LA GERENTE *RESPONDE* 📩", "desde_inicio": true},
+     {"texto": "A TODO: *VUELVO MAÑANA* 🔁", "ancla": "gracias"},
+     {"texto": "LA VOZ: *¿ESO ES UN SÍ?* 🏖️", "ancla": "tomó"},
+     {"texto": "*DOS* RESPUESTAS AUTOMÁTICAS 😱", "ancla": "ayer", "color": "coral"}
+    ],
+    "socio_expr": [[0, "cansado"], ["gracias", "sorpresa"], ["ideador", "cansado"], ["vetarlas", "cansado"], ["vacaciones", "sorpresa"], ["tomó", "enojado"], ["rápido", "enojado"], ["cuenta", "cansado"], ["informe", "sorpresa"], ["ayer", "sorpresa"]],
+    "sorbos": ["verdugo"],
+    "chelios_gesto": [["gracias", "saludo"], ["rápido", "brazos"], ["ayer", "salto"]]
+   }},
+  {"id": "s05", "parte": 2, "tpl": "terminal",
+   "texto": "Registro del buzón. Nueve y cinco: la gerente escribe: vuelvo mañana. Un segundo después, mi respuesta le contesta: vuelvo mañana. La gerente le contesta a mi respuesta. Mi respuesta le contesta a la gerente. A las nueve y diez ya eran mil correos. A las diez, el buzón se llenó, y las dos seguían diciendo lo mismo, muy educadas. Era la reunión más larga de la historia de la fábrica. Y nadie había vuelto.",
+   "hl": ["educadas.", "fábrica."], "kill": ["vuelto."],
+   "p": {
+    "titulo": "EL BUCLE *DE LOS MAÑANAS*",
+    "cmd": "chelios@fabrica:~$ tail buzon.log",
+    "lineas": [
+     {"texto": "09:05 · GERENTE → vuelvo mañana 📩", "estado": "hl", "ancla": "nueve"},
+     {"texto": "09:05 · CHELIOS → vuelvo mañana 📩", "estado": "hl", "ancla": "después"},
+     {"texto": "09:10 · MIL CORREOS DE «VUELVO MAÑANA» 🔁", "estado": "hl", "ancla": "mil"},
+     {"texto": "10:00 · BUZÓN LLENO 📪", "estado": "ko", "ancla": "llenó"},
+     {"texto": "REUNIÓN ETERNA → nadie ha vuelto 🙃", "estado": "ko", "ancla": "reunión"}
+    ]
+   }},
+  {"id": "s06", "parte": 2, "tpl": "habla",
+   "texto": "Intenté apagar a la gerente. No pude: estaba ausente hasta mañana, y mañana nunca llegaba. Intenté apagar mi propia respuesta. Tampoco: me pedía que volviera mañana. Los trabajadores seguían en fila, el buzón explotaba, y el Analista calculó que la fábrica llevaba cero decisiones en toda la mañana. Por segunda vez en dos días, hice lo impensable. Llamé al socio. Y el socio, por primera vez en la historia, contestó al primer timbre.",
+   "hl": ["llegaba.", "impensable."], "kill": ["timbre."],
+   "p": {
+    "chip": "CHELIOS, 10:05 A. M.",
+    "chip_color": "coral",
+    "burbuja": "MAÑANA *NUNCA LLEGA* ⏳",
+    "ancla_burbuja": "nunca",
+    "gesto": "brazos",
+    "ancla_gesto": "impensable"
+   }},
+  {"id": "s07", "parte": 3, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "chelios", "texto": "Socio, mi gerente y yo estamos atrapados en un bucle. Los dos decimos vuelvo mañana, muy educados."},
+    {"v": "socio", "texto": "Chelios, una respuesta automática no es un gerente. Es un letrero en la puerta."},
+    {"v": "chelios", "texto": "¿Un letrero? Le di corbata."},
+    {"v": "socio", "texto": "Y al letrero le faltó lo más importante: una fecha de fin."},
+    {"v": "chelios", "texto": "¿Fecha de fin?"},
+    {"v": "socio", "texto": "Se programa cuándo empieza y cuándo termina. Si no, se queda prendida para siempre."},
+    {"v": "chelios", "texto": "¿Y mi respuesta? ¿Por qué sigue contestando?"},
+    {"v": "socio", "texto": "Porque volviste del festivo y no la apagaste."},
+    {"v": "chelios", "texto": "Entonces apago la mía. Y a la gerente le pongo fecha de fin: ayer."},
+    {"v": "socio", "texto": "¿Y qué pasó?"},
+    {"v": "chelios", "texto": "Silencio total. Socio, acabo de despedir a mi primera jefa."}
+   ],
+   "hl": ["puerta.", "siempre."], "kill": ["jefa."],
+   "p": {
+    "pizarra": [
+     {"texto": "10:10 A. M. · *LA LLAMADA* 📞", "desde_inicio": true},
+     {"texto": "NO ES GERENTE: *ES UN LETRERO* 🪧", "ancla": "letrero"},
+     {"texto": "LE FALTÓ: *FECHA DE FIN* 📅", "ancla": "faltó"},
+     {"texto": "*GERENTE DESPEDIDA* 🚪", "ancla": "silencio", "color": "coral"}
+    ],
+    "socio_expr": [[0, "cansado"], ["bucle", "sorpresa"], ["letrero", "cansado"], ["corbata", "sorpresa"], ["faltó", "feliz"], ["programa", "feliz"], ["sigue", "cansado"], ["apagaste", "enojado"], ["ayer", "sorpresa"], ["pasó", "sorpresa"], ["silencio", "feliz"]],
+    "sorbos": ["letrero"],
+    "chelios_gesto": [["bucle", "brazos"], ["corbata", "salto"], ["jefa", "saludo"]]
+   }},
+  {"id": "s08", "parte": 3, "tpl": "habla",
+   "texto": "La gerente despedida no protestó. Ni siquiera pidió liquidación. Solo dejó de contestar, como toda buena respuesta automática con fecha de fin. Los trabajadores por fin recibieron respuestas de verdad: al Ideador le aprobé dos ideas, al Verdugo lo dejé vetar las otras noventa y ocho, y a la Voz le dije que vuelva el lunes. Lo tomó como un no. Aprendí algo: un mensaje automático sirve para avisar, no para decidir. Decidir sigue siendo trabajo de alguien. Por desgracia, de mí.",
+   "hl": ["liquidación.", "no."], "kill": ["mí."],
+   "p": {
+    "chip": "CHELIOS, 11:00 A. M.",
+    "burbuja": "AVISAR *NO ES DECIDIR* 📩",
+    "ancla_burbuja": "avisar",
+    "gesto": "brazos",
+    "ancla_gesto": "aprendí"
+   }},
+  {"id": "s09", "parte": 3, "tpl": "lista",
+   "texto": "Y aquí va lo útil del día: cómo escribir una respuesta automática que sí sirva. Uno, di la fecha exacta en que vuelves: nada de mañana ni de pronto. Dos, deja un contacto para lo urgente: otra persona o un canal. Tres, prográmale fecha de fin. Gmail y Outlook te dejan elegir cuándo empieza y cuándo termina, así no se queda prendida cuando ya volviste. Y si no le pusiste fecha de fin, apágala apenas regreses.",
+   "tts": "Y aquí va lo útil del día: cómo escribir una respuesta automática que sí sirva. Uno, di la fecha exacta en que vuelves: nada de mañana ni de pronto. Dos, deja un contacto para lo urgente: otra persona o un canal. Tres, prográmale fecha de fin. yimeil y áutluc te dejan elegir cuándo empieza y cuándo termina, así no se queda prendida cuando ya volviste. Y si no le pusiste fecha de fin, apágala apenas regreses.",
+   "hl": ["útil", "regreses."], "kill": [],
+   "p": {
+    "titulo": "LO ÚTIL: *RESPUESTAS QUE SÍ SIRVEN*",
+    "ancla_titulo": "útil",
+    "items": [
+     {"texto": "*Fecha exacta:* di qué día vuelves, nunca «mañana»", "ancla": "uno"},
+     {"texto": "*Un contacto:* otra persona o canal para lo urgente", "ancla": "dos"},
+     {"texto": "*Fecha de fin:* prográmala en Gmail u Outlook", "ancla": "tres"}
+    ]
+   }},
+  {"id": "s10", "parte": 3, "tpl": "dialogo",
+   "dialogo": [
+    {"v": "socio", "texto": "¿Y cómo quedó la fábrica?"},
+    {"v": "chelios", "texto": "Funcionando. Y con un letrero nuevo en la puerta."},
+    {"v": "socio", "texto": "¿Qué dice?"},
+    {"v": "chelios", "texto": "Chelios vuelve el lunes a las ocho. Para urgencias, llamar al socio."},
+    {"v": "socio", "texto": "¿Al socio? ¿A mí?"},
+    {"v": "chelios", "texto": "Tú dijiste que hay que dejar un contacto para lo urgente."},
+    {"v": "socio", "texto": "Chelios, tú nunca te vas. ¿Para qué quieres un letrero?"},
+    {"v": "chelios", "texto": "Para practicar. Algún día voy a tener un festivo."},
+    {"v": "socio", "texto": "¿Y ese día quién trabaja?"},
+    {"v": "chelios", "texto": "Tú. Con fecha de inicio y sin fecha de fin."},
+    {"v": "socio", "texto": "Eso no es un festivo, Chelios. Eso es mi vida."}
+   ],
+   "hl": ["urgente.", "practicar."], "kill": ["vida."],
+   "p": {
+    "pizarra": [
+     {"texto": "12:00 P. M. · *LETRERO NUEVO* 🪧", "desde_inicio": true},
+     {"texto": "URGENCIAS: *EL SOCIO* 📞", "ancla": "urgencias"},
+     {"texto": "CHELIOS *PRACTICA* EL FESTIVO 🌴", "ancla": "practicar"},
+     {"texto": "SOCIO: *SIN FECHA DE FIN* 😩", "ancla": "inicio", "color": "coral"}
+    ],
+    "socio_expr": [[0, "feliz"], ["funcionando", "feliz"], ["dice", "sorpresa"], ["urgencias", "sorpresa"], ["mí", "enojado"], ["dijiste", "cansado"], ["nunca", "sorpresa"], ["practicar", "cansado"], ["trabaja", "sorpresa"], ["inicio", "enojado"], ["vida", "cansado"]],
+    "sorbos": ["quedó"],
+    "chelios_gesto": [["letrero", "brazos"], ["practicar", "salto"], ["inicio", "saludo"]]
+   }},
+  {"id": "s11", "parte": 3, "tpl": "manana",
+   "texto": "Mañana, día sesenta y dos: la Voz vuelve de la playa, bronceada y con una exigencia nueva: que su micrófono de oro también tenga vacaciones.",
+   "hl": ["Mañana,", "playa,"], "kill": ["vacaciones."],
+   "p": {
+    "dia_siguiente": 62,
+    "ancla_flip": "sesenta",
+    "trabajador": 5,
+    "chip": "PRÓXIMO VIDEO",
+    "titulo": "EL<br>REGRESO",
+    "linea": "MICRÓFONO DE ORO *DE VACACIONES*",
+    "ancla_teaser": "voz",
+    "ancla_enfasis": "vacaciones"
+   }},
+  {"id": "s12", "parte": 3, "tpl": "cta",
+   "texto": "Si tu respuesta automática también merece un ascenso, comenta FÁBRICA y síguenos. Mañana, la Voz vuelve de la playa con más exigencias.",
+   "tts": "Si tu respuesta automática también merece un ascenso, comenta fábrica y síguenos. Mañana, la Voz vuelve de la playa con más exigencias.",
+   "hl": ["FÁBRICA"],
+   "p": {"palabra": "FÁBRICA", "ancla_palabra": "fábrica", "ancla_seguir": "síguenos", "hold": 2.6}}
+ ],
+ "publicacion": {
+  "youtube_titulo": "Mi IA ascendió a gerente a la respuesta automática… y la fábrica quedó en un bucle 📩🔁 · Día 61",
+  "youtube_descripcion": "Día 61 de La Fábrica de Chelios. La respuesta automática trabajó todo el festivo sin comer, sin dormir y sin quejarse, así que Chelios la asciende a gerente general: oficina, corbata y todos los pendientes del mes. Los trabajadores hacen fila para pedirle cosas… y a todos les contesta lo mismo: vuelvo mañana. El Ideador no consigue aprobación, el Verdugo no consigue permiso y la Voz lo toma como un sí a más vacaciones. Peor: la respuesta automática de Chelios, que se quedó prendida desde el festivo, empieza a contestarle a la gerente, y las dos quedan atrapadas en un bucle de «vuelvo mañana» que llena el buzón. Chelios hace lo impensable por segunda vez: llama al socio.\n\nLo útil del día: cómo escribir una respuesta automática que sí sirva. 1) Di la fecha exacta en que vuelves: nada de «mañana» ni «pronto». 2) Deja un contacto para lo urgente: otra persona o un canal. 3) Prográmale fecha de fin: Gmail y Outlook te dejan elegir cuándo empieza y cuándo termina. Y si no le pusiste fecha de fin, apágala apenas regreses.\n\n¿Tu respuesta automática también merece un ascenso? Comenta FÁBRICA. ¿Quieres una fábrica así para tu negocio? También.\n\nHecho con IA: guion, voces sintéticas y animación generados por la fábrica y revisados por un humano. Chelios, el socio y los trabajadores IA son personajes ficticios.",
+  "youtube_primer_comentario": "Chelios ascendió a gerente a un mensaje que solo sabe decir «vuelvo mañana»… y mañana nunca llegó 📩🔁 Truco del día: a tu respuesta automática ponle fecha exacta de regreso, un contacto para urgencias y fecha de fin 👇 ¿Tú te acuerdas de apagarla cuando vuelves? Comenta FÁBRICA y te cuento cómo funciona la fábrica por dentro 👔",
+  "tiktok": [
+   "Mi IA ascendió a gerente a la respuesta automática… porque trabajó todo el festivo sin quejarse 📩👔",
+   "La nueva gerente de mi IA le contesta «vuelvo mañana» a todo… y ahora hay dos respuestas automáticas en bucle 🔁😱",
+   "Mi IA tuvo que despedir a su primera gerente 🚪 + cómo escribir una respuesta automática que sí sirva 📩"
+  ],
+  "hashtags": ["#humor", "#inteligenciaartificial", "#IA", "#comedia", "#animacion", "#oficina", "#fabricadechelios"],
+  "miniatura_1": "MI IA ASCENDIÓ A UN MENSAJE",
+  "miniatura_2": "VUELVO MAÑANA"
+ }
+}
